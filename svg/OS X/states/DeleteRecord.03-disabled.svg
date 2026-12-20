@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="body-metal" x1="224" y1="617" x2="809" y2="663" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d2d3d3"/>
+      <stop offset=".07" stop-color="#d3d6db"/>
+      <stop offset=".2" stop-color="#d5d8df"/>
+      <stop offset=".37" stop-color="#d9dbe0"/>
+      <stop offset=".52" stop-color="#d4d8de"/>
+      <stop offset=".68" stop-color="#d2d5db"/>
+      <stop offset=".85" stop-color="#d4d7dd"/>
+      <stop offset="1" stop-color="#d1d2d5"/>
+    </linearGradient>
+    <linearGradient id="rim-metal" x1="233" y1="343" x2="768" y2="443" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d7d6d6"/>
+      <stop offset=".24" stop-color="#dbdbde"/>
+      <stop offset=".48" stop-color="#d9d9da"/>
+      <stop offset=".7" stop-color="#dbdcdf"/>
+      <stop offset="1" stop-color="#d3d4d7"/>
+    </linearGradient>
+    <linearGradient id="lid-metal" x1="343" y1="151" x2="667" y2="338" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dbdbdd"/>
+      <stop offset=".34" stop-color="#d8d8d8"/>
+      <stop offset=".58" stop-color="#dbdcdf"/>
+      <stop offset="1" stop-color="#d6d6d6"/>
+    </linearGradient>
+    <linearGradient id="front-reflection" x1="439" y1="649" x2="608" y2="649" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d7dae1" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#d8dce2" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#d4d8df" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="left-reflection" x1="293" y1="0" x2="370" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dadde2" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#d8dbe2" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#d7dae0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ground-shadow">
+      <stop stop-color="#d5d3d1" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#d5d3d1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="ground-shadow">
+    <ellipse cx="526" cy="937" rx="297" ry="46" fill="url(#ground-shadow)"/>
+  </g>
+  <g id="container-body">
+    <path d="M229 370C302 325 686 315 795 370L774 850C768 910 667 951 521 951 384 951 279 919 265 869Z" fill="url(#body-metal)"/>
+    <path d="M242 398 283 859C293 896 320 905 343 914L311 421Z" fill="url(#left-reflection)"/>
+    <path d="M375 439 411 919C448 933 489 937 521 937L507 439Z" fill="url(#front-reflection)"/>
+    <path d="M649 430 640 919C695 905 736 882 754 850L779 398Z" fill="#d6d9df" opacity=".2"/>
+    <path d="M270 869C352 919 645 942 768 859 754 910 649 951 521 951 398 951 288 919 270 869Z" fill="#d1d1d2" opacity=".3"/>
+    <path d="M302 887C407 933 626 942 731 887" fill="none" stroke="#d7d9de" opacity=".65" stroke-width="11"/>
+  </g>
+  <g id="container-rim">
+    <path d="M224 343C233 279 370 247 521 251 672 251 791 297 809 357L800 407C722 471 334 480 229 411Z" fill="url(#rim-metal)"/>
+    <ellipse cx="517" cy="352" rx="279" ry="91" fill="#d8d7d8"/>
+    <ellipse cx="521" cy="347" rx="238" ry="73" fill="#d5d5d4"/>
+    <path d="M251 370C343 439 663 453 777 370" fill="none" stroke="#dbdbde" opacity=".8" stroke-width="23"/>
+  </g>
+  <g id="lid">
+    <path d="M251 261 302 215 315 165 389 137 439 137 475 101 553 82 635 91 686 133 713 197 759 261 759 334 704 379 599 411 439 411 315 375 265 329Z" fill="url(#lid-metal)"/>
+    <path d="M265 261 343 219 407 229 434 283 407 347 347 361 283 315Z" fill="#dbdbde"/>
+    <path d="M434 279 535 247 658 256 722 311 686 361 585 389 466 375Z" fill="#d8d8db"/>
+    <path d="M475 114 549 91 626 101 667 137 576 165 471 155Z" fill="#dadadc"/>
+    <path d="M503 105 553 91 608 101 622 119 535 133 485 128Z" fill="#d6d5d3"/>
+    <path d="M315 169 379 146 430 155 421 192 343 206 302 192Z" fill="#dadbdd"/>
+    <path d="M320 169 375 155 416 160 407 174 334 187Z" fill="#d8d7d7"/>
+    <path d="M306 206 352 201 370 233 338 261 288 247Z" fill="#d7d5d4"/>
+    <path d="M398 192 448 183 471 219 439 251 393 238Z" fill="#dcdce0"/>
+    <path d="M457 183 535 165 599 174 590 206 494 224 462 210Z" fill="#d7d6d5"/>
+    <path d="M480 183 530 174 562 183 553 197 494 206Z" fill="#dbdcde"/>
+    <path d="M622 151 667 142 695 192 663 215 617 197Z" fill="#dbdcdf"/>
+    <path d="M663 229 718 215 750 270 718 297 672 274Z" fill="#d6d5d5"/>
+    <path d="M672 233 709 229 727 256 695 265Z" fill="#dadadd"/>
+    <path d="M302 279 338 265 361 288 343 315 311 311Z" fill="#d6d5d6"/>
+    <path d="M370 311 421 302 443 338 411 370 370 352Z" fill="#d6d5d5"/>
+    <path d="M466 288 503 274 526 302 503 329 466 320Z" fill="#dbdcdf"/>
+    <path d="M544 265 594 261 617 288 590 315 549 302Z" fill="#d6d6d6"/>
+    <path d="M626 302 667 288 695 315 667 347 626 334Z" fill="#dadbde"/>
+    <path d="M507 343 558 325 594 347 581 379 526 389 494 370Z" fill="#dadadd"/>
+    <path d="M462 361 485 347 507 370 489 393 462 384Z" fill="#d5d3d3"/>
+    <path d="M603 357 631 343 654 361 631 384 603 384Z" fill="#d6d5d5"/>
+    <path d="M270 325 315 361 425 393 581 411 699 379 750 338" fill="none" stroke="#dadadd" opacity=".7" stroke-width="14"/>
+  </g>
+  <g id="surface-details">
+    <path d="M242 393 265 827" fill="none" stroke="#d0d2d6" opacity=".45" stroke-width="14"/>
+    <path d="M786 407 768 846" fill="none" stroke="#d7dae0" opacity=".55" stroke-width="9"/>
+    <path d="M288 425 302 526" fill="none" stroke="#dadde2" opacity=".4" stroke-width="14"/>
+    <path d="M736 439 727 517" fill="none" stroke="#dadce2" opacity=".5" stroke-width="9"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X DeleteRecord [disabled state 4/4]</dc:title>
+    <dc:description>Delete the current record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/DeleteRecord.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>DeleteRecord.png</legacy:originalFile>
+    <legacy:originalPath>OS X/DeleteRecord.png</legacy:originalPath>
+    <legacy:logicalName>DeleteRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>c5d2547b700cbf5ad8a7fc1d81f6fb28b28554146a39524728ebb2854a7ddf4f</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:26:54+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/DeleteRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3861,-0.3071,-0.0597,214.5113;0.3737,-0.4691,0.1425,210.1077;-0.023,-0.0451,0.1872,196.4434</legacy:colourMatrix>
+    <legacy:geometrySha256>2884554aa9406af25079a5fc430c1d42c5826a203ccaf943c281608a86ba509a</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8662</legacy:fidelityIoU>
+    <legacy:fidelityMAE>5.65</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

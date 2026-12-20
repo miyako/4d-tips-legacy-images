@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="ribbon-shading" x1="256" y1="736" x2="608" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72c8ff"/>
+      <stop offset=".5" stop-color="#4aa4fa"/>
+      <stop offset="1" stop-color="#3889f7"/>
+    </linearGradient>
+    <linearGradient id="fold-shading" x1="608" y1="448" x2="768" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e5e9eb"/>
+      <stop offset="1" stop-color="#aab1b7"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-fold">
+    <path d="M656 368H806V656H656Z" fill="#d7dce0"/>
+    <path d="M800 256V800L592 592Z" fill="#252a30"/>
+  </g>
+  <g id="curved-ribbon">
+    <path d="M560 208C582 202 605 211 618 227 650 269 669 323 669 368 669 410 653 448 627 480L589 525 666 605 541 784C515 822 477 842 435 829 400 819 374 794 358 758L243 586C230 566 224 544 227 522 230 486 250 454 275 426L483 230C509 208 531 195 560 208Z" fill="url(#ribbon-shading)" stroke="#fff" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M557 221C579 214 598 224 611 246 640 288 653 330 653 368 653 406 640 438 614 467L563 522 640 605 528 768C506 803 477 819 445 810 416 803 394 781 378 749L256 544C246 525 243 509 250 490 259 464 278 442 294 422L496 240C518 221 538 214 557 221Z" fill="none" stroke="#a9ddff" stroke-width="7"/>
+  </g>
+  <g id="woven-surface" fill="none" stroke-linejoin="round">
+    <path d="M518 227 637 346M477 262 624 410M438 298 598 451M400 333 557 486M358 371 518 522M320 410 480 560M282 448 442 598M246 496 413 643M243 550 413 723M275 614 451 800M314 595 506 778M352 576 531 736M394 557 560 685M435 538 586 643M477 515 608 602" stroke="#b4e1ff" stroke-width="9"/>
+    <path d="M576 234 262 509M608 278 288 557M634 326 317 602M640 394 349 646M614 458 381 701M582 518 406 758M547 573 435 803M502 538 589 624M445 570 550 666M394 602 506 698M339 630 467 739M282 653 426 771" stroke="#2d8bf3" stroke-width="9"/>
+    <path d="M291 486 560 272M320 522 592 307M352 557 621 346M381 592 621 410M416 627 605 470M448 659 582 544M483 694 557 608M515 726 531 701" stroke="#d3efff" opacity=".85" stroke-width="8"/>
+    <path d="M557 224 256 502M624 301 298 586M637 390 358 634M589 557 442 800M528 550 416 755M461 582 426 643" stroke="#eefaff" opacity=".85" stroke-width="6"/>
+  </g>
+  <g id="lower-fold">
+    <path d="M560 605 666 605 541 784C528 803 512 816 490 826L438 781 499 710Z" fill="#58adfa" opacity=".58"/>
+    <path d="M541 784 666 605" fill="none" stroke="#d3edff" stroke-width="7"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker PreviousRecord</dc:title>
+    <dc:description>Navigate to the previous record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/PreviousRecord.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>PreviousRecord.png</legacy:originalFile>
+    <legacy:originalPath>Marker/PreviousRecord.png</legacy:originalPath>
+    <legacy:logicalName>PreviousRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>8c5d1d510bff8d1f163832999412874ddccfc9938a0a3f50a78508651907ffe2</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:44+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7288</legacy:fidelityIoU>
+    <legacy:fidelityMAE>19.7</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

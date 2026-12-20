@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#436b57"/>
+      <stop offset=".48" stop-color="#2f6559"/>
+      <stop offset="1" stop-color="#476c62"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4d6d59"/>
+      <stop offset=".5" stop-color="#3d685f"/>
+      <stop offset="1" stop-color="#486d63"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#597249"/>
+      <stop offset="1" stop-color="#516e55"/>
+    </linearGradient>
+    <linearGradient id="check" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5d705a"/>
+      <stop offset=".55" stop-color="#4d676d"/>
+      <stop offset="1" stop-color="#446575"/>
+    </linearGradient>
+  </defs>
+  <g id="book-outline">
+    <path d="M330 79 968 271 942 934Q937 998 883 998L348 737 169 594 156 297 236 323 241 164 307 189Z" fill="#5b7268" stroke="#69776b" stroke-linejoin="round" stroke-width="20"/>
+  </g>
+  <g id="cover-depth">
+    <path d="M343 108 945 284 914 950 886 973 881 404Z" fill="#446b62"/>
+    <path d="M927 302 947 287 922 940 899 963Z" fill="#5c7369"/>
+    <path d="M865 399 886 407 870 950 847 937Z" fill="#446961"/>
+  </g>
+  <g id="binding">
+    <path d="M253 174 340 200 330 404 195 348 195 294 256 317Z" fill="url(#spine)" stroke="#5d736a" stroke-width="13"/>
+    <path d="M282 207 307 215 305 353 276 343Z" fill="#566f56"/>
+    <path d="M166 307 356 384 353 471 166 389Z" fill="#3b6862" stroke="#5d736a" stroke-width="13"/>
+    <path d="M179 317 343 387 343 407 179 338Z" fill="#506d5a"/>
+  </g>
+  <g id="page-block">
+    <path d="M343 113 868 282 863 394 333 223Z" fill="url(#paper)" stroke="#4e6e65" stroke-width="13"/>
+    <path d="M358 131 850 289 850 305 356 148Z" fill="#577241" opacity=".8"/>
+    <path d="M348 207 860 374 860 394 346 225Z" fill="#4b6c5d"/>
+    <path d="M374 156 835 302 835 307 374 161ZM369 179 794 312 794 317 369 184Z" fill="#556f59" opacity=".7"/>
+    <path d="M829 284 827 369 835 371 837 287Z" fill="#546f56"/>
+  </g>
+  <g id="lower-cover">
+    <path d="M192 397 855 620 847 945 369 722 195 576Z" fill="url(#cover)" stroke="#526f69" stroke-linejoin="round" stroke-width="15"/>
+    <path d="M210 417 835 630 835 650 212 438Z" fill="#506d5a"/>
+    <path d="M230 461 819 666 817 681 230 476Z" fill="#446a66"/>
+    <path d="M394 722 835 934 835 911 404 704Z" fill="#3c6761"/>
+    <path d="M855 399 876 410 863 945 847 955Z" fill="#4f6e68"/>
+    <path d="M197 412 218 420 218 568 200 561Z" fill="#556e5b"/>
+  </g>
+  <g id="cover-details">
+    <path d="M374 476 625 561 622 579 371 494Z" fill="#566f55" opacity=".9"/>
+    <path d="M387 502 596 573 596 581 387 512Z" fill="#406861"/>
+    <path d="M253 504 276 512 276 573 253 563Z" fill="#4e6c5d"/>
+    <path d="M271 517 282 522 282 579 271 573Z" fill="#466b69"/>
+    <path d="M701 753 781 788 781 799 701 765Z" fill="#4d6c5c" opacity=".5"/>
+  </g>
+  <g id="check-mark">
+    <path d="M102 527 192 563 230 707 358 556 461 599 230 916 179 914 108 655Z" fill="#5b716f" stroke="#68766f" stroke-linejoin="round" stroke-width="15"/>
+    <path d="M120 550 179 576 220 748 364 584 425 612 225 888 195 886 128 650Z" fill="url(#check)" stroke="#536c5e" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M128 561 169 581 207 748 200 771 154 635Z" fill="#5f7252" opacity=".8"/>
+    <path d="M225 845 392 609 417 617 225 883 205 881Z" fill="#426572"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo Validate [over state 2/4]</dc:title>
+    <dc:description>Validate the record data.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/Validate.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>Validate.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/Validate.png</legacy:originalPath>
+    <legacy:logicalName>Validate</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,32,32x32</legacy:cell>
+    <legacy:sourceSha256>2f8d6e31adb3a1a342e40b88ec0274919daff9810689de0fadc3e669833ca286</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:40+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>São Paulo/Validate#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>1.3452,-1.3484,-0.2619,144.9863;0.3898,-0.5983,0.1486,131.1606;0.2784,0.5465,-1.1366,121.0243</legacy:colourMatrix>
+    <legacy:geometrySha256>9a2d3f4da48da0c507fb9bb86451bae7f228f32da5c9a1cc73780767de98bfa3</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8643</legacy:fidelityIoU>
+    <legacy:fidelityMAE>32.83</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

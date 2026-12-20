@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="wall-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d9dcd8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a9e7ce"/>
+      <stop offset=".5" stop-color="#49a889"/>
+      <stop offset="1" stop-color="#287360"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e6e8e4"/>
+      <stop offset=".5" stop-color="#a6aaa6"/>
+      <stop offset="1" stop-color="#f4f4ef"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-building" stroke="#292d29" stroke-linejoin="round">
+    <path d="M328 90H745V874H328Z" fill="#eceee8" stroke-width="27"/>
+    <path d="M328 90H745V150H328Z" fill="#e2b653" stroke-width="21"/>
+    <path d="M690 154H744V866H690Z" fill="#9baba1" stroke-width="12"/>
+    <path d="M362 180H662V818H362Z" fill="#fff" stroke-width="22"/>
+    <path d="M404 224H620V788H404Z" fill="url(#glass)" stroke-width="24"/>
+    <path d="M412 232H458V778H412Z" fill="#b9e8d5" stroke="none"/>
+    <path d="M404 388H620V414H404Z" fill="#d1dfd6" stroke="none"/>
+    <path d="M366 806H662V874H366Z" fill="#d9dcd6" stroke-width="18"/>
+  </g>
+  <g id="middle-building" stroke="#292d29" stroke-linejoin="round">
+    <path d="M202 200H672V874H202Z" fill="#f4f4ee" stroke-width="26"/>
+    <path d="M202 200H672V252H202Z" fill="#e0b651" stroke-width="20"/>
+    <path d="M592 256H668V868H592Z" fill="#aeb6ac" stroke-width="19"/>
+    <path d="M232 260H560V804H232Z" fill="url(#wall-shading)" stroke-width="19"/>
+    <path d="M236 268H278V796H236Z" fill="#fff" stroke="none"/>
+  </g>
+  <g id="left-building" stroke="#292d29" stroke-linejoin="round">
+    <path d="M110 316H546V870H110Z" fill="#f6f6ef" stroke-width="26"/>
+    <path d="M110 316H546V364H110Z" fill="#e8c25d" stroke-width="20"/>
+    <path d="M467 366H542V864H467Z" fill="#a8b1a7" stroke-width="18"/>
+    <path d="M144 370H460V812H144Z" fill="url(#wall-shading)" stroke-width="21"/>
+    <path d="M152 378H188V802H152Z" fill="#fff" stroke="none"/>
+  </g>
+  <g id="left-building-details" fill="#323b35">
+    <path d="M204 420H252V452H204ZM294 420H342V452H294ZM388 420H436V452H388Z"/>
+    <path d="M204 494H252V526H204ZM294 494H342V526H294ZM388 494H436V526H388Z"/>
+    <path d="M204 568H252V600H204ZM294 568H342V600H294ZM388 568H436V600H388Z"/>
+    <path d="M204 644H252V676H204ZM294 644H342V676H294ZM388 644H436V676H388Z"/>
+    <path d="M204 718H252V750H204ZM294 718H342V750H294ZM388 718H436V750H388Z"/>
+  </g>
+  <g id="ground-shadow">
+    <path d="M148 876C248 850 576 850 698 882 768 900 748 926 644 932 454 946 168 928 136 904 124 894 130 884 148 876Z" fill="#5b625b" opacity=".28"/>
+  </g>
+  <g id="dispenser-body" stroke="#272b27" stroke-linejoin="round">
+    <path d="M562 592H820L854 630V870L820 908H572L540 872V632Z" fill="url(#metal)" stroke-width="24"/>
+    <path d="M566 592H812L840 626 812 654H560L538 626Z" fill="#e8eae5" stroke-width="20"/>
+    <path d="M604 662H798V870H604Z" fill="#eef0eb" stroke-width="19"/>
+    <path d="M610 670H640V866H610Z" fill="#fff" stroke="none"/>
+    <path d="M808 662H836V864L808 888Z" fill="#929991" stroke="none"/>
+    <path d="M568 868H814L836 874 810 904H580L556 876Z" fill="#c5cac2" stroke-width="16"/>
+  </g>
+  <g id="dispenser-panel" stroke="#343a33" stroke-linejoin="round">
+    <path d="M660 678H758V810H660Z" fill="#a0b4a6" stroke-width="17"/>
+    <path d="M670 688H694V796H670Z" fill="#d2e4d7" stroke="none"/>
+    <path d="M708 690H748V796H708Z" fill="#778f7e" stroke="none"/>
+  </g>
+  <g id="front-detail">
+    <path d="M650 550H750V588H650Z" fill="#e5c568" stroke="#373b32" stroke-linejoin="round" stroke-width="15"/>
+    <path d="M684 508H738V548H684Z" fill="#b9c6b9" stroke="#353a32" stroke-linejoin="round" stroke-width="14"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker DeleteSelection</dc:title>
+    <dc:description>Delete the selected record(s).</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/DeleteSelection.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>DeleteSelection.png</legacy:originalFile>
+    <legacy:originalPath>Marker/DeleteSelection.png</legacy:originalPath>
+    <legacy:logicalName>DeleteSelection</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>99a711dfe7db5d4524a4ae451d300ac92cf72c9737dfb14a77f0c869f6318458</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:47+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7292</legacy:fidelityIoU>
+    <legacy:fidelityMAE>61.37</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

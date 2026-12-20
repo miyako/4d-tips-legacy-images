@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tower-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#235268"/>
+      <stop offset=".24" stop-color="#21536a"/>
+      <stop offset=".55" stop-color="#20556e"/>
+      <stop offset="1" stop-color="#235269"/>
+    </linearGradient>
+    <linearGradient id="middle-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#23516a"/>
+      <stop offset=".24" stop-color="#22526a"/>
+      <stop offset=".56" stop-color="#22536c"/>
+      <stop offset="1" stop-color="#245167"/>
+    </linearGradient>
+    <linearGradient id="tall-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22526a"/>
+      <stop offset=".2" stop-color="#22536b"/>
+      <stop offset=".5" stop-color="#22536c"/>
+      <stop offset="1" stop-color="#264f66"/>
+    </linearGradient>
+    <linearGradient id="outer-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22526a"/>
+      <stop offset=".5" stop-color="#22526c"/>
+      <stop offset="1" stop-color="#264f65"/>
+    </linearGradient>
+  </defs>
+  <g id="building-outlines">
+    <path d="M18 35 102 0 171 35 171 91 344 91 344 0 413 0 413 110 442 110 442 989 18 989Z" fill="#373e3d"/>
+    <path d="M35 53 102 23 152 53 152 110 325 110 325 23 394 23 394 128 424 128 424 968 35 968Z" fill="#2e4752"/>
+    <path d="M461 1024 461 380 494 380 494 335 637 335 637 380 670 380 670 1024Z" fill="#373e3d"/>
+    <path d="M488 1001 488 401 512 401 512 361 620 361 620 401 643 401 643 1001Z" fill="#2e4753"/>
+    <path d="M708 1024 708 132 774 132 774 88 992 88 992 134 1015 134 1015 1024Z" fill="#373e3d"/>
+    <path d="M734 1001 734 152 798 152 798 110 975 110 975 152 989 152 989 1001Z" fill="#2d4754"/>
+  </g>
+  <g id="outer-upright">
+    <path d="M44 59 94 38 94 976 44 976Z" fill="url(#outer-light)"/>
+    <path d="M53 76 70 70 70 965 53 965Z" fill="#22526a"/>
+    <path d="M94 38 135 62 135 976 94 976Z" fill="#30444d"/>
+    <path d="M111 73 123 79 123 963 111 963Z" fill="#22536c"/>
+  </g>
+  <g id="left-tower">
+    <path d="M152 113 322 113 322 976 152 976Z" fill="url(#tower-light)"/>
+    <path d="M152 113 180 113 180 976 152 976Z" fill="#22526a"/>
+    <path d="M180 113 203 113 203 976 180 976Z" fill="#245166"/>
+    <path d="M202 113 223 113 223 976 202 976Z" fill="#22536a"/>
+    <path d="M291 113 322 113 322 976 291 976Z" fill="#255065"/>
+    <path d="M152 113 322 113 322 139 152 139Z" fill="#22526a"/>
+    <path d="M152 143 322 143 322 168 152 168Z" fill="#284d5f"/>
+    <path d="M229 177 247 177 247 951 229 951Z" fill="#22536a" opacity=".65"/>
+  </g>
+  <g id="middle-tower">
+    <path d="M335 19 394 19 394 976 335 976Z" fill="url(#middle-light)"/>
+    <path d="M335 19 353 19 353 976 335 976Z" fill="#235169"/>
+    <path d="M364 19 394 19 394 976 364 976Z" fill="#245168"/>
+    <path d="M394 128 424 128 424 976 394 976Z" fill="#22526a"/>
+    <path d="M413 140 424 140 424 965 413 965Z" fill="#225269"/>
+  </g>
+  <g id="central-tower">
+    <path d="M492 392 620 392 620 989 492 989Z" fill="url(#middle-light)"/>
+    <path d="M492 392 512 392 512 989 492 989Z" fill="#22526a"/>
+    <path d="M512 392 532 392 532 989 512 989Z" fill="#235268"/>
+    <path d="M532 392 547 392 547 989 532 989Z" fill="#22526b"/>
+    <path d="M600 392 620 392 620 989 600 989Z" fill="#245168"/>
+    <path d="M492 392 620 392 620 418 492 418Z" fill="#22526a"/>
+    <path d="M550 440 567 440 567 963 550 963Z" fill="#235169" opacity=".65"/>
+  </g>
+  <g id="right-tower">
+    <path d="M737 152 979 152 979 989 737 989Z" fill="url(#tall-light)"/>
+    <path d="M737 152 765 152 765 989 737 989Z" fill="#22526a"/>
+    <path d="M765 152 791 152 791 989 765 989Z" fill="#245168"/>
+    <path d="M791 152 816 152 816 989 791 989Z" fill="#22536c"/>
+    <path d="M939 152 979 152 979 989 939 989Z" fill="#264e63"/>
+    <path d="M816 152 939 152 939 177 816 177Z" fill="#22526a"/>
+    <path d="M816 177 845 177 845 965 816 965Z" fill="#22536b" opacity=".7"/>
+    <path d="M837 190 856 190 856 963 837 963Z" fill="#235269" opacity=".65"/>
+    <path d="M959 165 977 165 977 971 959 971Z" fill="#245168"/>
+    <path d="M737 152 979 152 979 177 737 177Z" fill="#22526a"/>
+  </g>
+  <g id="foundation">
+    <path d="M35 971 424 971 424 989 35 989Z" fill="#31444c"/>
+    <path d="M461 994 989 994 989 1024 461 1024Z" fill="#334247"/>
+    <path d="M488 986 620 986 620 998 488 998Z" fill="#264f64"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia Graph [over state 2/4]</dc:title>
+    <dc:description>Display a graph of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/Graph.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>Graph.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/Graph.png</legacy:originalPath>
+    <legacy:logicalName>Graph</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,32,32x32</legacy:cell>
+    <legacy:sourceSha256>65ff30d403f4ca206e724698cef255a489cc9940456deff246b3c7e5f012a5aa</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:36+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/Graph#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.0885,-0.1446,-0.0281,57.0856;-0.1099,0.2295,-0.0419,60.5537;-0.0918,-0.1802,0.4642,53.9466</legacy:colourMatrix>
+    <legacy:geometrySha256>68f0bfb7e845d2505ff10dcbec458de98df2471f36fd3eadd91782145517d3db</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.7969</legacy:fidelityIoU>
+    <legacy:fidelityMAE>63.72</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

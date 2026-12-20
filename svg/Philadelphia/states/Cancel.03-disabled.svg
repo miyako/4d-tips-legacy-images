@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="panel-shading" x1="64" y1="128" x2="768" y2="928" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#444443"/>
+      <stop offset=".48" stop-color="#3c3c3d"/>
+      <stop offset="1" stop-color="#313032"/>
+    </linearGradient>
+    <linearGradient id="cross-shading" x1="608" y1="256" x2="768" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#525151"/>
+      <stop offset=".5" stop-color="#4f4f4e"/>
+      <stop offset="1" stop-color="#444342"/>
+    </linearGradient>
+  </defs>
+  <g id="outer-frame">
+    <path d="M16 64 608 6 794 147 784 893 80 1008 16 64Z" fill="#494948" stroke="#141312" stroke-linejoin="round" stroke-width="38"/>
+  </g>
+  <g id="inset-panel">
+    <path d="M64 112 592 54 736 157 726 870 115 957Z" fill="url(#panel-shading)" stroke="#141312" stroke-linejoin="round" stroke-width="29"/>
+  </g>
+  <g id="panel-highlight">
+    <path d="M77 125 592 67 598 96 112 150 157 938 125 944Z" fill="#4c4c4b" opacity=".65"/>
+    <path d="M150 925 710 845 710 874 118 957Z" fill="#2b2a2c" opacity=".6"/>
+  </g>
+  <g id="cross-shadow">
+    <path d="M483 243 659 419 835 243 986 394 797 573 976 752 822 906 643 726 464 899 314 746 490 570 323 397Z" fill="#282628" opacity=".45"/>
+  </g>
+  <g id="white-cross">
+    <path d="M477 227 653 406 826 230 973 378 790 554 970 733 819 883 640 704 461 877 310 726 486 550 317 378Z" fill="url(#cross-shading)" stroke="#141312" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g id="cross-bevel">
+    <path d="M477 227 653 406 826 230 854 259 653 451 477 269 355 394 317 378Z" fill="#525151"/>
+    <path d="M790 554 970 733 819 883 640 704 461 877 461 845 640 675 819 848 934 733 765 573Z" fill="#3b3a39"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia Cancel [disabled state 4/4]</dc:title>
+    <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/Cancel.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>Cancel.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/Cancel.png</legacy:originalPath>
+    <legacy:logicalName>Cancel</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,32x32</legacy:cell>
+    <legacy:sourceSha256>8b1b7f741b0f852d11483ff8229956ffb9a4af7b600997c128479afc9937300e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:33+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/Cancel#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.0273,0.1956,0.038,15.3586;0.0175,0.2388,0.0067,14.0934;0.0437,0.0859,0.137,12.9824</legacy:colourMatrix>
+    <legacy:geometrySha256>8226b89ebaef0235fe23edea8818147511bcc28dbf4ce3b3524981f21f60b352</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8765</legacy:fidelityIoU>
+    <legacy:fidelityMAE>40.33</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

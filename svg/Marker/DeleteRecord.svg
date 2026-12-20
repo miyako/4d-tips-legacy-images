@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bin-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a9aaa5"/>
+      <stop offset=".2" stop-color="#f5f5e9"/>
+      <stop offset=".55" stop-color="#d8d9ce"/>
+      <stop offset=".85" stop-color="#b5b7ac"/>
+      <stop offset="1" stop-color="#777a70"/>
+    </linearGradient>
+    <linearGradient id="lid-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f5f5e9"/>
+      <stop offset=".6" stop-color="#c9cbc0"/>
+      <stop offset="1" stop-color="#73776d"/>
+    </linearGradient>
+  </defs>
+  <g id="red-emblem">
+    <path d="M128 320 160 256 224 224 256 192 352 192 384 160 480 160 512 128 608 160 704 160 736 192 800 224 832 288 864 320 832 384 864 448 864 544 896 608 896 704 864 768 832 832 736 864 672 896 544 896 480 928 384 896 288 896 224 864 160 832 128 768 96 704 96 608 64 544 64 448 96 384Z" fill="#ff3048"/>
+    <path d="M160 320 192 256 288 224 384 192 480 192 576 192 672 224 768 256 800 320 800 416 832 480 832 576 864 640 832 736 768 800 672 832 576 864 480 864 384 864 288 832 192 800 160 736 128 640 128 544 128 448 160 384Z" fill="none" stroke="#ff8b91" stroke-width="13"/>
+  </g>
+  <g id="edge-details" fill="#ff6574">
+    <path d="M160 256 224 224 256 224 192 256 160 320 128 320ZM352 192 384 160 480 160 448 192ZM608 160 704 160 736 192 672 192ZM832 288 864 320 832 384 816 352ZM864 608 896 640 896 704 864 736ZM160 768 224 832 288 864 224 864 160 832ZM384 864 480 864 544 896 384 896ZM672 832 768 800 832 800 736 864 672 864Z"/>
+  </g>
+  <g id="bin-shadow">
+    <path d="M272 784C320 752 672 736 768 768 816 800 720 864 544 880 416 896 288 864 272 832Z" fill="#9b2837" opacity=".2"/>
+  </g>
+  <g id="bin-handle">
+    <path d="M400 272V240C400 208 432 192 480 192H576C624 192 656 208 656 240V272H608V240H448V272Z" fill="#282d27"/>
+    <path d="M432 224C448 208 592 208 624 224V240H432Z" fill="#c6c9bd"/>
+  </g>
+  <g id="bin-body">
+    <path d="M304 352H720L704 608C704 672 656 720 592 752L576 800H432L416 752C352 720 304 672 304 608Z" fill="url(#bin-metal)" stroke="#30352e" stroke-linejoin="round" stroke-width="29"/>
+    <path d="M352 416 352 608C352 656 384 688 432 720L464 736 464 416Z" fill="#f0f0e4"/>
+    <path d="M592 416 592 720C640 688 672 656 672 608L672 416Z" fill="#8e9387"/>
+    <path d="M384 416 384 608C384 656 416 688 464 704V416ZM544 416V704C608 688 640 656 640 608V416Z" fill="#454b40"/>
+    <path d="M416 416 416 608C416 640 432 656 448 672V416ZM560 416V672C592 656 608 640 608 608V416Z" fill="#b9bdae"/>
+    <path d="M320 400H704V432H320Z" fill="#e0e2d6"/>
+    <path d="M432 752H592V800H432Z" fill="#d2d5c8"/>
+    <path d="M464 800H560L576 832H448Z" fill="#272d25"/>
+    <path d="M320 448 320 608C320 656 352 688 400 720L400 448Z" fill="none" stroke="#fffef0" stroke-width="13"/>
+  </g>
+  <g id="bin-slots" fill="#f4f5e9">
+    <path d="M384 464H416V608H384Z"/>
+    <path d="M464 464H496V704H464Z"/>
+    <path d="M544 464H576V704H544Z"/>
+    <path d="M624 464H656V608H624Z"/>
+  </g>
+  <g id="top-rim">
+    <path d="M272 288H752V368H272Z" fill="url(#lid-metal)" stroke="#34392f" stroke-linejoin="round" stroke-width="24"/>
+    <path d="M304 304H720V320H304Z" fill="#f4f4e8"/>
+    <path d="M288 352H736V384H288Z" fill="#777d70"/>
+    <path d="M304 368H720V384H304Z" fill="#e6e8da"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker DeleteRecord</dc:title>
+    <dc:description>Delete the current record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/DeleteRecord.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>DeleteRecord.png</legacy:originalFile>
+    <legacy:originalPath>Marker/DeleteRecord.png</legacy:originalPath>
+    <legacy:logicalName>DeleteRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>a8d5448a917713a952fcd590eda79c3a32de9f83e03986b407016f07762e1a36</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:13:14+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.806</legacy:fidelityIoU>
+    <legacy:fidelityMAE>35.85</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="192" y1="192" x2="640" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d1e5e7"/>
+      <stop offset=".5" stop-color="#8dafbd"/>
+      <stop offset="1" stop-color="#c3d3d7"/>
+    </linearGradient>
+    <linearGradient id="upper-face" x1="256" y1="256" x2="448" y2="544" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3f5f3"/>
+      <stop offset="1" stop-color="#c2d2d6"/>
+    </linearGradient>
+    <linearGradient id="lower-face" x1="256" y1="544" x2="384" y2="736" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e9f0ef"/>
+      <stop offset="1" stop-color="#b6cbd1"/>
+    </linearGradient>
+    <linearGradient id="upper-tail" x1="704" y1="320" x2="768" y2="544" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d3d9d8"/>
+      <stop offset="1" stop-color="#9daeb5"/>
+    </linearGradient>
+    <linearGradient id="lower-tail" x1="640" y1="480" x2="736" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d5dddc"/>
+      <stop offset="1" stop-color="#a4b6bd"/>
+    </linearGradient>
+  </defs>
+  <g id="outer-contour">
+    <path d="M320 186 608 464V272L902 544 608 768V624L320 832 173 675 243 560 173 445Z" fill="#eef2f1" stroke="url(#rim)" stroke-linejoin="round" stroke-width="29"/>
+  </g>
+  <g id="folded-silhouette">
+    <path d="M320 240 573 480 320 768 221 659 291 560 221 445Z" fill="#fff" stroke="url(#upper-face)" stroke-linejoin="round" stroke-width="24"/>
+  </g>
+  <g id="recessed-fold">
+    <path d="M320 285 320 720 506 483Z" fill="url(#lower-face)"/>
+    <path d="M320 285 506 483 352 451 352 694 320 720Z" fill="#f7faf9"/>
+    <path d="M320 285 352 451 506 483Z" fill="#dce6e7"/>
+    <path d="M352 451 506 483 352 694Z" fill="#d7e3e5"/>
+  </g>
+  <g id="arrowhead">
+    <path d="M627 307 861 544 627 730Z" fill="url(#upper-tail)" stroke="#26343a" stroke-linejoin="round" stroke-width="30"/>
+    <path d="M653 368 826 544 653 678Z" fill="url(#upper-tail)" stroke="#f2f5f3" stroke-linejoin="round" stroke-width="22"/>
+    <path d="M653 378 653 672 678 650V400Z" fill="#e5eceb" opacity=".7"/>
+  </g>
+  <g id="rim-highlights" fill="#fff" opacity=".85">
+    <path d="M221 445 320 240V272L246 445 314 566 294 589Z"/>
+    <path d="M234 672 320 778 573 496 566 531 320 800Z"/>
+    <path d="M320 186 608 464 576 451 320 218 195 445Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker LastRecord</dc:title>
+    <dc:description>Navigate to the last record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/LastRecord.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>LastRecord.png</legacy:originalFile>
+    <legacy:originalPath>Marker/LastRecord.png</legacy:originalPath>
+    <legacy:logicalName>LastRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>ac1b420a79e62bec0c4515879a659b371a372c0d7bc416bdd4e04c06369f2ed0</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:49+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7821</legacy:fidelityIoU>
+    <legacy:fidelityMAE>23.57</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

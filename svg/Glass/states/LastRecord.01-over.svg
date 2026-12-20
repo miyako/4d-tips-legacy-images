@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#68849f"/>
+      <stop offset=".5" stop-color="#7c96af"/>
+      <stop offset="1" stop-color="#5e7a97"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b7cbdd"/>
+      <stop offset=".35" stop-color="#a4bace"/>
+      <stop offset="1" stop-color="#91a9bf"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#cfe0f0"/>
+      <stop offset="1" stop-color="#c0d4e2"/>
+    </linearGradient>
+    <linearGradient id="pull" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#cfe0f0"/>
+      <stop offset=".55" stop-color="#c3d5e6"/>
+      <stop offset="1" stop-color="#9fb6c9"/>
+    </linearGradient>
+  </defs>
+  <g id="frame-shadow">
+    <path d="M171 21H853C939 21 981 64 981 149V832C981 917 939 960 853 960H171C85 960 43 917 43 832V149C43 64 85 21 171 21Z" fill="#345576" opacity=".2"/>
+    <path d="M171 43H853C932 43 960 85 960 160V832C960 907 917 939 853 939H171C96 939 64 896 64 832V160C64 85 96 43 171 43Z" fill="#345576" opacity=".25"/>
+  </g>
+  <g id="outer-frame">
+    <path d="M171 0H853C939 0 981 43 981 128V811C981 896 939 939 853 939H171C85 939 43 896 43 811V128C43 43 85 0 171 0Z" fill="url(#frame)"/>
+    <path d="M171 43H853C917 43 939 75 939 128V811C939 875 917 896 853 896H171C107 896 85 875 85 811V128C85 75 107 43 171 43Z" fill="url(#panel)" stroke="#c0d2e4" stroke-width="21"/>
+  </g>
+  <g id="frame-highlight">
+    <path d="M171 64H853C900 64 917 85 917 128V149C907 107 887 96 843 96H181C137 96 117 107 107 149V128C107 85 124 64 171 64Z" fill="#cfe0f0" opacity=".5"/>
+    <path d="M107 832C107 860 128 875 171 875H853C896 875 917 860 917 832V853C917 883 896 896 853 896H171C128 896 107 883 107 853Z" fill="#cfe0f0" opacity=".2"/>
+  </g>
+  <g id="document-shadow">
+    <path d="M363 277H597L725 405V811C725 832 713 843 693 843H256C235 843 224 832 224 811V405Z" fill="#748fa7" opacity=".45"/>
+    <path d="M384 256H597L725 384V811C725 832 713 832 693 832H256C235 832 224 811 224 789V405Z" fill="#91aabd" stroke="#7d98ac" stroke-width="11"/>
+  </g>
+  <g id="document-sheet">
+    <path d="M384 256H597L704 363V800H235V405Z" fill="url(#paper)" stroke="#87a3b3" stroke-linejoin="round" stroke-width="19"/>
+    <path d="M384 277H587L683 373V789H256V416Z" fill="none" stroke="#cfe0f0" opacity=".8" stroke-width="13"/>
+  </g>
+  <g id="document-lines" fill="#89a5b3">
+    <path d="M320 427H619V448H320Z"/>
+    <path d="M320 491H619V512H320Z"/>
+    <path d="M320 555H619V576H320Z"/>
+    <path d="M320 619H619V640H320Z"/>
+    <path d="M320 683H619V704H320Z"/>
+    <path d="M320 747H576V768H320Z"/>
+  </g>
+  <g id="pull-shadow">
+    <path d="M704 171C783 171 843 228 843 299 843 371 785 427 708 427 631 427 572 369 572 299 572 228 629 171 704 171Z" fill="#6f8ba4" opacity=".5"/>
+  </g>
+  <g id="pull-ring">
+    <path d="M704 149C777 149 832 205 832 277 832 350 777 405 704 405 631 405 576 350 576 277 576 205 631 149 704 149ZM704 188C653 188 614 228 614 277 614 329 653 369 704 369 755 369 794 329 794 277 794 228 755 188 704 188Z" fill="url(#pull)" fill-rule="evenodd" stroke="#728ea6" stroke-width="11"/>
+    <path d="M597 277C597 218 644 171 704 171 764 171 811 218 811 277 811 337 764 384 704 384 644 384 597 337 597 277Z" fill="none" stroke="#cfe0f0" opacity=".85" stroke-width="13"/>
+  </g>
+  <g id="pull-aperture">
+    <path d="M689 218C689 213 695 213 700 218L747 258C751 262 751 267 747 271L700 311C695 316 689 316 689 311Z" fill="#809ab2"/>
+    <path d="M689 218 700 228V299L689 311Z" fill="#67839d"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass LastRecord [over state 2/4]</dc:title>
+    <dc:description>Navigate to the last record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/LastRecord.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>LastRecord.png</legacy:originalFile>
+    <legacy:originalPath>Glass/LastRecord.png</legacy:originalPath>
+    <legacy:logicalName>LastRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>7af31a018f2a45e271b00f449284d99fe0793c8c5d97163bde64ab1be239c247</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:43:04+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Glass/LastRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.1306,0.3992,0.0775,52.2028;-0.0677,0.6365,-0.0258,85.4152;0.1745,0.3427,-0.0409,118.3749</legacy:colourMatrix>
+    <legacy:geometrySha256>3708708b70334569f5253393796ff1b01bbab70df254b2a1ad7368b2035c4bc1</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.9493</legacy:fidelityIoU>
+    <legacy:fidelityMAE>30.81</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

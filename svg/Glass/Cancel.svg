@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="192" viewBox="0 0 48 192" data-legacy-theme="Glass" data-legacy-file="Cancel.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>Glass Cancel</dc:title>
+        <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Cancel.png</dc:source>
+        <legacy:theme>Glass</legacy:theme>
+        <legacy:originalFile>Cancel.png</legacy:originalFile>
+        <legacy:originalPath>Glass/Cancel.png</legacy:originalPath>
+        <legacy:logicalName>Cancel</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:sourceSha256>960ba9acd2460690e59bb998c0ea973af637b49ee504445238f3ccb6a44a29bb</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T11:50:28+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>96c65730ad74f7b3b9cf5fc2a18cee3ce367ea5af08231b8a69ee0d7f574fa23</legacy:artworkSha256>
+        <legacy:artworkMaster>Glass/Cancel#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a5a5a5"/>
+      <stop offset=".48" stop-color="#777"/>
+      <stop offset="1" stop-color="#a5a5a5"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8b8b8"/>
+      <stop offset=".38" stop-color="#a4a4a4"/>
+      <stop offset="1" stop-color="#d0d0d0"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e4e4"/>
+      <stop offset="1" stop-color="#969696"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-cross-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c66a5d"/>
+      <stop offset="1" stop-color="#b74b3e"/>
+    </linearGradient>
+    <filter xmlns="http://www.w3.org/2000/svg" id="s0-icon-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-shadow">
+    <path d="M149 21H875Q992 21 992 139V853Q992 960 875 960H149Q32 960 32 853V139Q32 21 149 21Z" fill="#000" opacity=".3" filter="url(#s0-icon-shadow)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-frame">
+    <path d="M149 12H875Q981 12 981 119V841Q981 939 875 939H149Q43 939 43 841V119Q43 12 149 12Z" fill="url(#s0-rim)" stroke="#666" stroke-width="21"/>
+    <path d="M149 43H875Q951 43 951 119V841Q951 917 875 917H149Q64 917 64 841V119Q64 43 149 43Z" fill="#dedede"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-bevel">
+    <path d="M149 64H875Q928 64 928 128V192L875 149H149L96 192V128Q96 64 149 64Z" fill="url(#s0-top-bevel)"/>
+    <path d="M149 128H875L928 192V811Q928 896 843 896H181Q96 896 96 811V192Z" fill="url(#s0-face)"/>
+    <path d="M85 832Q85 896 149 896H875Q939 896 939 832V853Q939 917 875 917H149Q85 917 85 853Z" fill="#efefef" opacity=".65"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-cancel-symbol">
+    <path d="M341 256 512 427 683 256 768 341 597 512 768 683 683 768 512 597 341 768 256 683 427 512 256 341Z" fill="#fafafa" stroke="#777" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M352 288 512 448 672 288 725 341 565 512 725 672 672 725 512 565 352 725 299 672 459 512 299 341Z" fill="url(#s0-cross-fill)"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93a4bb"/>
+      <stop offset=".48" stop-color="#607496"/>
+      <stop offset="1" stop-color="#93a4bb"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8b8ca"/>
+      <stop offset=".38" stop-color="#92a3ba"/>
+      <stop offset="1" stop-color="#c2d1dd"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8e7ed"/>
+      <stop offset="1" stop-color="#8294af"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-cross-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#be7f6c"/>
+      <stop offset="1" stop-color="#af6351"/>
+    </linearGradient>
+    <filter xmlns="http://www.w3.org/2000/svg" id="s1-icon-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-button-shadow">
+    <path d="M149 21H875Q992 21 992 139V853Q992 960 875 960H149Q32 960 32 853V139Q32 21 149 21Z" fill="#000037" opacity=".3" filter="url(#s1-icon-shadow)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-button-frame">
+    <path d="M149 12H875Q981 12 981 119V841Q981 939 875 939H149Q43 939 43 841V119Q43 12 149 12Z" fill="url(#s1-rim)" stroke="#4d6288" stroke-width="21"/>
+    <path d="M149 43H875Q951 43 951 119V841Q951 917 875 917H149Q64 917 64 841V119Q64 43 149 43Z" fill="#d2e0e9"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-button-bevel">
+    <path d="M149 64H875Q928 64 928 128V192L875 149H149L96 192V128Q96 64 149 64Z" fill="url(#s1-top-bevel)"/>
+    <path d="M149 128H875L928 192V811Q928 896 843 896H181Q96 896 96 811V192Z" fill="url(#s1-face)"/>
+    <path d="M85 832Q85 896 149 896H875Q939 896 939 832V853Q939 917 875 917H149Q85 917 85 853Z" fill="#e4f2f6" opacity=".65"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-cancel-symbol">
+    <path d="M341 256 512 427 683 256 768 341 597 512 768 683 683 768 512 597 341 768 256 683 427 512 256 341Z" fill="#f0feff" stroke="#607496" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M352 288 512 448 672 288 725 341 565 512 725 672 672 725 512 565 352 725 299 672 459 512 299 341Z" fill="url(#s1-cross-fill)"/>
+  </g>
+</g>
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93a4bb"/>
+      <stop offset=".48" stop-color="#607496"/>
+      <stop offset="1" stop-color="#93a4bb"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8b8ca"/>
+      <stop offset=".38" stop-color="#92a3ba"/>
+      <stop offset="1" stop-color="#c2d1dd"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8e7ed"/>
+      <stop offset="1" stop-color="#8294af"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-cross-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#be7f6c"/>
+      <stop offset="1" stop-color="#af6351"/>
+    </linearGradient>
+    <filter xmlns="http://www.w3.org/2000/svg" id="s2-icon-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-button-shadow">
+    <path d="M149 21H875Q992 21 992 139V853Q992 960 875 960H149Q32 960 32 853V139Q32 21 149 21Z" fill="#000037" opacity=".3" filter="url(#s2-icon-shadow)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-button-frame">
+    <path d="M149 12H875Q981 12 981 119V841Q981 939 875 939H149Q43 939 43 841V119Q43 12 149 12Z" fill="url(#s2-rim)" stroke="#4d6288" stroke-width="21"/>
+    <path d="M149 43H875Q951 43 951 119V841Q951 917 875 917H149Q64 917 64 841V119Q64 43 149 43Z" fill="#d2e0e9"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-button-bevel">
+    <path d="M149 64H875Q928 64 928 128V192L875 149H149L96 192V128Q96 64 149 64Z" fill="url(#s2-top-bevel)"/>
+    <path d="M149 128H875L928 192V811Q928 896 843 896H181Q96 896 96 811V192Z" fill="url(#s2-face)"/>
+    <path d="M85 832Q85 896 149 896H875Q939 896 939 832V853Q939 917 875 917H149Q85 917 85 853Z" fill="#e4f2f6" opacity=".65"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-cancel-symbol">
+    <path d="M341 256 512 427 683 256 768 341 597 512 768 683 683 768 512 597 341 768 256 683 427 512 256 341Z" fill="#f0feff" stroke="#607496" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M352 288 512 448 672 288 725 341 565 512 725 672 672 725 512 565 352 725 299 672 459 512 299 341Z" fill="url(#s2-cross-fill)"/>
+  </g>
+</g>
+  <g id="state-03-disabled" transform="translate(0 144) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#969698"/>
+      <stop offset=".48" stop-color="#6f6f74"/>
+      <stop offset="1" stop-color="#969698"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a6a6a6"/>
+      <stop offset=".38" stop-color="#959597"/>
+      <stop offset="1" stop-color="#babab9"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cacbc9"/>
+      <stop offset="1" stop-color="#89898c"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-cross-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9aa9f"/>
+      <stop offset="1" stop-color="#9b9d8f"/>
+    </linearGradient>
+    <filter xmlns="http://www.w3.org/2000/svg" id="s3-icon-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-button-shadow">
+    <path d="M149 21H875Q992 21 992 139V853Q992 960 875 960H149Q32 960 32 853V139Q32 21 149 21Z" fill="#0c0b18" opacity=".3" filter="url(#s3-icon-shadow)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-button-frame">
+    <path d="M149 12H875Q981 12 981 119V841Q981 939 875 939H149Q43 939 43 841V119Q43 12 149 12Z" fill="url(#s3-rim)" stroke="#616167" stroke-width="21"/>
+    <path d="M149 43H875Q951 43 951 119V841Q951 917 875 917H149Q64 917 64 841V119Q64 43 149 43Z" fill="#c5c6c4"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-button-bevel">
+    <path d="M149 64H875Q928 64 928 128V192L875 149H149L96 192V128Q96 64 149 64Z" fill="url(#s3-top-bevel)"/>
+    <path d="M149 128H875L928 192V811Q928 896 843 896H181Q96 896 96 811V192Z" fill="url(#s3-face)"/>
+    <path d="M85 832Q85 896 149 896H875Q939 896 939 832V853Q939 917 875 917H149Q85 917 85 853Z" fill="#d4d4d1" opacity=".65"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-cancel-symbol">
+    <path d="M341 256 512 427 683 256 768 341 597 512 768 683 683 768 512 597 341 768 256 683 427 512 256 341Z" fill="#ddddda" stroke="#6f6f74" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M352 288 512 448 672 288 725 341 565 512 725 672 672 725 512 565 352 725 299 672 459 512 299 341Z" fill="url(#s3-cross-fill)"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="glass-shading" x1="73" y1="494" x2="910" y2="585" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#998b7a" stop-opacity=".66"/>
+      <stop offset=".2" stop-color="#b7b6bb" stop-opacity=".55"/>
+      <stop offset=".65" stop-color="#c0c5d3" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#a29587" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="milk-shading" x1="146" y1="585" x2="878" y2="695" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c1c4ce"/>
+      <stop offset=".58" stop-color="#c1c5cf"/>
+      <stop offset="1" stop-color="#b7b2b0"/>
+    </linearGradient>
+    <linearGradient id="base-shading" x1="219" y1="731" x2="731" y2="951" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a69583"/>
+      <stop offset="1" stop-color="#927f6a"/>
+    </linearGradient>
+    <linearGradient id="emblem-shading" x1="512" y1="494" x2="805" y2="878" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3c4465"/>
+      <stop offset=".55" stop-color="#172653"/>
+      <stop offset="1" stop-color="#0e1f4c"/>
+    </linearGradient>
+  </defs>
+  <g id="vessel">
+    <path fill="url(#glass-shading)" stroke="#8f8b8a" d="M59 265C59 146 274 55 512 55 750 55 965 128 965 238L878 827C869 919 713 974 512 974 311 974 155 919 137 823Z" stroke-width="14"/>
+  </g>
+  <g id="cream-back">
+    <path fill="#c1c6d2" d="M78 315C146 379 311 430 512 430 722 430 878 370 942 293L914 530C832 571 745 567 649 549 430 512 238 549 110 631Z"/>
+    <path fill="#b4ada8" opacity=".5" d="M82 366C238 466 402 471 567 453 736 439 855 384 937 315L919 389C786 498 539 503 361 475 238 462 146 434 91 398Z"/>
+  </g>
+  <g id="milk">
+    <path fill="url(#milk-shading)" d="M114 640C229 567 375 539 539 539 695 539 832 567 914 517L878 827C869 896 704 951 512 951 329 951 178 905 151 823Z"/>
+    <path fill="#c9d4e9" opacity=".42" d="M123 649C238 585 375 562 512 562 658 562 805 585 905 544L891 640C773 622 645 608 512 617 347 617 219 663 137 713Z"/>
+  </g>
+  <g id="bottom-shadow">
+    <path fill="url(#base-shading)" d="M146 786C206 709 347 663 507 658 677 649 805 686 887 741L873 832C859 905 704 955 512 955 329 955 183 910 155 837Z"/>
+    <path fill="#b3a18d" opacity=".55" d="M151 791C219 704 370 658 512 658 672 658 814 695 887 745L882 777C795 709 663 677 507 681 352 686 224 727 155 814Z"/>
+  </g>
+  <g id="glass-base">
+    <path fill="#b4afad" opacity=".7" d="M160 841C219 914 366 942 517 942 690 942 818 896 869 841 850 914 695 965 512 965 334 965 183 919 160 841Z"/>
+    <path fill="none" stroke="#8b7e6e" d="M146 823C165 910 325 960 512 960 699 960 859 910 878 827" stroke-width="14"/>
+  </g>
+  <g id="vessel-rim">
+    <path fill="none" stroke="#9a8872" d="M59 265C59 146 274 55 512 55 750 55 965 128 965 238 965 347 750 434 512 434 274 434 59 366 59 265Z" stroke-width="17"/>
+    <path fill="none" stroke="#c9d6f0" d="M82 261C82 160 283 78 512 78 741 78 942 146 942 238 942 334 741 411 512 411 283 411 82 338 82 261Z" stroke-width="14"/>
+    <path fill="none" stroke="#b2aead" d="M78 320C146 389 315 430 512 430 699 430 859 379 933 311" stroke-width="12"/>
+  </g>
+  <g id="recycling-emblem">
+    <path fill="url(#emblem-shading)" d="M494 654C494 549 558 471 654 471 690 471 722 480 750 503L809 434 805 645 640 645 690 585C654 553 603 553 567 585 539 603 521 631 517 658Z"/>
+    <path fill="url(#emblem-shading)" d="M512 709 681 699 635 763C622 782 631 800 654 800 713 800 768 745 809 681L837 699C805 805 722 882 622 882 590 882 562 873 539 855L512 910Z"/>
+    <path fill="#5e6278" opacity=".65" d="M512 699 672 695 658 718 526 727 526 869 512 896Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP DeleteSelection [disabled state 4/4]</dc:title>
+    <dc:description>Delete the selected record(s).</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/DeleteSelection.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>DeleteSelection.png</legacy:originalFile>
+    <legacy:originalPath>XP/DeleteSelection.png</legacy:originalPath>
+    <legacy:logicalName>DeleteSelection</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>85a9ae1ca42a2cb402336ca2bb35065bda326ba3f2c64788494aec388ebab27c</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:16:12+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/DeleteSelection#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.9538,-0.0637,-0.0124,-23.796;0.6755,-0.0027,0.2576,-14.6941;0.1425,0.2797,0.6024,-0.8169</legacy:colourMatrix>
+    <legacy:geometrySha256>637a73b8d0aa15964d3ecf42ce4b27a79da64f2e0bc09918f67fdba66150c354</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8919</legacy:fidelityIoU>
+    <legacy:fidelityMAE>27.08</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

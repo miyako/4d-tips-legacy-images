@@ -5,6 +5,9 @@ archive of 4D 2004 resources converted to PNG
 * "ShowSubset" and "Report" icons are missing for São Paulo and Philadelphia.
 * "NextPage" and "PreviousPage" only exists for Nostalgia and OS X.
 
+The PNGs are the untouched archive. Their **SVG renditions** live in
+[`svg/`](svg/index.json) — see [SVG renditions](#svg-renditions) below.
+
 |Icon|São Paulo|Philadelphia|Marker|XP|Nostalgia|&nbsp; &nbsp; &nbsp;OS&nbsp;X&nbsp; &nbsp; &nbsp;|Glass|
 |:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Cancel|<img src="São Paulo/Cancel.png" />|<img src="Philadelphia/Cancel.png" />|<img src="Marker/Cancel.png" />|<img src="XP/Cancel.png" />|<img src="Nostalgia/Cancel.png" />|<img src="OS X/Cancel.png" />|<img src="Glass/Cancel.png" />|
@@ -29,3 +32,42 @@ archive of 4D 2004 resources converted to PNG
 |ShowAll|<img src="São Paulo/ShowAll.png" />|<img src="Philadelphia/ShowAll.png" />|<img src="Marker/ShowAll.png" />|<img src="XP/ShowAll.png" />||<img src="OS X/ShowAll.png" />|<img src="Glass/ShowAll.png" />|
 |ShowSubset|||<img src="Marker/ShowSubset.png" />|<img src="XP/ShowSubset.png" />||<img src="OS X/ShowSubset.png" />|<img src="Glass/ShowSubset.png" />|
 |Validate|<img src="São Paulo/Validate.png" />|<img src="Philadelphia/Validate.png" />|<img src="Marker/Validate.png" />|<img src="XP/Validate.png" />|<img src="Nostalgia/Validate.png" />|<img src="OS X/Validate.png" />|<img src="Glass/Validate.png" />|
+
+## SVG renditions
+
+Every PNG of this archive also exists as an editable SVG generated with
+[Unlimited-SVG](https://github.com/miyako/Unlimited-SVG) (Baidu's image→SVG
+model, run locally through `llama-mtmd-cli`). Identity is preserved: each file
+keeps its theme, its original file name, its logical icon name and its button
+state, both in the folder layout and inside the document's metadata.
+
+| Path | Contents |
+|:-|:-|
+| `svg/<theme>/<icon>.svg` | one SVG per PNG, same name and geometry — a 4-state strip stays a 4-state strip (`#state-00-enabled` … `#state-03-disabled`) |
+| `svg/<theme>/states/<icon>.<nn>-<role>.svg` | the individual button states as standalone icons (48×48, 32×32, …) for modern 4D buttons |
+| `svg/index.json` | lookup by theme + icon name, or by the original `theme/file.png` path |
+| `svg/manifest.json` | provenance and QC record for all 431 converted cells |
+| `svg/catalog.json` | inventory of the 140 source PNGs (hashes, sprite layout, per-state evidence) |
+| `svg/contact-sheet.html` | side-by-side review of every PNG against its SVG |
+| `svg/state-proof.png` | the same artwork in all four states, legacy cell beside its SVG (`tools/proof.py`) |
+| `svg/previews/` | per-cell source-vs-render images used for scoring |
+
+The 48×192 and 32×128 files are four-state button strips (enabled / over /
+down / disabled), which is why 140 PNGs yield 431 vector cells.
+
+Each icon is drawn **once**: only the `enabled` cell comes from the model, and
+`over`, `down` and `disabled` are that same artwork recoloured by a transform
+measured on the legacy cells (brightening, dimming, desaturation — and a 1 px
+press offset where the 2004 art really moves). All four states of an icon
+therefore share one geometry, which `legacy:geometrySha256` proves and
+`tools/verify.py` enforces. `svg/index.json` exposes it as `artwork.shared`.
+
+Fidelity is scored against the source pixels of every cell: mean IoU **0.844**
+(Glass 0.90, Hi Tech 0.85, XP 0.80, OS X 0.80, … Nostalgia 0.63 — the smallest
+resources are the hardest). The per-file numbers are in `svg/manifest.json` and
+inside each document.
+
+Process, provenance model, QC methodology and caveats:
+[DOCS/SVG-CONVERSION.md](DOCS/SVG-CONVERSION.md). The pipeline is repeatable
+with `tools/build_catalog.py`, `tools/convert.py`, `tools/compose.py` and
+`tools/verify.py`.

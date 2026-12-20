@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9898a3"/>
+      <stop offset=".55" stop-color="#989ba0"/>
+      <stop offset="1" stop-color="#97a09e"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7ea3c3"/>
+      <stop offset="1" stop-color="#72aad0"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9798a4"/>
+      <stop offset="1" stop-color="#97a39c"/>
+    </linearGradient>
+    <g id="short-print" fill="#96ad97">
+      <path d="M0 0H37V9H0ZM43 0H68V9H43ZM73 0H119V9H73ZM124 0H154V9H124ZM158 0H201V9H158Z"/>
+      <path d="M9 15H55V24H9ZM60 15H85V24H60ZM90 15H133V24H90ZM139 15H188V24H139Z"/>
+    </g>
+    <g id="small-print" fill="#97ab95">
+      <path d="M0 0H26V9H0ZM32 0H51V9H32ZM58 0H90V9H58ZM96 0H111V9H96ZM116 0H154V9H116Z"/>
+    </g>
+  </defs>
+  <g id="press-offset" transform="translate(0 -0.046875)">
+    <g id="paper-shadow">
+      <path fill="#98a09c" opacity=".35" d="M213 213 708 111 951 777 375 973 265 725 81 503Z"/>
+    </g>
+    <g id="rear-sheets">
+      <path fill="#97a898" stroke="#98a698" d="M201 201 678 90 934 768 358 956 256 708 73 465Z" stroke-width="9"/>
+      <path fill="#989aa1" stroke="#98a19a" d="M196 209 674 102 913 755 358 922 256 689 77 457Z" stroke-width="7"/>
+      <path fill="#97a29c" d="M85 329 205 273 230 343 111 401Z"/>
+      <path fill="#9899a1" d="M205 201 324 177 348 256 230 290Z"/>
+      <path fill="#95a999" d="M230 218 265 209 273 241 239 251Z"/>
+      <path fill="#98a198" stroke="#97a695" d="M273 188 666 96 691 183 297 282Z" stroke-width="7"/>
+      <path fill="#979d9c" d="M290 198 655 113 666 143 299 230Z"/>
+    </g>
+    <g id="main-sheet-shadow">
+      <path fill="#96a798" opacity=".5" d="M329 230 713 143 922 759 375 934 324 896Z"/>
+    </g>
+    <g id="main-sheet">
+      <path fill="url(#paper)" stroke="#98a399" stroke-linejoin="round" d="M324 218 700 128 905 749 367 913 324 860Z" stroke-width="9"/>
+      <path fill="#9897a6" opacity=".65" d="M333 222 691 137 700 171 341 256Z"/>
+      <path fill="#97a39a" opacity=".65" d="M862 666 905 749 367 913 352 879 864 730Z"/>
+    </g>
+    <g id="document-print" transform="translate(343 239) rotate(-14)">
+      <use href="#small-print"/>
+      <use href="#small-print" transform="translate(9 32)"/>
+      <use href="#short-print" transform="translate(0 73)"/>
+      <use href="#short-print" transform="translate(0 113)"/>
+      <use href="#short-print" transform="translate(0 154)"/>
+      <use href="#short-print" transform="translate(0 196)"/>
+      <use href="#short-print" transform="translate(0 265)"/>
+      <use href="#short-print" transform="translate(0 307)"/>
+      <use href="#short-print" transform="translate(0 348)"/>
+      <use href="#short-print" transform="translate(0 389)"/>
+      <use href="#short-print" transform="translate(0 430)"/>
+      <use href="#short-print" transform="translate(0 471)"/>
+      <use href="#short-print" transform="translate(0 512)"/>
+      <use href="#short-print" transform="translate(0 553)"/>
+      <use href="#short-print" transform="translate(0 594)"/>
+      <use href="#short-print" transform="translate(0 635)"/>
+      <use href="#short-print" transform="translate(0 676)"/>
+    </g>
+    <g id="blue-arrow-shadow">
+      <path fill="#81acb6" opacity=".3" d="M85 478 290 311 314 358 700 358 700 579 316 614 311 713Z"/>
+    </g>
+    <g id="blue-arrow">
+      <path fill="url(#blue)" stroke="#76aacd" stroke-linejoin="round" d="M77 461 282 299 307 350 691 348 691 567 305 604 299 700Z" stroke-width="7"/>
+      <path fill="#869fb8" opacity=".8" d="M85 461 282 307 294 331 102 474Z"/>
+      <path fill="#82a1bf" opacity=".65" d="M111 480 305 374 678 369 676 386 311 393 124 495Z"/>
+      <path fill="#6faed2" opacity=".45" d="M290 599 301 686 311 604 691 567 691 553Z"/>
+    </g>
+    <g id="arrow-fold">
+      <path fill="#75accc" opacity=".6" d="M282 299 307 350 324 580 299 700 290 529Z"/>
+      <path fill="url(#fold)" d="M282 299 307 350 316 572 299 700 294 495Z"/>
+      <path fill="#9699a8" d="M282 299 290 324 300 495 299 700 290 529Z"/>
+      <path fill="#7ba6c5" d="M307 350 324 580 299 700 314 561Z"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X PreviousRecord [down state 3/4]</dc:title>
+    <dc:description>Navigate to the previous record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/PreviousRecord.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>PreviousRecord.png</legacy:originalFile>
+    <legacy:originalPath>OS X/PreviousRecord.png</legacy:originalPath>
+    <legacy:logicalName>PreviousRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>0f3716f3a7f10767e872297c2a850fbcfa7d61a313ea8995b4f15088babd6907</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:34:58+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/PreviousRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.4951,-0.4247,-0.0825,154.6114;-0.1617,0.0999,-0.0617,182.8374;-0.2843,-0.5581,0.9414,140.9088</legacy:colourMatrix>
+    <legacy:geometrySha256>d61f65df4b5cb82bb85dc27ffc3bcf94798597e8d545a3f8d7013d13b86fba00</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8248</legacy:fidelityIoU>
+    <legacy:fidelityMAE>20.11</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

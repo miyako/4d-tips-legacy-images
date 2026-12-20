@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="plateFill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#adb0c6"/>
+      <stop offset="1" stop-color="#97a5b0"/>
+    </linearGradient>
+    <linearGradient id="sideFill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a8aec0"/>
+      <stop offset="1" stop-color="#8ca0a4"/>
+    </linearGradient>
+    <linearGradient id="frontFill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9eaab7"/>
+      <stop offset="1" stop-color="#829c99"/>
+    </linearGradient>
+    <linearGradient id="uprightFill" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#50af48"/>
+      <stop offset="1" stop-color="#2ba634"/>
+    </linearGradient>
+    <linearGradient id="crossFill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6aaf57"/>
+      <stop offset="1" stop-color="#4aa839"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0.046875)">
+    <g id="platform" stroke="#80918a" stroke-linejoin="round">
+      <path d="M33 556 519 410 991 563 519 737Z" fill="url(#plateFill)" stroke-width="23"/>
+      <path d="M33 556 519 737V967L33 748Z" fill="#9ea8b4" stroke-width="23"/>
+      <path d="M519 737 991 563V770L519 967Z" fill="url(#frontFill)" stroke-width="23"/>
+      <path d="M68 576 492 743V920L68 735Z" fill="#acafc1" stroke="none"/>
+    </g>
+    <g id="platform-recess" stroke-linejoin="round">
+      <path d="M140 548 512 436 895 560 512 694Z" fill="#91a0a1" stroke="#819488" stroke-width="18"/>
+      <path d="M187 552 512 459 845 563 512 667Z" fill="#a6adbc" stroke="#aeb1c4" stroke-width="18"/>
+      <path d="M187 552 512 667 512 625 256 540Z" fill="#899d9d"/>
+      <path d="M512 625 845 532 845 563 512 667Z" fill="#869b96"/>
+      <path d="M256 540 512 459 845 532 512 625Z" fill="#9eabb3" stroke="#86998a" stroke-width="15"/>
+      <path d="M298 550 512 481 780 551 512 631Z" fill="#a9afbd"/>
+      <path d="M298 550 512 631 780 551" fill="none" stroke="#b0b2ca" stroke-width="18"/>
+    </g>
+    <g id="platform-edge-details">
+      <path d="M57 597 484 757V921L57 739Z" fill="none" stroke="#b0b2ca" stroke-width="18"/>
+      <path d="M552 766 951 608V740L552 905Z" fill="none" stroke="#a6afba" stroke-width="18"/>
+      <path d="M572 783 930 641V712L572 854Z" fill="#5ca23c" stroke="#659655" stroke-width="14"/>
+      <path d="M596 788 905 670V702L596 819Z" fill="#7aa957"/>
+      <path d="M608 798 890 689" fill="none" stroke="#95b085" stroke-width="15"/>
+      <path d="M516 737V951" fill="none" stroke="#adb0c2" stroke-width="18"/>
+    </g>
+    <g id="cross-shadow">
+      <path d="M606 534 752 492 883 556 739 610 601 565Z" fill="#6f8f63" opacity=".24"/>
+    </g>
+    <g id="upright-cross">
+      <path d="M603 57H752V223H931V374H752V550H603V374H431V223H603Z" fill="url(#uprightFill)" stroke="#4e9952" stroke-linejoin="round" stroke-width="20"/>
+      <path d="M623 76H732V243H912V354H732V530H623V354H451V243H623Z" fill="none" stroke="#72b167" stroke-width="18"/>
+      <path d="M623 76H732V243H623Z" fill="url(#crossFill)" stroke="#48a441" stroke-width="15"/>
+      <path d="M623 354H732V530H623Z" fill="url(#crossFill)" stroke="#48a441" stroke-width="15"/>
+      <path d="M612 86V228M612 368V520" fill="none" stroke="#8db17c" stroke-width="15"/>
+      <path d="M742 254H905V345" fill="none" stroke="#53ae45" stroke-width="15"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP NewRecord [over state 2/4]</dc:title>
+    <dc:description>Create a new record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/NewRecord.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>NewRecord.png</legacy:originalFile>
+    <legacy:originalPath>XP/NewRecord.png</legacy:originalPath>
+    <legacy:logicalName>NewRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>88318b83f1b4847ba5082b1cdeddb2ac35368c00ae74b75f77d839e748bb02bf</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:19:23+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/NewRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>1.4831,-0.953,-0.1851,88.2644;-0.1078,0.4352,-0.0411,104.7148;-0.234,-0.4593,1.1949,73.9554</legacy:colourMatrix>
+    <legacy:geometrySha256>16d8bb472e92c42a3969190fcfbdd12d6f69891032d7efc36cf917adcf5cf563</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8333</legacy:fidelityIoU>
+    <legacy:fidelityMAE>24.68</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

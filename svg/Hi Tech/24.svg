@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="case-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ededed"/>
+      <stop offset=".48" stop-color="#d5d5d5"/>
+      <stop offset="1" stop-color="#bdbdbd"/>
+    </linearGradient>
+    <linearGradient id="panel-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aaa"/>
+      <stop offset="1" stop-color="#929292"/>
+    </linearGradient>
+    <linearGradient id="label-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b5b5b5"/>
+      <stop offset="1" stop-color="#d0d0d0"/>
+    </linearGradient>
+  </defs>
+  <g id="housing">
+    <path d="M79 186H945Q998 186 998 239V785Q998 838 945 838H79Q26 838 26 785V239Q26 186 79 186Z" fill="url(#case-shading)" stroke="#777" stroke-width="13"/>
+    <path d="M85 209H939Q976 209 976 247V774Q976 812 939 812H85Q48 812 48 774V247Q48 209 85 209Z" fill="none" stroke="#fafafa" stroke-width="18"/>
+  </g>
+  <g id="upper-panel">
+    <path d="M102 244H922V556H102Z" fill="url(#panel-shading)" stroke="#888" stroke-width="13"/>
+    <path d="M128 269H896V529H128Z" fill="none" stroke="#c5c5c5" stroke-width="13"/>
+  </g>
+  <g id="display">
+    <path d="M316 273H708V529H316Z" fill="#e7e7e7" stroke="#666" stroke-width="13"/>
+    <path d="M341 299H683V503H341Z" fill="#303030"/>
+    <path d="M363 320H661V350H363ZM363 375H661V405H363ZM363 431H661V461H363ZM363 486H661V499H363Z" fill="#c7c7c7"/>
+    <path d="M350 311H674V320H350Z" fill="#fafafa"/>
+  </g>
+  <g id="panel-details">
+    <path d="M171 294H239V311H171ZM171 363H239V380H171ZM171 431H239V448H171Z" fill="#dedede"/>
+    <path d="M768 290H853V307H768ZM768 358H853V375H768ZM768 427H853V444H768Z" fill="#c3c3c3"/>
+    <path d="M256 282H273V316H256ZM256 358H273V393H256ZM256 435H273V469H256Z" fill="#777"/>
+  </g>
+  <g id="lower-label">
+    <path d="M154 572H870V751H154Z" fill="url(#label-shading)" stroke="#777" stroke-width="13"/>
+    <path d="M179 597H845V725H179Z" fill="none" stroke="#e1e1e1" stroke-width="13"/>
+    <path d="M205 623H819V640H205ZM205 683H819V700H205Z" fill="#929292"/>
+    <path d="M205 649H819V666H205Z" fill="#d0d0d0"/>
+  </g>
+  <g id="housing-highlights">
+    <path d="M85 777H939V794H85Z" fill="#eee" opacity=".7"/>
+    <path d="M939 239H956V768H939Z" fill="#f4f4f4" opacity=".65"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Hi Tech 24</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 24); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Hi Tech/24.png</dc:source>
+    <legacy:theme>Hi Tech</legacy:theme>
+    <legacy:originalFile>24.png</legacy:originalFile>
+    <legacy:originalPath>Hi Tech/24.png</legacy:originalPath>
+    <legacy:resourceId>24</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x22</legacy:cell>
+    <legacy:sourceSha256>d4e304ee6cdd18c2a2da089374f55950f27fb822c26553dc81e2fd2a5edc9da1</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:16+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9085</legacy:fidelityIoU>
+    <legacy:fidelityMAE>53.82</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a0acac"/>
+      <stop offset="1" stop-color="#999e9e"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9ba5a5"/>
+      <stop offset="1" stop-color="#94989a"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#949d99"/>
+      <stop offset="1" stop-color="#8b8e89"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8aa8b4"/>
+      <stop offset=".55" stop-color="#98acb1"/>
+      <stop offset="1" stop-color="#86a3b0"/>
+    </linearGradient>
+    <linearGradient id="cross" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ed5534"/>
+      <stop offset="1" stop-color="#f83d30"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0.046875)">
+    <g id="box-shadow" fill="#9ca3a2" opacity=".55">
+      <path d="M46 730 517 978 983 763 983 814 523 1006 41 773Z"/>
+    </g>
+    <g id="box">
+      <path d="M41 567 517 791 517 978 41 751Z" fill="url(#front)" stroke="#908e8f" stroke-linejoin="round" stroke-width="18"/>
+      <path d="M517 791 983 576 983 763 517 978Z" fill="url(#side)" stroke="#8c8b88" stroke-linejoin="round" stroke-width="18"/>
+      <path d="M46 567 517 791 517 905 46 680Z" fill="#9492a3"/>
+      <path d="M517 791 978 576 978 677 517 905Z" fill="#979f9b"/>
+    </g>
+    <g id="box-lid">
+      <path d="M41 567 512 402 983 576 517 791Z" fill="url(#lid)" stroke="#908e8d" stroke-linejoin="round" stroke-width="20"/>
+      <path d="M123 567 512 430 901 576 517 751Z" fill="#9da8a7" stroke="#939493" stroke-linejoin="round" stroke-width="13"/>
+      <path d="M201 567 512 457 825 576 517 712Z" fill="#939695"/>
+      <path d="M242 567 512 478 783 576 517 692Z" fill="#a0aaa9" stroke="#989f9c" stroke-width="13"/>
+    </g>
+    <g id="lid-inset">
+      <path d="M329 567 507 503 721 581 539 661Z" fill="#929695" stroke="#969c99" stroke-width="9"/>
+      <path d="M366 564 507 517 684 581 539 640Z" fill="url(#glass)" stroke="#8d9292" stroke-width="11"/>
+      <path d="M379 567 507 523 664 581 535 631Z" fill="#9bacaf" opacity=".65"/>
+    </g>
+    <g id="front-inset">
+      <path d="M576 805 942 649 942 726 576 885Z" fill="#8a918b" stroke="#9ca8a2" stroke-linejoin="round" stroke-width="14"/>
+      <path d="M604 814 915 680 915 717 604 853Z" fill="url(#glass)"/>
+      <path d="M608 818 915 684 915 696 608 832Z" fill="#9fafa7" opacity=".85"/>
+    </g>
+    <g id="front-edge-highlight">
+      <path d="M512 805 546 791 546 951 512 965Z" fill="#a0aca4"/>
+      <path d="M64 689 478 896 478 928 64 719Z" fill="#a1aca9" opacity=".85"/>
+      <path d="M78 727 457 914 457 928 78 742Z" fill="#9a9d9b"/>
+    </g>
+    <g id="rejection-mark">
+      <path d="M391 120 581 303 756 172 775 192 608 328 829 544 809 567 583 352 402 523 379 503 559 326 375 147Z" fill="url(#cross)" stroke="#ee4635" stroke-linejoin="round" stroke-width="8"/>
+      <path d="M397 132 576 311 761 181 766 188 581 326Z" fill="#d27b49" opacity=".8"/>
+      <path d="M386 501 571 331 579 340 397 512Z" fill="#e2463c" opacity=".65"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Cancel [over state 2/4]</dc:title>
+    <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Cancel.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Cancel.png</legacy:originalFile>
+    <legacy:originalPath>XP/Cancel.png</legacy:originalPath>
+    <legacy:logicalName>Cancel</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>bfa9b81974cd673755f67c96f36853258f93ac7d869758d9dad242707e418298</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:15:09+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/Cancel#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.5714,-0.3703,-0.0719,128.8266;-0.2385,0.6575,-0.0909,90.744;-0.2305,-0.4526,0.9687,103.7584</legacy:colourMatrix>
+    <legacy:geometrySha256>ed9b1ec651a02033c5cdba14df034b0372a276b4e73254d3b9c5aa1a73901e5a</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.7952</legacy:fidelityIoU>
+    <legacy:fidelityMAE>23.66</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

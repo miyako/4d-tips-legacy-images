@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="arrow-fill" x1="0" y1="96" x2="0" y2="768" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#44473f"/>
+      <stop offset=".5" stop-color="#3b3b3b"/>
+      <stop offset="1" stop-color="#2f2d33"/>
+    </linearGradient>
+    <linearGradient id="divider-fill" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2f2f2e"/>
+      <stop offset=".5" stop-color="#3c3c3c"/>
+      <stop offset="1" stop-color="#2c2b2a"/>
+    </linearGradient>
+  </defs>
+  <g id="vertical-divider">
+    <path d="M0 0H128V1024H0Z" fill="url(#divider-fill)"/>
+    <path d="M0 0H32V1024H0Z" fill="#242322"/>
+  </g>
+  <g id="left-pointing-arrow">
+    <path d="M224 512 480 160V352H896V672H480V864Z" fill="url(#arrow-fill)" stroke="#090804" stroke-linejoin="round" stroke-width="38"/>
+    <path d="M272 512 448 269V384H864V416H448V320L288 512Z" fill="#424341" opacity=".8"/>
+    <path d="M288 544 448 768V640H864V608H416V704Z" fill="#29272c" opacity=".65"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia FirstRecord [disabled state 4/4]</dc:title>
+    <dc:description>Navigate to the first record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/FirstRecord.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>FirstRecord.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/FirstRecord.png</legacy:originalPath>
+    <legacy:logicalName>FirstRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,32x32</legacy:cell>
+    <legacy:sourceSha256>e883ec73adfad16f406b7d19de30158500c916ea78cb68d3b69270cfaef58a6e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:11+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/FirstRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>-0.0739,0.2541,0.0494,5.0064;-0.1088,0.3848,-0.0415,3.8777;-0.0045,-0.0088,0.268,-0.3117</legacy:colourMatrix>
+    <legacy:geometrySha256>0a4e285b0b184beeb7c982a8ed983cfcc2b89384d814cbb9a26d2b32cee0f07e</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.6573</legacy:fidelityIoU>
+    <legacy:fidelityMAE>45.69</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

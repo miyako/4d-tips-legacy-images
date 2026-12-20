@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#777"/>
+      <stop offset=".5" stop-color="#4a4a4a"/>
+      <stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#f0f0f0"/>
+      <stop offset=".17" stop-color="#c4c4c4"/>
+      <stop offset=".45" stop-color="#a8a8a8"/>
+      <stop offset=".82" stop-color="#c6c6c6"/>
+      <stop offset="1" stop-color="#dedede"/>
+    </linearGradient>
+    <linearGradient id="top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#a0a0a0"/>
+    </linearGradient>
+    <linearGradient id="left-bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f5f5f5"/>
+      <stop offset="1" stop-color="#aaa"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6cc747"/>
+      <stop offset=".4" stop-color="#43a72d"/>
+      <stop offset=".75" stop-color="#2e7b1e"/>
+      <stop offset="1" stop-color="#28601c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a6b0b5"/>
+      <stop offset=".45" stop-color="#8e9da5"/>
+      <stop offset="1" stop-color="#7f909a"/>
+    </linearGradient>
+    <radialGradient id="ground-shadow">
+      <stop stop-color="#000" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="cast-shadow">
+    <ellipse cx="512" cy="907" rx="480" ry="96" fill="url(#ground-shadow)"/>
+    <path d="M85 64H939Q992 64 992 128V896Q992 960 928 960H96Q32 960 32 896V128Q32 64 85 64Z" fill="#000" opacity=".12"/>
+  </g>
+  <g id="button-frame">
+    <path d="M85 21H939Q1003 21 1003 85V875Q1003 939 939 939H85Q21 939 21 875V85Q21 21 85 21Z" fill="url(#frame)"/>
+    <path d="M96 43H928Q981 43 981 96V864Q981 917 928 917H96Q43 917 43 864V96Q43 43 96 43Z" fill="url(#top-bevel)"/>
+    <path d="M128 85H896Q939 85 939 128V853Q939 896 896 896H128Q85 896 85 853V128Q85 85 128 85Z" fill="url(#surface)"/>
+    <path d="M128 85H896Q939 85 939 128V171H85V128Q85 85 128 85Z" fill="#fff" opacity=".2"/>
+  </g>
+  <g id="insertion-rim">
+    <path d="M85 85H128V853Q128 896 171 896H128Q64 896 64 832V128Q64 85 85 85Z" fill="url(#left-bevel)"/>
+    <path d="M896 85H939V832Q939 896 875 896H832Q896 896 896 832Z" fill="#777" opacity=".65"/>
+  </g>
+  <g id="magnifier-handle">
+    <path d="M397 525Q416 508 433 525L457 550Q474 567 457 585L282 759Q262 779 243 759L218 734Q201 717 218 700Z" fill="#4b5a43" opacity=".35"/>
+    <path d="M397 512Q414 495 431 512L454 535Q471 553 454 570L279 745Q262 762 243 745L220 721Q203 704 220 687Z" fill="url(#handle)"/>
+    <path d="M224 691 399 516Q410 506 422 516L433 525 245 717Z" fill="#91d66b" opacity=".55"/>
+    <path d="M247 747 452 542Q461 553 450 565L275 742Q260 757 247 747Z" fill="#215920" opacity=".65"/>
+  </g>
+  <g id="magnifier-lens">
+    <circle cx="589" cy="384" r="213" fill="#6d7478" opacity=".4"/>
+    <circle cx="587" cy="378" r="203" fill="#f9fafb"/>
+    <circle cx="587" cy="378" r="173" fill="#7d878d"/>
+    <circle cx="587" cy="382" r="158" fill="url(#glass)"/>
+    <path d="M437 384Q437 228 587 228 687 228 736 314 676 237 587 237 461 237 437 384Z" fill="#c2cbd0" opacity=".5"/>
+    <path d="M469 503Q589 608 710 493 655 561 587 561 514 561 469 503Z" fill="#657984" opacity=".3"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass Query [enabled state 1/4]</dc:title>
+    <dc:description>Search the table through a query.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Query.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>Query.png</legacy:originalFile>
+    <legacy:originalPath>Glass/Query.png</legacy:originalPath>
+    <legacy:logicalName>Query</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>a538f50617745fb3940765d13641700061eb3c151b4b4ba0e316e87707866d29</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:45:42+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.934</legacy:fidelityIoU>
+    <legacy:fidelityMAE>52.02</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

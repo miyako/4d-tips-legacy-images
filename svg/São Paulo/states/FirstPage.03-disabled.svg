@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <g id="paper-stack" stroke="#7d7e7e" stroke-linejoin="round" stroke-width="24">
+    <path d="M157 565 600 268 981 512 981 603 603 984 151 658Z" fill="#979c89"/>
+    <path d="M151 594 603 869 981 539 981 603 603 981 151 658Z" fill="#9c9ba2"/>
+    <path d="M151 542 600 219 984 488 981 542 603 869 148 594Z" fill="#9d9ca2"/>
+  </g>
+  <g id="top-sheets" stroke="#7d7e7e" stroke-linejoin="round" stroke-width="22">
+    <path d="M171 518 606 198 978 436 594 792 168 530Z" fill="#9d9b9f"/>
+    <path d="M168 530 594 792 594 835 168 573Z" fill="#9a9aa7"/>
+    <path d="M594 792 978 436 978 482 594 835Z" fill="#979aa4"/>
+    <path d="M259 448 610 250 896 430 588 707Z" fill="#9c9caa"/>
+    <path d="M259 448 588 707 588 744 259 497Z" fill="#999baa"/>
+    <path d="M588 707 896 430 896 466 588 744Z" fill="#969c98"/>
+  </g>
+  <g id="sheet-ruling" fill="#848590">
+    <path d="M594 265 936 457 920 472 579 280Z"/>
+    <path d="M530 307 878 503 862 518 515 322Z"/>
+    <path d="M469 349 817 549 802 561 457 364Z"/>
+    <path d="M405 395 753 597 738 610 390 408Z"/>
+    <path d="M341 439 689 644 674 658 326 451Z"/>
+    <path d="M588 329 896 509 890 518 582 337Z" fill="#8e8dc3"/>
+    <path d="M521 372 829 552 823 561 515 380Z" fill="#8e8dc3"/>
+    <path d="M457 414 765 594 759 603 451 421Z" fill="#8e8dc3"/>
+    <path d="M194 573 588 814 588 826 194 585Z"/>
+    <path d="M244 689 549 872 536 884 244 704Z"/>
+    <path d="M247 783 506 936 494 948 247 798Z"/>
+  </g>
+  <g id="raised-sheet" stroke="#7d7e7e" stroke-linejoin="round" stroke-width="22">
+    <path d="M154 262 497 143 704 256 332 421 165 329Z" fill="#9a9d9c"/>
+    <path d="M165 329 332 421 332 485 165 399Z" fill="#969c8c"/>
+    <path d="M332 421 704 256 704 329 332 485Z" fill="#9d9ca6"/>
+    <path d="M210 274 500 180 625 244 326 372Z" fill="#9e9ca3" stroke-width="15"/>
+  </g>
+  <g id="printed-lines" fill="#818e8b">
+    <path d="M445 244 576 304 561 316 430 256Z"/>
+    <path d="M390 277 521 337 506 349 375 290Z"/>
+    <path d="M250 299 305 326 290 338 235 311Z"/>
+    <path d="M350 347 451 395 436 407 335 358Z"/>
+  </g>
+  <g id="loose-paper-fragments" stroke="#7d7e7e" stroke-linejoin="round" stroke-width="21">
+    <path d="M9 268 189 94 250 143 104 320Z" fill="#9c9d9c"/>
+    <path d="M9 268 104 320 104 364 9 311Z" fill="#91a183"/>
+    <path d="M104 320 250 143 250 183 104 364Z" fill="#9a9fac"/>
+    <path d="M70 293 183 168 198 177 85 302Z" fill="#839885" stroke="none"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo FirstPage [disabled state 4/4]</dc:title>
+    <dc:description>Navigate to the first page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/FirstPage.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>FirstPage.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/FirstPage.png</legacy:originalPath>
+    <legacy:logicalName>FirstPage</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,32x32</legacy:cell>
+    <legacy:sourceSha256>1642fa7f88ca86837e7d04638323a9c0b77a279d35f8077fc1f87b72efe6a38f</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:40+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>São Paulo/FirstPage#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3902,-0.2446,-0.0475,132.4205;-0.5682,1.0682,-0.2167,82.5155;1.2524,2.4588,-3.9104,182.2527</legacy:colourMatrix>
+    <legacy:geometrySha256>4beb68996c5e809d691aca59b094f06bcbb414d715bc6c8f1887a55282b20ce7</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.7751</legacy:fidelityIoU>
+    <legacy:fidelityMAE>45.24</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a5a5a5"/>
+      <stop offset=".45" stop-color="#777"/>
+      <stop offset="1" stop-color="#b7b7b7"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#bdbdbd"/>
+      <stop offset=".38" stop-color="#969696"/>
+      <stop offset="1" stop-color="#b7b7b7"/>
+    </linearGradient>
+    <radialGradient id="bevel">
+      <stop offset=".68" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".88" stop-color="#eee" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#444" stop-opacity=".65"/>
+    </radialGradient>
+    <linearGradient id="check" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#89c52c"/>
+      <stop offset="1" stop-color="#4c8c0b"/>
+    </linearGradient>
+  </defs>
+  <g id="button-shadow">
+    <path d="M149 21H875Q1003 21 1003 149V853Q1003 981 875 981H149Q21 981 21 853V149Q21 21 149 21Z" fill="#000" opacity=".2"/>
+  </g>
+  <g id="button-rim">
+    <path d="M149 21H875Q981 21 981 128V832Q981 939 875 939H149Q43 939 43 832V128Q43 21 149 21Z" fill="url(#rim)" stroke="#555" stroke-width="15"/>
+  </g>
+  <g id="button-bevel">
+    <path d="M149 43H875Q960 43 960 128V832Q960 917 875 917H149Q64 917 64 832V128Q64 43 149 43Z" fill="url(#bevel)"/>
+    <path d="M149 64H875Q939 64 939 128V171Q917 107 853 107H171Q107 107 85 171V128Q85 64 149 64Z" fill="#fff" opacity=".35"/>
+    <path d="M85 789V832Q85 896 149 896H875Q939 896 939 832V789Q917 853 853 853H171Q107 853 85 789Z" fill="#e9e9e9" opacity=".35"/>
+  </g>
+  <g id="button-face">
+    <path d="M171 107H853Q917 107 917 171V811Q917 875 853 875H171Q107 875 107 811V171Q107 107 171 107Z" fill="url(#face)"/>
+    <path d="M171 107H853Q917 107 917 171V811Q917 875 853 875H171Q107 875 107 811V171Q107 107 171 107Z" fill="url(#bevel)"/>
+  </g>
+  <g id="check-shadow">
+    <path d="M213 414 288 341 459 527 683 235 789 320 474 725Z" fill="#4c4c4c" opacity=".45"/>
+  </g>
+  <g id="check-mark">
+    <path d="M235 405 288 352 459 533 685 235 768 299 469 683Z" fill="url(#check)" stroke="#fff" stroke-linejoin="round" stroke-width="26"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass Validate [enabled state 1/4]</dc:title>
+    <dc:description>Validate the record data.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Validate.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>Validate.png</legacy:originalFile>
+    <legacy:originalPath>Glass/Validate.png</legacy:originalPath>
+    <legacy:logicalName>Validate</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>104ecbe91095274e337d8e6d5cbc79a47e21d19887e78fbc51108b8eef049e93</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:47:31+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9565</legacy:fidelityIoU>
+    <legacy:fidelityMAE>47.44</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

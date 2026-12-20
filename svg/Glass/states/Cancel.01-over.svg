@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93a4bb"/>
+      <stop offset=".48" stop-color="#607496"/>
+      <stop offset="1" stop-color="#93a4bb"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8b8ca"/>
+      <stop offset=".38" stop-color="#92a3ba"/>
+      <stop offset="1" stop-color="#c2d1dd"/>
+    </linearGradient>
+    <linearGradient id="top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8e7ed"/>
+      <stop offset="1" stop-color="#8294af"/>
+    </linearGradient>
+    <linearGradient id="cross-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#be7f6c"/>
+      <stop offset="1" stop-color="#af6351"/>
+    </linearGradient>
+    <filter id="icon-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <g id="button-shadow">
+    <path d="M149 21H875Q992 21 992 139V853Q992 960 875 960H149Q32 960 32 853V139Q32 21 149 21Z" fill="#000037" opacity=".3" filter="url(#icon-shadow)"/>
+  </g>
+  <g id="button-frame">
+    <path d="M149 12H875Q981 12 981 119V841Q981 939 875 939H149Q43 939 43 841V119Q43 12 149 12Z" fill="url(#rim)" stroke="#4d6288" stroke-width="21"/>
+    <path d="M149 43H875Q951 43 951 119V841Q951 917 875 917H149Q64 917 64 841V119Q64 43 149 43Z" fill="#d2e0e9"/>
+  </g>
+  <g id="button-bevel">
+    <path d="M149 64H875Q928 64 928 128V192L875 149H149L96 192V128Q96 64 149 64Z" fill="url(#top-bevel)"/>
+    <path d="M149 128H875L928 192V811Q928 896 843 896H181Q96 896 96 811V192Z" fill="url(#face)"/>
+    <path d="M85 832Q85 896 149 896H875Q939 896 939 832V853Q939 917 875 917H149Q85 917 85 853Z" fill="#e4f2f6" opacity=".65"/>
+  </g>
+  <g id="cancel-symbol">
+    <path d="M341 256 512 427 683 256 768 341 597 512 768 683 683 768 512 597 341 768 256 683 427 512 256 341Z" fill="#f0feff" stroke="#607496" stroke-linejoin="round" stroke-width="13"/>
+    <path d="M352 288 512 448 672 288 725 341 565 512 725 672 672 725 512 565 352 725 299 672 459 512 299 341Z" fill="url(#cross-fill)"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass Cancel [over state 2/4]</dc:title>
+    <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Cancel.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>Cancel.png</legacy:originalFile>
+    <legacy:originalPath>Glass/Cancel.png</legacy:originalPath>
+    <legacy:logicalName>Cancel</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>960ba9acd2460690e59bb998c0ea973af637b49ee504445238f3ccb6a44a29bb</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T11:50:28+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Glass/Cancel#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>1.1729,-0.0599,-0.0116,-34.8841;0.2812,0.6636,0.1072,-9.3343;-0.1601,-0.3144,1.276,54.6243</legacy:colourMatrix>
+    <legacy:geometrySha256>96c65730ad74f7b3b9cf5fc2a18cee3ce367ea5af08231b8a69ee0d7f574fa23</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.9637</legacy:fidelityIoU>
+    <legacy:fidelityMAE>30.85</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

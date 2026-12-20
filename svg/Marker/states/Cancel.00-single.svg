@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <g id="upper-fold" stroke="#171717" stroke-linejoin="round" stroke-width="22">
+    <path d="M144 237 307 160 752 195 653 282 291 269Z" fill="#ffb5b8"/>
+    <path d="M307 160 291 269 653 282 752 195Z" fill="#ffd3d3"/>
+    <path d="M144 237 291 269 253 346 112 298Z" fill="#f46b76"/>
+    <path d="M291 269 653 282 720 339 246 346Z" fill="#e94c5b"/>
+  </g>
+  <g id="map-silhouette">
+    <path d="M112 298 246 346 720 339 768 288 784 454 752 528 784 618 752 698 832 784 771 848 666 864 614 931 464 886 362 925 266 886 134 915 80 832 128 752 80 678 128 595 112 512 141 432Z" fill="#f5f4f1" stroke="#171717" stroke-linejoin="round" stroke-width="26"/>
+  </g>
+  <g id="fold-shading" fill="#c8c9c6">
+    <path d="M112 298 246 346 266 522 192 605 128 595 112 512 141 432Z"/>
+    <path d="M720 339 768 288 784 454 752 528 784 618 704 672 691 496Z"/>
+    <path d="M128 752 230 707 278 790 362 925 266 886 134 915 80 832Z"/>
+    <path d="M640 746 752 698 832 784 771 848 666 864 614 931 576 810Z"/>
+  </g>
+  <g id="map-grid" fill="none" stroke="#242424" stroke-linejoin="round" stroke-width="22">
+    <path d="M112 298 246 346 720 339 768 288"/>
+    <path d="M246 346 266 522 230 614 278 790 362 925"/>
+    <path d="M720 339 691 496 704 672 640 746 614 931"/>
+    <path d="M128 595 230 614 704 672 784 618"/>
+    <path d="M80 832 278 790 640 746 832 784"/>
+    <path d="M266 886 362 925 464 886 614 931"/>
+  </g>
+  <g id="side-stitching" fill="none" stroke="#303030" stroke-linecap="round" stroke-width="16">
+    <path d="M179 342 208 435 189 515 221 586 176 675 214 755 173 845"/>
+    <path d="M742 362 723 445 742 525 723 602 746 678 704 762 736 819"/>
+    <path d="M122 342 176 365M131 397 192 416M128 461 189 477M125 525 192 544M141 643 195 662M122 704 182 726M112 784 163 803M106 851 160 867"/>
+    <path d="M771 365 742 387M768 432 730 451M765 560 736 579M768 634 733 653M752 730 720 749M790 803 749 822"/>
+  </g>
+  <g id="central-panels" stroke="#151515" stroke-linejoin="round" stroke-width="24">
+    <path d="M288 336 419 346 422 554 285 525Z" fill="#fafaf7"/>
+    <path d="M419 346 614 339 611 554 422 554Z" fill="#f5f5f1"/>
+    <path d="M614 339 688 339 691 554 611 554Z" fill="#e9eae6"/>
+    <path d="M285 525 422 554 416 720 285 691Z" fill="#f7f7f3"/>
+    <path d="M422 554 611 554 608 720 416 720Z" fill="#f7f7f3"/>
+    <path d="M611 554 691 554 704 672 608 720Z" fill="#e9eae6"/>
+    <path d="M285 691 416 720 416 819 278 790Z" fill="#fafaf6"/>
+    <path d="M416 720 608 720 640 746 640 848 416 819Z" fill="#f8f8f4"/>
+  </g>
+  <g id="panel-seams" fill="none" stroke="#1c1c1c" stroke-linecap="round" stroke-linejoin="round" stroke-width="19">
+    <path d="M288 336 355 422 422 346M355 422 355 496 285 525"/>
+    <path d="M614 339 515 432 611 554M515 432 422 554"/>
+    <path d="M285 525 355 496 422 554"/>
+    <path d="M288 691 355 614 416 720M355 614 285 525"/>
+    <path d="M611 554 557 621 608 720M557 621 422 554"/>
+    <path d="M608 720 656 611 704 672"/>
+    <path d="M278 790 355 746 416 819M355 746 285 691"/>
+  </g>
+  <g id="edge-stitching" fill="none" stroke="#626262" stroke-linecap="round" stroke-width="10">
+    <path d="M144 326 230 362 246 512 211 608 250 698 211 768 154 826 262 861 352 896 464 864 602 906 646 835 707 826 794 784 730 698 758 618 733 528 758 451 746 326"/>
+    <path d="M301 301 694 301"/>
+    <path d="M301 355 301 506 397 528"/>
+    <path d="M438 365 598 362 595 534"/>
+    <path d="M301 544 301 672 397 694"/>
+    <path d="M438 573 592 573 589 701 438 701Z"/>
+    <path d="M299 717 397 739 397 800 294 774"/>
+    <path d="M438 739 598 739 618 765 618 822 438 800Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker Cancel</dc:title>
+    <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/Cancel.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>Cancel.png</legacy:originalFile>
+    <legacy:originalPath>Marker/Cancel.png</legacy:originalPath>
+    <legacy:logicalName>Cancel</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>c6bdfb153e670edd621cc5a8e5a5d86e8d7c166db66c79ea9e60b1f03c5dad23</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:24+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7784</legacy:fidelityIoU>
+    <legacy:fidelityMAE>55.89</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

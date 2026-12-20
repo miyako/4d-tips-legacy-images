@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="gold" x1="160" y1="288" x2="864" y2="864" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff29a"/>
+      <stop offset=".48" stop-color="#ffe65a"/>
+      <stop offset="1" stop-color="#e8b92b"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e5e6e7"/>
+    </linearGradient>
+    <linearGradient id="inset" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#aeb7c2"/>
+      <stop offset="1" stop-color="#d9dce0"/>
+    </linearGradient>
+  </defs>
+  <g id="golden-base">
+    <path d="M339 243H749C867 243 957 326 957 438V650C957 790 851 883 710 883H323C170 883 64 790 64 646V451C64 326 173 243 339 243Z" fill="#8a733c" fill-opacity=".35"/>
+    <path d="M326 224H736C848 224 931 298 931 406V637C931 768 835 854 707 854H326C192 854 90 765 90 634V435C90 314 186 224 326 224Z" fill="url(#gold)" stroke="#d8af3b" stroke-width="22"/>
+    <path d="M323 256H717C803 256 874 301 893 371 845 317 794 298 710 298H323C234 298 173 333 128 387 157 307 227 256 323 256Z" fill="#fff6b0" opacity=".8"/>
+  </g>
+  <g id="upper-paper">
+    <path d="M326 176H714C774 176 810 208 810 266V397C810 454 774 490 714 490H326C266 490 230 454 230 397V266C230 208 266 176 326 176Z" fill="#fafafa" stroke="#34383f" stroke-width="26"/>
+    <path d="M326 240H714C739 240 755 256 755 282V387C755 413 739 429 714 429H326C301 429 285 413 285 387V282C285 256 301 240 326 240Z" fill="url(#paper)" stroke="#b8bdc4" stroke-width="16"/>
+    <path d="M346 275H630V307H346Z" fill="#7f8b9b"/>
+    <path d="M346 339H669V365H346Z" fill="#b3b8be"/>
+  </g>
+  <g id="middle-paper">
+    <path d="M221 349H557C621 349 656 384 656 442V570C656 630 621 662 557 662H221C160 662 128 627 128 570V438C128 381 160 349 221 349Z" fill="url(#paper)" stroke="#34383f" stroke-width="26"/>
+    <path d="M218 413H557C586 413 602 429 602 454V560C602 589 586 605 557 605H218C189 605 173 589 173 560V454C173 429 189 413 218 413Z" fill="url(#inset)" stroke="#818b98" stroke-width="18"/>
+    <path d="M224 442H547V467H224Z" fill="#eef0f3"/>
+    <path d="M224 528H560V554H224Z" fill="#f4f5f6"/>
+  </g>
+  <g id="lower-paper">
+    <path d="M269 461H653C714 461 749 496 749 554V691C749 749 714 784 653 784H269C208 784 173 749 173 691V554C173 496 208 461 269 461Z" fill="#fafafa" stroke="#34383f" stroke-width="26"/>
+    <path d="M269 525H650C675 525 691 541 691 566V682C691 707 675 723 650 723H269C243 723 227 707 227 682V566C227 541 243 525 269 525Z" fill="url(#paper)" stroke="#b4bac0" stroke-width="16"/>
+    <path d="M288 560H582V586H288Z" fill="#8793a2"/>
+    <path d="M288 624H611V650H288Z" fill="#a5adb7"/>
+  </g>
+  <g id="base-highlights">
+    <path d="M134 720C170 794 237 829 333 829H707C797 829 864 790 896 720 880 806 806 851 707 851H333C234 851 160 806 134 720Z" fill="#fff1a0" opacity=".65"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker Label</dc:title>
+    <dc:description>Print labels for the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/Label.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>Label.png</legacy:originalFile>
+    <legacy:originalPath>Marker/Label.png</legacy:originalPath>
+    <legacy:logicalName>Label</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>b14611ce93ffe3c8705169be91f331e75f851307f3880a8ec1cb1073850499b7</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:13:46+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8996</legacy:fidelityIoU>
+    <legacy:fidelityMAE>39.29</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-front" x1="146" y1="439" x2="512" y2="878" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0e9d7"/>
+      <stop offset="1" stop-color="#b6cbb6"/>
+    </linearGradient>
+    <linearGradient id="paper-side" x1="549" y1="439" x2="878" y2="805" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9bbda6"/>
+      <stop offset="1" stop-color="#638f7b"/>
+    </linearGradient>
+    <linearGradient id="top-paper" x1="293" y1="73" x2="585" y2="439" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9e4d4"/>
+      <stop offset="1" stop-color="#a4c2ac"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-sheet" stroke="#245b4c" stroke-linejoin="round" stroke-width="26">
+    <path d="M475 29 841 219 841 658 731 753 475 585Z" fill="#d3dfcd"/>
+    <path d="M512 73 805 234 805 585 512 402Z" fill="#e4ead9" stroke-width="18"/>
+  </g>
+  <g id="upper-sheet">
+    <path d="M110 329 402 29 805 241 512 512Z" fill="url(#top-paper)" stroke="#205849" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M183 329 402 110 731 256 512 439Z" fill="#e6e9d1" stroke="#47765b" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M402 110 402 329 183 329Z" fill="#c0d4c3" stroke="#47765b" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M402 329 731 256 512 439 183 329Z" fill="#b2c9af" stroke="#47765b" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M402 110 402 329 512 439 512 274Z" fill="#d5dfc9" stroke="#47765b" stroke-linejoin="round" stroke-width="17"/>
+  </g>
+  <g id="spread-top-detail">
+    <path d="M293 329 402 219 622 329 512 439Z" fill="#d9c66c" stroke="#7d8755" stroke-width="14"/>
+    <path d="M329 329 402 256 585 344 512 402Z" fill="#eee1a0"/>
+    <path d="M402 219 402 256 585 344 622 329Z" fill="#b7a65d"/>
+  </g>
+  <g id="hanging-sheet">
+    <path d="M110 329 512 512 512 987 219 805Z" fill="url(#paper-front)" stroke="#205b4b" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M512 512 805 241 731 805 512 987Z" fill="url(#paper-side)" stroke="#245b4b" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M146 402 475 549 475 914 241 768Z" fill="none" stroke="#6d9175" stroke-linejoin="round" stroke-width="16"/>
+    <path d="M585 512 750 366 713 750 585 856Z" fill="none" stroke="#507d65" stroke-linejoin="round" stroke-width="16"/>
+  </g>
+  <g id="front-fold">
+    <path d="M475 530 512 512 512 987 475 951Z" fill="#e1e7d0"/>
+    <path d="M110 329 512 512 512 552 128 384Z" fill="#e8e9d2"/>
+    <path d="M219 805 512 987 512 945 241 768Z" fill="#a8c3ac"/>
+  </g>
+  <g id="lower-sheet">
+    <path d="M512 987 731 805 878 658 878 731 731 878 512 987Z" fill="#d8e1cf" stroke="#245b4b" stroke-linejoin="round" stroke-width="26"/>
+    <path d="M549 951 731 805 841 713 731 841Z" fill="#f0eedb"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo DeleteRecord [enabled state 1/4]</dc:title>
+    <dc:description>Delete the current record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/DeleteRecord.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>DeleteRecord.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/DeleteRecord.png</legacy:originalPath>
+    <legacy:logicalName>DeleteRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>035138187b1908b799a747da4e549c751404be9a3adf3f1975d33b050bbcc639</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:17+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8338</legacy:fidelityIoU>
+    <legacy:fidelityMAE>47.21</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

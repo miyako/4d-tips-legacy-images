@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ddddde"/>
+      <stop offset=".45" stop-color="#d8d8da"/>
+      <stop offset="1" stop-color="#d0d1d2"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2=".7">
+      <stop stop-color="#d0d0d1"/>
+      <stop offset=".3" stop-color="#d9d9da"/>
+      <stop offset=".7" stop-color="#d5d5d6"/>
+      <stop offset="1" stop-color="#c8c9c9"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#c3c3c3"/>
+      <stop offset=".3" stop-color="#d2d2d2"/>
+      <stop offset=".65" stop-color="#dadada"/>
+      <stop offset="1" stop-color="#c8c8c8"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#b9babb"/>
+      <stop offset=".38" stop-color="#bebec0"/>
+      <stop offset=".6" stop-color="#c3c3c3"/>
+      <stop offset=".8" stop-color="#bdbdbe"/>
+      <stop offset="1" stop-color="#b9babb"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dddedf"/>
+      <stop offset=".3" stop-color="#d3d3d3"/>
+      <stop offset=".65" stop-color="#dadada"/>
+      <stop offset="1" stop-color="#c8c8c8"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".35" cy=".25" r=".8">
+      <stop stop-color="#dddedf"/>
+      <stop offset=".72" stop-color="#d9d9da"/>
+      <stop offset="1" stop-color="#d2d2d2"/>
+    </radialGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dddedf"/>
+      <stop offset=".45" stop-color="#d2d2d2"/>
+      <stop offset=".7" stop-color="#d9d9d9"/>
+      <stop offset="1" stop-color="#c8c8c8"/>
+    </linearGradient>
+    <path id="ring-mark" d="M0 0 14-6 22 0 10 6Z" fill="#c8c8c7"/>
+    <path id="small-mark" d="M0 0 10-4 14 2 4 6Z" fill="#cbcbca"/>
+  </defs>
+
+  <g id="ground-shadow">
+    <path d="M293 745C352 704 544 672 672 704 754 722 800 758 736 784 640 816 416 816 320 784 288 776 272 762 293 745Z" fill="#d3d3d4" opacity=".09"/>
+    <path d="M352 736C448 704 608 704 688 736 736 758 672 784 544 784 432 784 336 768 352 736Z" fill="#d0d1d1" opacity=".1"/>
+  </g>
+
+  <g id="handle">
+    <path d="M614 582 672 568 922 822C944 846 950 875 928 902 912 922 890 922 870 902L624 662Z" fill="#c3c3c3"/>
+    <path d="M637 598 672 590 912 832C928 850 934 874 920 891 910 904 896 904 880 888L640 650Z" fill="url(#handle)"/>
+    <path d="M672 614 896 838C910 853 917 867 912 880L886 862 656 630Z" fill="#c8c8c8" opacity=".38"/>
+    <path d="M646 640 880 891C893 904 906 907 918 896" fill="none" stroke="#b9babb" stroke-width="12"/>
+    <path d="M688 634 896 837" fill="none" stroke="#cfcfce" stroke-width="8" opacity=".35"/>
+  </g>
+
+  <g id="rear-books">
+    <path d="M160 176 470 59 518 78 536 128 202 254 160 221Z" fill="#cbcbcb"/>
+    <path d="M176 176 472 70 502 82 202 198Z" fill="#d5d5d5"/>
+    <path d="M202 198 512 86 522 120 210 234Z" fill="#c5c5c5"/>
+    <path d="M224 198 474 106" fill="none" stroke="#d9d9d9" stroke-width="10"/>
+    <path d="M496 90 595 72 632 88 646 141 622 170 522 162Z" fill="#cfcece"/>
+    <path d="M520 94 590 82 614 96 622 130 538 142Z" fill="#d7d7d7"/>
+    <path d="M544 150 632 138 650 168 616 190 550 184Z" fill="#c8c8c7"/>
+    <path d="M586 160 618 154 626 168 594 178Z" fill="#d2d5de"/>
+    <path d="M88 246 176 190 224 210 352 638 336 710 282 736 243 691 80 298 72 269Z" fill="#cccbcb"/>
+    <path d="M88 262 166 216 298 640 274 698 250 672 96 296Z" fill="url(#spine)"/>
+    <path d="M80 266 96 256 266 678 256 696 86 298Z" fill="#c6c6c6"/>
+    <path d="M112 254 170 224 282 614 262 654Z" fill="#d5d4d4"/>
+    <path d="M130 270 154 256 256 592 240 614Z" fill="#d9d9d8"/>
+    <path d="M160 234 198 218 320 640 290 682Z" fill="#c3c3c3"/>
+    <path d="M170 240 186 234 298 640 286 659Z" fill="#d0cfce"/>
+    <path d="M250 662 294 646 336 682 330 720 286 742 262 720Z" fill="#d1d0d0"/>
+    <path d="M266 672 294 662 320 688 288 704Z" fill="#d9d9d7"/>
+    <path d="M282 714 326 698 326 714 290 730Z" fill="#c5c4c4"/>
+  </g>
+
+  <g id="main-book">
+    <path d="M202 186 542 112C566 106 586 120 600 144L784 528C798 558 782 582 754 594L368 758C344 768 326 758 312 734L174 250C166 224 176 198 202 186Z" fill="#c4c4c4"/>
+    <path d="M218 190 542 122C560 118 574 128 584 147L768 536 352 714 192 234C186 214 198 198 218 190Z" fill="url(#cover)"/>
+    <path d="M218 192 544 122 562 134 226 216 198 234 192 218Z" fill="#d9d9d9"/>
+    <path d="M208 234 352 706 330 726 186 246Z" fill="url(#spine)"/>
+    <path d="M352 706 766 536 776 558 354 736 330 726Z" fill="#d2d1d0"/>
+    <path d="M354 736 774 560 758 584 368 752 342 754Z" fill="#c6c5c4"/>
+    <path d="M368 742 750 581" fill="none" stroke="#d7d6d4" stroke-width="10"/>
+    <path d="M216 208 534 138" fill="none" stroke="#cac9c8" stroke-width="10"/>
+    <path d="M230 224 546 152" fill="none" stroke="#dcdcdb" stroke-width="10"/>
+    <path d="M240 246 330 566" fill="none" stroke="#dcdbdb" stroke-width="10" opacity=".8"/>
+    <path d="M582 176 736 512" fill="none" stroke="#d9d8d7" stroke-width="12"/>
+    <path d="M602 192 752 512" fill="none" stroke="#c7c7c6" stroke-width="8"/>
+  </g>
+
+  <g id="cover-lettering" transform="translate(-32 120) rotate(-18)">
+    <path d="M326 198 544 198 552 230 328 230Z" fill="#c8c7c6"/>
+    <path d="M334 202 534 202 538 222 338 222Z" fill="#d9d8d7"/>
+    <path d="M350 208H366V218H350ZM376 208H394V218H376ZM406 208H422V218H406ZM434 208H454V218H434ZM466 208H482V218H466ZM494 208H518V218H494Z" fill="#c9c8c6"/>
+    <path d="M336 246H538M336 256H506" fill="none" stroke="#cbcac8" stroke-width="8"/>
+    <path d="M320 278 544 278 552 304 326 304Z" fill="#dcdbdb"/>
+    <path d="M338 286H358V298H338ZM370 286H386V298H370ZM398 286H424V298H398ZM438 286H456V298H438ZM470 286H496V298H470ZM510 286H530V298H510Z" fill="#c7c6c4"/>
+    <path d="M342 320H528M352 330H512" fill="none" stroke="#cbcac9" stroke-width="7"/>
+    <path d="M320 358 550 358 558 384 326 384Z" fill="#dcdbdb"/>
+    <path d="M336 366H358V378H336ZM370 366H386V378H370ZM398 366H424V378H398ZM438 366H456V378H438ZM470 366H490V378H470ZM502 366H536V378H502Z" fill="#c8c7c5"/>
+    <path d="M344 400H542M354 410H520" fill="none" stroke="#cbcac8" stroke-width="8"/>
+    <path d="M328 438 552 438 560 464 334 464Z" fill="#dcdbda"/>
+    <path d="M344 446H366V458H344ZM378 446H394V458H378ZM406 446H432V458H406ZM446 446H462V458H446ZM474 446H500V458H474ZM512 446H542V458H512Z" fill="#c8c7c5"/>
+    <path d="M354 480H536M368 490H518" fill="none" stroke="#cbcac8" stroke-width="7"/>
+    <path d="M338 522 558 522 566 546 344 546Z" fill="#dadad9"/>
+    <path d="M360 530H382V542H360ZM394 530H410V542H394ZM422 530H448V542H422ZM462 530H478V542H462ZM490 530H516V542H490ZM528 530H550V542H528Z" fill="#c8c7c5"/>
+    <path d="M360 562H544" fill="none" stroke="#c8c7c5" stroke-width="8"/>
+  </g>
+
+  <g id="spine-details">
+    <path d="M110 288 128 280 141 318 123 326Z" fill="#d9d9d7"/>
+    <path d="M120 294 126 292 133 312 126 314Z" fill="#c8c7c4"/>
+    <path d="M144 366 160 358 174 398 158 406Z" fill="#d7d7d5"/>
+    <path d="M154 371 160 370 166 390 160 392Z" fill="#c8c7c5"/>
+    <path d="M170 426 186 419 200 459 184 467Z" fill="#d7d6d5"/>
+    <path d="M179 432 186 430 192 450 186 453Z" fill="#c8c7c6"/>
+    <path d="M202 506 218 498 232 538 216 546Z" fill="#d8d7d6"/>
+    <path d="M214 570 230 562 246 602 230 610Z" fill="#d7d6d4"/>
+    <path d="M238 618 254 611 266 640 250 648Z" fill="#d8d7d5"/>
+    <path d="M192 242 208 234 222 270 206 280Z" fill="#dcdcdc"/>
+    <path d="M208 294 224 286 238 322 222 330Z" fill="#dadad8"/>
+    <path d="M230 368 246 360 258 394 242 402Z" fill="#d8d7d4"/>
+    <path d="M256 448 272 440 284 474 268 482Z" fill="#d9d8d6"/>
+    <path d="M280 534 294 526 306 558 292 566Z" fill="#d8d7d5"/>
+    <path d="M306 614 320 606 330 630 316 638Z" fill="#d7d6d4"/>
+    <path d="M218 200 238 195 245 210 224 216Z" fill="#dddddd"/>
+    <path d="M258 190 277 186 283 200 263 205Z" fill="#dddddd"/>
+    <path d="M299 181 317 176 322 190 304 195Z" fill="#dddddd"/>
+  </g>
+
+  <g id="surface-highlights" fill="none" stroke-linecap="round">
+    <path d="M96 266 112 258" stroke="#dcdcdb" stroke-width="10"/>
+    <path d="M112 306 146 390M168 450 200 534" stroke="#d7d7d6" stroke-width="7"/>
+    <path d="M240 666 254 696" stroke="#dbdbda" stroke-width="9"/>
+    <path d="M346 726 462 680" stroke="#d8d7d5" stroke-width="8"/>
+    <path d="M650 182 678 240" stroke="#dadad9" stroke-width="10"/>
+    <path d="M720 328 750 390" stroke="#d9d9d8" stroke-width="10"/>
+    <path d="M770 518 778 542" stroke="#dbdbdb" stroke-width="10"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X Query [disabled state 4/4]</dc:title>
+    <dc:description>Search the table through a query.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/Query.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>Query.png</legacy:originalFile>
+    <legacy:originalPath>OS X/Query.png</legacy:originalPath>
+    <legacy:logicalName>Query</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>5128e69746f5ff07f28f0cc086491853e4e50b90129225fc4119f9a03a16c9c2</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:55:44+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/Query#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.4754,-0.2667,-0.0518,182.0501;0.3112,-0.2709,0.1186,182.4485;-0.123,-0.2414,0.527,183.6518</legacy:colourMatrix>
+    <legacy:geometrySha256>3a44fa969b783ad9a2f7358493d9acb4ea392f8d589e01140cb2d705061507c2</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8435</legacy:fidelityIoU>
+    <legacy:fidelityMAE>8.57</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

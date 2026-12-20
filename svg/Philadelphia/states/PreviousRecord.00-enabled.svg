@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="arrow-fill" x1="0" y1="320" x2="0" y2="832" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#65c5e6"/>
+      <stop offset=".48" stop-color="#299fc9"/>
+      <stop offset="1" stop-color="#087ca9"/>
+    </linearGradient>
+  </defs>
+  <g id="arrow-outline">
+    <path d="M32 512 320 160V320H992V704H320V864Z" fill="#c3c6c7" stroke="#111" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g id="arrow-body">
+    <path d="M96 512 288 256V384H928V640H288V768Z" fill="url(#arrow-fill)"/>
+  </g>
+  <g id="edge-highlight">
+    <path d="M96 512 288 256V384H928V416H256V336L128 512Z" fill="#a4e4f3" opacity=".65"/>
+    <path d="M96 512 288 768V640H928V608H256V736Z" fill="#006b96" opacity=".55"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia PreviousRecord [enabled state 1/4]</dc:title>
+    <dc:description>Navigate to the previous record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/PreviousRecord.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>PreviousRecord.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/PreviousRecord.png</legacy:originalPath>
+    <legacy:logicalName>PreviousRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>4c6ffb573133bc06148ad11663466d1dd4712236a16764859a0fb8901a7757e9</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:21+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8106</legacy:fidelityIoU>
+    <legacy:fidelityMAE>39.31</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#56656d"/>
+      <stop offset="1" stop-color="#426272"/>
+    </linearGradient>
+    <linearGradient id="cover-shading" x1="0" y1="0" x2="1" y2=".2">
+      <stop offset="0" stop-color="#067097"/>
+      <stop offset="1" stop-color="#067599"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-document" stroke="#064e66" stroke-linejoin="round" stroke-width="26">
+    <path d="M512 64 928 10 1014 90 1014 870 774 928 512 864Z" fill="url(#paper-shading)"/>
+    <path d="M774 122 1014 90 1014 870 774 928Z" fill="#4f646f"/>
+    <path d="M512 64 774 122 1024 90 928 10Z" fill="#57656d"/>
+  </g>
+  <g id="rear-document-writing" fill="none" stroke="#295a6d" stroke-linecap="round" stroke-width="19">
+    <path d="M848 208 960 192M848 288 960 272M848 368 960 352M848 448 960 432M848 528 960 512M848 608 960 592M848 688 960 672M848 768 960 752"/>
+  </g>
+  <g id="middle-document" stroke="#064e66" stroke-linejoin="round" stroke-width="26">
+    <path d="M416 192 736 115 838 198 838 896 518 960 416 874Z" fill="url(#paper-shading)"/>
+    <path d="M736 115 838 198 1024 166 928 90Z" fill="#57656d"/>
+    <path d="M736 115 838 198 1024 166 1024 870 736 928Z" fill="#4f646f"/>
+    <path d="M736 115 736 928" fill="none"/>
+  </g>
+  <g id="middle-document-writing" fill="none" stroke="#23596e" stroke-linecap="round" stroke-width="18">
+    <path d="M787 282 886 269M787 358 886 346M787 435 886 422M787 512 886 499M787 589 886 576M787 666 886 653M787 742 886 730"/>
+  </g>
+  <g id="front-document" stroke="#064e66" stroke-linejoin="round" stroke-width="26">
+    <path d="M32 192 518 99 672 198 672 928 102 1024 32 928Z" fill="url(#cover-shading)"/>
+    <path d="M32 192 518 99 672 198 134 294Z" fill="#067699"/>
+    <path d="M134 294 672 198 672 928 102 1024Z" fill="url(#cover-shading)"/>
+  </g>
+  <g id="front-header-details" fill="none" stroke="#056084" stroke-linecap="round" stroke-linejoin="round" stroke-width="22">
+    <path d="M134 192 416 144"/>
+    <path d="M131 339 547 269M131 416 547 346M131 493 547 422M131 570 547 499M131 646 547 576M131 723 547 653M131 800 547 730M131 877 547 806M131 954 547 883"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia LastPage [over state 2/4]</dc:title>
+    <dc:description>Navigate to the last page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/LastPage.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>LastPage.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/LastPage.png</legacy:originalPath>
+    <legacy:logicalName>LastPage</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,32,32x32</legacy:cell>
+    <legacy:sourceSha256>49160c950b59af326c7dffd7008ff389c54319303f8515bac82c281c4897ef31</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:00+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/LastPage#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3296,0.0088,0.0017,3.9046;-0.1428,0.3056,-0.0544,73.8016;-0.1657,-0.3253,0.5429,94.9648</legacy:colourMatrix>
+    <legacy:geometrySha256>537d788d6ed55aa335d8584a81499fcb811970e58150f9df03707ec656acdbcf</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8671</legacy:fidelityIoU>
+    <legacy:fidelityMAE>57.33</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

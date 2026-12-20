@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d9dce0"/>
+    </linearGradient>
+    <linearGradient id="front-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#eef0f2"/>
+      <stop offset="1" stop-color="#a5a9ae"/>
+    </linearGradient>
+  </defs>
+  <g id="cast-shadow">
+    <path d="M265 751 486 636 887 806 636 922Z" fill="#45484b" opacity=".55"/>
+  </g>
+  <g id="rear-document">
+    <path d="M388 123 815 329 815 764 388 559Z" fill="url(#paper-shading)" stroke="#343638" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M419 178 785 351 785 706 419 533Z" fill="#fff"/>
+  </g>
+  <g id="document-print">
+    <path d="M465 209 533 243 533 303 465 269ZM559 256 627 290 627 351 559 316ZM652 303 721 336 721 397 652 363Z" fill="#d91920"/>
+    <path d="M465 328 533 363 533 423 465 388ZM559 375 627 410 627 470 559 436ZM652 423 721 457 721 517 652 483Z" fill="#e7a62b"/>
+    <path d="M465 446 533 480 533 540 465 507ZM559 493 627 528 627 588 559 554ZM652 540 721 575 721 636 652 601Z" fill="#e5e7e9"/>
+  </g>
+  <g id="right-sheet">
+    <path d="M775 545 951 636 951 841 775 751Z" fill="url(#paper-shading)" stroke="#45484b" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M806 596 911 652 911 683 806 627Z" fill="#fff"/>
+  </g>
+  <g id="folded-front">
+    <path d="M209 393 512 545 512 892 209 740Z" fill="url(#front-shading)" stroke="#343638" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M243 446 476 554 476 815 243 706Z" fill="#eef0f2"/>
+  </g>
+  <g id="newspaper-heading">
+    <path d="M247 430 473 537 473 622 247 515Z" fill="#315d9e"/>
+    <path d="M265 470 451 559 451 579 265 490Z" fill="#e8eef7"/>
+  </g>
+  <g id="printed-lines">
+    <path d="M265 559 443 641 443 671 265 588ZM265 622 443 704 443 734 265 651ZM265 684 443 766 443 796 265 713Z" fill="#4b5055"/>
+    <path d="M535 571 745 671 745 691 535 591ZM535 633 745 733 745 753 535 653ZM535 695 745 795 745 815 535 715Z" fill="#777d83"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia PreviousRecord</dc:title>
+    <dc:description>Navigate to the previous record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/PreviousRecord.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>PreviousRecord.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/PreviousRecord.png</legacy:originalPath>
+    <legacy:logicalName>PreviousRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,27x27</legacy:cell>
+    <legacy:sourceSha256>28ce1befc11bf1fcf648d7dd5707e063cf18e2701ec666e7d0bc4eac1e746558</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:52+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7462</legacy:fidelityIoU>
+    <legacy:fidelityMAE>56.44</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

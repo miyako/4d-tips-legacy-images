@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 1024 1024">
+  <g id="undo-arrow">
+    <path fill="#000080" d="M171 270 284 428C356 322 472 260 593 260 740 260 855 370 855 512 855 577 833 636 790 684L735 625C763 593 777 553 777 512 777 410 695 330 593 330 472 330 375 404 324 512H484L284 684 85 484H182Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia 10004</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 10004); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/10004.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>10004.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/10004.png</legacy:originalPath>
+    <legacy:resourceId>10004</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,19x18</legacy:cell>
+    <legacy:sourceSha256>3ad14bce9ec5c9cc09536a1948cc0b0464141c31dfa08c438cb41f085402a36c</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T11:51:03+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.4355</legacy:fidelityIoU>
+    <legacy:fidelityMAE>24.39</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

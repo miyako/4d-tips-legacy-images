@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="body-metal" x1="219" y1="0" x2="786" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#526d7b"/>
+      <stop offset=".08" stop-color="#a4b5be"/>
+      <stop offset=".19" stop-color="#c7ced2"/>
+      <stop offset=".34" stop-color="#aeb9c3"/>
+      <stop offset=".49" stop-color="#879aa8"/>
+      <stop offset=".6" stop-color="#b0bdc7"/>
+      <stop offset=".72" stop-color="#d0d5d6"/>
+      <stop offset=".84" stop-color="#a6b7bd"/>
+      <stop offset="1" stop-color="#526d79"/>
+    </linearGradient>
+    <linearGradient id="vertical-metal" x1="0" y1="379" x2="0" y2="937" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e2e3e1" stop-opacity=".36"/>
+      <stop offset=".38" stop-color="#a7b7c4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#344f5d" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="rim-metal" x1="233" y1="0" x2="759" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6b7778"/>
+      <stop offset=".18" stop-color="#e2e3df"/>
+      <stop offset=".4" stop-color="#a9b0b1"/>
+      <stop offset=".6" stop-color="#e5e5df"/>
+      <stop offset=".83" stop-color="#9aa7ad"/>
+      <stop offset="1" stop-color="#566b76"/>
+    </linearGradient>
+    <linearGradient id="opening-shade" x1="0" y1="91" x2="0" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#777b79"/>
+      <stop offset=".43" stop-color="#a6a8a4"/>
+      <stop offset="1" stop-color="#d3d5d1"/>
+    </linearGradient>
+    <linearGradient id="front-wave" x1="0" y1="361" x2="0" y2="494" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0e1dd" stop-opacity="0"/>
+      <stop offset=".38" stop-color="#e0e1dd" stop-opacity=".65"/>
+      <stop offset=".66" stop-color="#b9c2c7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#4a6575" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="left-wave" x1="224" y1="0" x2="393" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344e5b" stop-opacity=".8"/>
+      <stop offset=".4" stop-color="#7e96a2" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#bbc8cd" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="right-wave" x1="585" y1="0" x2="795" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0e3df" stop-opacity="0"/>
+      <stop offset=".62" stop-color="#e0e3df" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#3e5c69" stop-opacity=".72"/>
+    </linearGradient>
+    <linearGradient id="side-metal" x1="699" y1="0" x2="805" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6cece"/>
+      <stop offset=".3" stop-color="#7e969e"/>
+      <stop offset=".7" stop-color="#4f6c78"/>
+      <stop offset="1" stop-color="#a1b2b7"/>
+    </linearGradient>
+    <radialGradient id="ground-shadow">
+      <stop stop-color="#52656b" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#52656b" stop-opacity="0"/>
+    </radialGradient>
+    <path id="cap-slot" d="M0 0 34-5 38 14 5 20Z"/>
+  </defs>
+
+  <g id="ground-shadow">
+    <ellipse cx="517" cy="928" rx="297" ry="46" fill="url(#ground-shadow)"/>
+  </g>
+
+  <g id="container-body">
+    <path d="M229 357C343 398 645 407 791 347L759 855C759 901 645 933 517 933 384 933 270 905 265 855Z" fill="url(#body-metal)"/>
+    <path d="M229 357C343 398 645 407 791 347L759 855C759 901 645 933 517 933 384 933 270 905 265 855Z" fill="url(#vertical-metal)"/>
+    <path d="M251 402 297 425 329 859C343 882 361 891 379 896 329 891 293 878 288 850Z" fill="url(#left-wave)"/>
+    <path d="M379 430 462 439 471 914C443 914 411 910 389 901Z" fill="#d0d5d8" opacity=".16"/>
+    <path d="M521 439 599 434 576 910 521 919Z" fill="#e0e3e2" opacity=".17"/>
+    <path d="M695 416 773 379 745 855C731 878 704 891 672 901Z" fill="url(#right-wave)"/>
+    <path d="M233 375 265 850C270 882 297 896 329 905" fill="none" stroke="#4f6a77" stroke-width="14" opacity=".55"/>
+    <path d="M782 379 754 855C750 878 731 891 704 901" fill="none" stroke="#536c76" stroke-width="14" opacity=".65"/>
+    <path d="M302 891C407 933 617 937 722 891" fill="none" stroke="#667e88" stroke-width="10" opacity=".6"/>
+  </g>
+
+  <g id="upper-rim">
+    <path d="M224 329C224 270 361 238 517 238 677 238 795 274 800 334L791 384C768 430 645 462 507 457 361 457 238 421 224 375Z" fill="url(#rim-metal)"/>
+    <ellipse cx="512" cy="325" rx="279" ry="78" fill="#c8cbc6"/>
+    <path d="M242 325C251 274 375 247 517 247 654 247 763 279 782 325 754 370 649 393 517 393 379 393 270 370 242 325Z" fill="url(#opening-shade)"/>
+    <path d="M247 357C315 398 443 416 544 407 649 407 745 384 782 352" fill="none" stroke="#edf0e9" stroke-width="18" opacity=".8"/>
+    <path d="M261 384C389 443 649 448 773 384" fill="none" stroke="#7d8e95" stroke-width="9" opacity=".6"/>
+  </g>
+
+  <g id="cap-mechanism">
+    <path d="M279 261 352 206 471 192 617 206 722 265 731 338 635 379 443 393 302 352Z" fill="#b9bcb6"/>
+    <path d="M302 261 370 229 366 325 411 361 361 375 297 338Z" fill="#e0e1da"/>
+    <path d="M384 224 439 215 453 357 402 366Z" fill="#f0f0e9"/>
+    <path d="M448 219 526 210 535 357 462 375Z" fill="#8f9490"/>
+    <path d="M544 219 617 229 645 343 567 366Z" fill="#d3d5cd"/>
+    <path d="M635 242 699 270 718 329 654 352Z" fill="#8e9693"/>
+    <path d="M311 265 338 256 338 297 311 302Z" fill="#5f6562"/>
+    <path d="M315 265 334 261 334 279 315 283Z" fill="#2f3533"/>
+    <path d="M357 297 384 302 389 343 361 338Z" fill="#6a706b"/>
+    <path d="M366 306 379 306 379 329 366 329Z" fill="#343b36"/>
+    <path d="M402 242 430 238 434 270 407 274Z" fill="#747b75"/>
+    <path d="M411 247 425 247 425 261 411 261Z" fill="#363c37"/>
+    <path d="M411 297 439 297 443 329 416 334Z" fill="#535c55"/>
+    <path d="M421 302 434 302 434 320 421 320Z" fill="#303a33"/>
+    <path d="M471 242 503 238 507 270 475 274Z" fill="#4e5650"/>
+    <path d="M480 247 498 247 498 261 480 261Z" fill="#a9ada3"/>
+    <path d="M485 293 517 288 521 329 489 334Z" fill="#505a51"/>
+    <path d="M494 297 512 297 512 315 494 315Z" fill="#aeb4a8"/>
+    <path d="M558 247 590 251 599 279 567 279Z" fill="#5c655d"/>
+    <path d="M571 251 585 256 590 270 576 270Z" fill="#343e36"/>
+    <path d="M576 297 608 297 617 329 585 334Z" fill="#4d594f"/>
+    <path d="M585 302 603 302 608 320 590 320Z" fill="#b0b6aa"/>
+    <path d="M654 279 681 288 690 311 663 311Z" fill="#4c5850"/>
+    <path d="M667 288 677 293 681 302 672 302Z" fill="#b8beb1"/>
+    <path d="M645 334 690 325 690 338 654 352Z" fill="#e0e2d8"/>
+    <path d="M306 338 357 357 357 375 311 361Z" fill="#7a8179"/>
+    <path d="M416 361 457 366 462 384 421 379Z" fill="#e6e7df"/>
+    <path d="M498 361 530 357 535 379 503 384Z" fill="#e2e4db"/>
+    <path d="M603 352 635 343 640 361 608 375Z" fill="#daddd2"/>
+  </g>
+
+  <g id="raised-top-mechanism">
+    <path d="M361 192 425 146 512 110 622 91 686 119 722 201 667 242 521 261 411 233Z" fill="#b4b7b1"/>
+    <path d="M370 192 425 155 443 187 411 219Z" fill="#e7e8e0"/>
+    <path d="M430 151 512 114 603 105 645 133 558 160 475 187Z" fill="#d3d5cd"/>
+    <path d="M443 151 507 128 571 119 590 142 530 160 466 174Z" fill="#6e7470"/>
+    <path d="M471 146 503 133 507 155 480 165Z" fill="#303734"/>
+    <path d="M521 128 558 123 567 142 530 151Z" fill="#3b413d"/>
+    <path d="M590 110 622 105 654 133 622 146Z" fill="#f0f0e9"/>
+    <path d="M617 142 672 133 695 183 640 201Z" fill="#8e948e"/>
+    <path d="M635 151 663 146 677 174 649 183Z" fill="#d5d8cf"/>
+    <path d="M421 192 489 178 530 206 462 224Z" fill="#f0f0e8"/>
+    <path d="M489 178 576 160 617 192 530 210Z" fill="#d5d7ce"/>
+    <path d="M530 210 617 192 631 215 549 233Z" fill="#a0a69b"/>
+    <path d="M645 201 699 178 718 206 667 233Z" fill="#e0e2d9"/>
+    <path d="M398 197 416 192 430 215 411 224Z" fill="#8a9189"/>
+    <path d="M448 201 475 197 485 210 457 219Z" fill="#646d62"/>
+    <path d="M562 174 585 169 594 183 571 192Z" fill="#626b60"/>
+    <path d="M663 206 686 197 690 210 672 219Z" fill="#5c685d"/>
+    <path d="M494 110 530 87 581 78 608 96 549 105Z" fill="#b8bbb4"/>
+    <path d="M530 87 571 78 585 87 544 96Z" fill="#e2e3dc"/>
+    <path d="M603 87 654 87 677 105 626 110Z" fill="#d8dad2"/>
+    <path d="M626 96 654 96 663 105 635 105Z" fill="#7f877d"/>
+  </g>
+
+  <g id="side-handle">
+    <path d="M718 343C736 325 759 320 782 334 805 347 809 370 805 398L791 535C786 562 773 576 754 571L722 558 731 526 759 535 773 389C773 370 763 361 750 366L727 379Z" fill="#6b828b"/>
+    <path d="M736 343C754 329 777 338 786 357 795 375 791 407 786 443L777 535C773 553 763 562 745 553" fill="none" stroke="#c0c9c9" stroke-width="14"/>
+    <path d="M750 375 773 379 768 430 745 425Z" fill="#425d68" opacity=".8"/>
+    <path d="M731 526 759 535 754 558 722 549Z" fill="#aebbbd"/>
+  </g>
+
+  <g id="front-wave">
+    <path d="M251 398C347 439 489 448 599 430 667 421 727 402 777 379L768 448C709 485 622 503 521 503 402 507 311 480 261 448Z" fill="url(#front-wave)"/>
+    <path d="M270 443C352 480 457 489 558 480 649 475 713 457 763 434" fill="none" stroke="#d4dcdd" stroke-width="9" opacity=".45"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X DeleteSelection [enabled state 1/4]</dc:title>
+    <dc:description>Delete the selected record(s).</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/DeleteSelection.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>DeleteSelection.png</legacy:originalFile>
+    <legacy:originalPath>OS X/DeleteSelection.png</legacy:originalPath>
+    <legacy:logicalName>DeleteSelection</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>c5d2547b700cbf5ad8a7fc1d81f6fb28b28554146a39524728ebb2854a7ddf4f</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:27:16+00:00</legacy:convertedAt>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.7814</legacy:fidelityIoU>
+    <legacy:fidelityMAE>17.07</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dde8f5"/>
+      <stop offset=".58" stop-color="#d7e2f1"/>
+      <stop offset="1" stop-color="#c6d2e5"/>
+    </linearGradient>
+    <linearGradient id="fold-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d9e5f2"/>
+      <stop offset=".55" stop-color="#c9d6e7"/>
+      <stop offset="1" stop-color="#99abc8"/>
+    </linearGradient>
+    <linearGradient id="cell-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d7e2f1"/>
+      <stop offset="1" stop-color="#cad6e8"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-15%" width="140%" height="135%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <g id="table-cell">
+      <rect width="215" height="119" rx="23" fill="url(#cell-fill)" stroke="#6476a6" stroke-width="23"/>
+      <path d="M38 34H177V92H38Z" fill="none" stroke="#dde8f5" stroke-width="14"/>
+    </g>
+  </defs>
+  <g id="document-shadow">
+    <path d="M164 68H703L870 225V952H164Z" fill="#5b68a2" opacity=".32" filter="url(#soft-shadow)"/>
+  </g>
+  <g id="document">
+    <path d="M176 56H698L853 213V939H176Z" fill="url(#paper-fill)" stroke="#7f8eb8" stroke-width="23" stroke-linejoin="round"/>
+    <path d="M198 82V916H831V230" fill="none" stroke="#dde8f5" stroke-width="17"/>
+  </g>
+  <g id="fold-shadow">
+    <path d="M686 75 843 225V256H686Z" fill="#798ab4" opacity=".23"/>
+  </g>
+  <g id="folded-corner">
+    <path d="M698 61V220H848Z" fill="url(#fold-fill)" stroke="#8696bc" stroke-width="20" stroke-linejoin="round"/>
+    <path d="M720 116V198H802Z" fill="#dde8f5" opacity=".55"/>
+  </g>
+  <g id="table">
+    <use href="#table-cell" x="237" y="294"/>
+    <use href="#table-cell" x="555" y="294"/>
+    <use href="#table-cell" x="237" y="498"/>
+    <use href="#table-cell" x="555" y="498"/>
+    <use href="#table-cell" x="237" y="703"/>
+    <use href="#table-cell" x="555" y="703"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Label [down state 3/4]</dc:title>
+    <dc:description>Print labels for the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Label.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Label.png</legacy:originalFile>
+    <legacy:originalPath>XP/Label.png</legacy:originalPath>
+    <legacy:logicalName>Label</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>f9f299bbb83461fcc73ce073a3964591b43a72367a20867367b353242c869216</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:18:10+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/Label#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3397,0.3742,0.0727,20.3897;0.1143,0.6171,0.0436,34.1443;0.1786,0.3507,-0.0338,118.1639</legacy:colourMatrix>
+    <legacy:geometrySha256>c23b9e5ddd2ced8239ba98645a5d4076a864a62d93b6432874701d3389dc541a</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8498</legacy:fidelityIoU>
+    <legacy:fidelityMAE>19.64</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

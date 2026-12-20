@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7297a7"/>
+      <stop offset=".5" stop-color="#517f8f"/>
+      <stop offset="1" stop-color="#7297a7"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#cad7e6"/>
+      <stop offset=".17" stop-color="#aac0cf"/>
+      <stop offset=".45" stop-color="#95b1c0"/>
+      <stop offset=".82" stop-color="#abc1d0"/>
+      <stop offset="1" stop-color="#bdcedd"/>
+    </linearGradient>
+    <linearGradient id="top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d1ddeb"/>
+      <stop offset="1" stop-color="#8fadbc"/>
+    </linearGradient>
+    <linearGradient id="left-bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#cddae9"/>
+      <stop offset="1" stop-color="#97b2c1"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#719d3f"/>
+      <stop offset=".4" stop-color="#558b39"/>
+      <stop offset=".75" stop-color="#437c42"/>
+      <stop offset="1" stop-color="#3d764f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#95b3ce"/>
+      <stop offset=".45" stop-color="#84a8c9"/>
+      <stop offset="1" stop-color="#79a1c6"/>
+    </linearGradient>
+    <radialGradient id="ground-shadow">
+      <stop stop-color="#1b5868" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#1b5868" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="press-offset" transform="translate(-0.046875 -0.046875)">
+    <g id="cast-shadow">
+      <ellipse cx="512" cy="907" rx="480" ry="96" fill="url(#ground-shadow)"/>
+      <path d="M85 64H939Q992 64 992 128V896Q992 960 928 960H96Q32 960 32 896V128Q32 64 85 64Z" fill="#1b5868" opacity=".12"/>
+    </g>
+    <g id="button-frame">
+      <path d="M85 21H939Q1003 21 1003 85V875Q1003 939 939 939H85Q21 939 21 875V85Q21 21 85 21Z" fill="url(#frame)"/>
+      <path d="M96 43H928Q981 43 981 96V864Q981 917 928 917H96Q43 917 43 864V96Q43 43 96 43Z" fill="url(#top-bevel)"/>
+      <path d="M128 85H896Q939 85 939 128V853Q939 896 896 896H128Q85 896 85 853V128Q85 85 128 85Z" fill="url(#surface)"/>
+      <path d="M128 85H896Q939 85 939 128V171H85V128Q85 85 128 85Z" fill="#d5dfee" opacity=".2"/>
+    </g>
+    <g id="insertion-rim">
+      <path d="M85 85H128V853Q128 896 171 896H128Q64 896 64 832V128Q64 85 85 85Z" fill="url(#left-bevel)"/>
+      <path d="M896 85H939V832Q939 896 875 896H832Q896 896 896 832Z" fill="#7297a7" opacity=".65"/>
+    </g>
+    <g id="magnifier-handle">
+      <path d="M397 525Q416 508 433 525L457 550Q474 567 457 585L282 759Q262 779 243 759L218 734Q201 717 218 700Z" fill="#53827d" opacity=".35"/>
+      <path d="M397 512Q414 495 431 512L454 535Q471 553 454 570L279 745Q262 762 243 745L220 721Q203 704 220 687Z" fill="url(#handle)"/>
+      <path d="M224 691 399 516Q410 506 422 516L433 525 245 717Z" fill="#8aad5d" opacity=".55"/>
+      <path d="M247 747 452 542Q461 553 450 565L275 742Q260 757 247 747Z" fill="#38735a" opacity=".65"/>
+    </g>
+    <g id="magnifier-lens">
+      <circle cx="589" cy="384" r="213" fill="#6b94ac" opacity=".4"/>
+      <circle cx="587" cy="378" r="203" fill="#d0dced"/>
+      <circle cx="587" cy="378" r="173" fill="#779eba"/>
+      <circle cx="587" cy="382" r="158" fill="url(#glass)"/>
+      <path d="M437 384Q437 228 587 228 687 228 736 314 676 237 587 237 461 237 437 384Z" fill="#a9c2dc" opacity=".5"/>
+      <path d="M469 503Q589 608 710 493 655 561 587 561 514 561 469 503Z" fill="#6794bc" opacity=".3"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass Query [over state 2/4]</dc:title>
+    <dc:description>Search the table through a query.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Query.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>Query.png</legacy:originalFile>
+    <legacy:originalPath>Glass/Query.png</legacy:originalPath>
+    <legacy:logicalName>Query</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>a538f50617745fb3940765d13641700061eb3c151b4b4ba0e316e87707866d29</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:45:49+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Glass/Query#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.6156,0.0951,0.0185,26.7502;0.2592,0.1709,0.0988,88.2915;-0.2716,-0.5332,1.3302,104.1426</legacy:colourMatrix>
+    <legacy:geometrySha256>8588385b626ed4a63ce4712eb7d5faa20a25385eb5831902e34a1e62e3c0ac56</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.9325</legacy:fidelityIoU>
+    <legacy:fidelityMAE>31.2</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

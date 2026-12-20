@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="shaft-shading" x1="633" y1="214" x2="763" y2="341" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#818f4d"/>
+      <stop offset=".45" stop-color="#6b7e39"/>
+      <stop offset="1" stop-color="#586c23"/>
+    </linearGradient>
+    <linearGradient id="outer-wall-shading" x1="357" y1="687" x2="431" y2="990" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#708a36"/>
+      <stop offset=".5" stop-color="#617c2f"/>
+      <stop offset="1" stop-color="#869943"/>
+    </linearGradient>
+    <linearGradient id="rim-shading" x1="357" y1="330" x2="431" y2="795" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#97a258"/>
+      <stop offset=".5" stop-color="#829149"/>
+      <stop offset="1" stop-color="#a4ad5b"/>
+    </linearGradient>
+    <linearGradient id="well-shading" x1="357" y1="431" x2="431" y2="687" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#546227"/>
+      <stop offset=".55" stop-color="#698245"/>
+      <stop offset="1" stop-color="#88a26d"/>
+    </linearGradient>
+  </defs>
+  <g id="handle">
+    <path d="M590 379 813 98Q862 40 925 71 987 98 963 162L765 443Z" fill="url(#shaft-shading)" stroke="#4d4b1a" stroke-linejoin="round" stroke-width="46"/>
+    <path d="M651 341 841 110Q874 74 904 86L709 341 699 392Z" fill="#95a15d" opacity=".65"/>
+    <path d="M738 392 928 126Q945 146 922 186L753 422Z" fill="#54671a"/>
+  </g>
+  <g id="bowl-body">
+    <path d="M34 573C22 666 37 789 74 871 134 975 285 1009 434 990 609 987 759 925 813 819L847 600Z" fill="url(#outer-wall-shading)" stroke="#4e4d17" stroke-linejoin="round" stroke-width="46"/>
+    <path d="M71 750C89 844 150 904 246 928 375 963 562 931 660 895 549 964 369 987 234 952 131 928 77 853 71 750Z" fill="#96a450" opacity=".55"/>
+    <path d="M768 675 777 805C750 868 684 913 606 939 711 910 783 853 807 789L819 645Z" fill="#546321"/>
+  </g>
+  <g id="rim-and-interior">
+    <path d="M829 579C829 693 663 780 449 780 234 780 68 693 68 579 68 467 234 361 449 361 663 361 829 467 829 579Z" fill="url(#rim-shading)" stroke="#4e4b16" stroke-width="46"/>
+    <path d="M759 570C759 648 615 712 449 712 283 712 140 648 140 570 140 494 283 431 449 431 615 431 759 494 759 570Z" fill="url(#well-shading)" stroke="#545527" stroke-width="34"/>
+  </g>
+  <g id="inner-surface">
+    <path d="M156 576C174 512 304 461 449 461 584 461 705 506 738 564 696 527 581 500 449 500 313 500 203 530 156 576Z" fill="#97a45c"/>
+    <path d="M162 618C219 666 331 693 449 693 584 693 693 660 744 615 718 672 587 712 449 712 313 712 195 672 162 618Z" fill="#9da95f" opacity=".8"/>
+  </g>
+  <g id="rim-highlights">
+    <path d="M86 573C86 467 254 382 449 382 597 382 721 434 777 497 702 440 581 404 449 404 263 404 107 479 86 573Z" fill="#a8af5f" opacity=".8"/>
+    <path d="M98 663C159 735 295 771 449 771 603 771 738 727 795 663 753 741 606 792 449 792 292 792 144 744 98 663Z" fill="#a9b059" opacity=".8"/>
+    <path d="M116 813C174 913 328 936 473 919 331 952 168 919 116 813Z" fill="#9ea95a" opacity=".45"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo Query [down state 3/4]</dc:title>
+    <dc:description>Search the table through a query.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/Query.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>Query.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/Query.png</legacy:originalPath>
+    <legacy:logicalName>Query</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,64,32x32</legacy:cell>
+    <legacy:sourceSha256>811f7015646f0ae7eaf309accc3fa270ce3e3bfc022acf7907add2a169794056</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:11+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>São Paulo/Query#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.0917,0.3386,0.0658,56.1895;-0.5898,1.3539,-0.2249,47.89;1.6251,3.1904,-4.537,6.479</legacy:colourMatrix>
+    <legacy:geometrySha256>78336b33b5fd98f905bfc5cb76a12cb1104d8d874efab3cc5d70ba8c04193856</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8283</legacy:fidelityIoU>
+    <legacy:fidelityMAE>36.35</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

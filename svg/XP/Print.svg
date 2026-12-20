@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="192" viewBox="0 0 48 192" data-legacy-theme="XP" data-legacy-file="Print.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>XP Print</dc:title>
+        <dc:description>Print the current record or list.</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Print.png</dc:source>
+        <legacy:theme>XP</legacy:theme>
+        <legacy:originalFile>Print.png</legacy:originalFile>
+        <legacy:originalPath>XP/Print.png</legacy:originalPath>
+        <legacy:logicalName>Print</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:sourceSha256>5d1b6a6f28f5a8aca2f764c80e3729795af9ac8dff5b20cd8c1a5d1ba5b9ca0a</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T12:21:08+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>2cb1da32a3444883b500abb65e7bffc9b73345a3de4aacc3c61c4bdb61e7d2e9</legacy:artworkSha256>
+        <legacy:artworkMaster>XP/Print#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-upright-paper" x1="351" y1="25" x2="547" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".48" stop-color="#f5f9fb"/>
+      <stop offset="1" stop-color="#c8deed"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-paper-edge" x1="590" y1="75" x2="723" y2="351" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d2dce0"/>
+      <stop offset="1" stop-color="#a9b8c0"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-deck-paper" x1="437" y1="361" x2="557" y2="601" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#d5d7d4"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-box-front" x1="341" y1="601" x2="341" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ecece8"/>
+      <stop offset="1" stop-color="#d4d5cf"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-box-side" x1="692" y1="590" x2="723" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8b9b2"/>
+      <stop offset="1" stop-color="#c9cac2"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-ground-shadow">
+    <path d="M142 788 467 1001 916 763 921 593 467 776Z" fill="#77786b" opacity=".12"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-upright-sheet" stroke-linejoin="round">
+    <path d="M205 25 547 0Q585 0 601 40L712 351 346 442 301 351 275 180Z" fill="#b9bfbe"/>
+    <path d="M235 35 547 15Q568 15 578 44L683 346 356 412 316 328 293 178Z" fill="url(#s0-upright-paper)"/>
+    <path d="M550 15 587 35 702 346 683 351 570 44Z" fill="url(#s0-paper-edge)"/>
+    <path d="M235 35 262 30 326 200 341 336 316 351 293 180Z" fill="#fff" opacity=".7"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-bottom-sheet" stroke="#8b8e85" stroke-linejoin="round" stroke-width="17">
+    <path d="M163 590 462 706 885 533 885 754 462 970 163 809Z" fill="url(#s0-box-front)"/>
+    <path d="M462 706 885 533V754L462 970Z" fill="url(#s0-box-side)"/>
+    <path d="M163 590 462 706V970L163 809Z" fill="url(#s0-box-front)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-raised-tray" stroke="#a2a49b" stroke-linejoin="round" stroke-width="15">
+    <path d="M163 537 331 427 701 336 885 473 885 552 462 723 163 606Z" fill="url(#s0-deck-paper)"/>
+    <path d="M163 537 462 645 885 473 701 336 331 427Z" fill="url(#s0-deck-paper)"/>
+    <path d="M163 537 331 427 462 645Z" fill="#f3f3f0"/>
+    <path d="M331 427 701 336 785 417 462 537Z" fill="#f9f9f7"/>
+    <path d="M462 537 785 417 885 473 462 645Z" fill="#e8e9e5"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-paper-rim-highlights" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 532 331 447 452 615 860 470 701 361 351 447" stroke="#fff" stroke-width="20"/>
+    <path d="M176 620 442 723V930" stroke="#f5f5ef" stroke-width="15"/>
+    <path d="M477 731 862 568" stroke="#dadcd5" stroke-width="12"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-upright-paper" x1="351" y1="25" x2="547" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e3e8ed"/>
+      <stop offset=".48" stop-color="#dae4f1"/>
+      <stop offset="1" stop-color="#b0d0ff"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper-edge" x1="590" y1="75" x2="723" y2="351" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bfcfe9"/>
+      <stop offset="1" stop-color="#a0b5e1"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-deck-paper" x1="437" y1="361" x2="557" y2="601" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0e5ea"/>
+      <stop offset="1" stop-color="#c6cbcf"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-box-front" x1="341" y1="601" x2="341" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d7dbd8"/>
+      <stop offset="1" stop-color="#c7cac6"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-box-side" x1="692" y1="590" x2="723" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b4b6b3"/>
+      <stop offset="1" stop-color="#c0c2bb"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-press-offset" transform="translate(0.046875 0.046875)">
+    <g id="s1-ground-shadow">
+      <path d="M142 788 467 1001 916 763 921 593 467 776Z" fill="#89877f" opacity=".12"/>
+    </g>
+    <g id="s1-upright-sheet" stroke-linejoin="round">
+      <path d="M205 25 547 0Q585 0 601 40L712 351 346 442 301 351 275 180Z" fill="#b1bac9"/>
+      <path d="M235 35 547 15Q568 15 578 44L683 346 356 412 316 328 293 178Z" fill="url(#s1-upright-paper)"/>
+      <path d="M550 15 587 35 702 346 683 351 570 44Z" fill="url(#s1-paper-edge)"/>
+      <path d="M235 35 262 30 326 200 341 336 316 351 293 180Z" fill="#e3e8ed" opacity=".7"/>
+    </g>
+    <g id="s1-bottom-sheet" stroke="#959797" stroke-linejoin="round" stroke-width="17">
+      <path d="M163 590 462 706 885 533 885 754 462 970 163 809Z" fill="url(#s1-box-front)"/>
+      <path d="M462 706 885 533V754L462 970Z" fill="url(#s1-box-side)"/>
+      <path d="M163 590 462 706V970L163 809Z" fill="url(#s1-box-front)"/>
+    </g>
+    <g id="s1-raised-tray" stroke="#a5a7a3" stroke-linejoin="round" stroke-width="15">
+      <path d="M163 537 331 427 701 336 885 473 885 552 462 723 163 606Z" fill="url(#s1-deck-paper)"/>
+      <path d="M163 537 462 645 885 473 701 336 331 427Z" fill="url(#s1-deck-paper)"/>
+      <path d="M163 537 331 427 462 645Z" fill="#dce0de"/>
+      <path d="M331 427 701 336 785 417 462 537Z" fill="#dfe4e4"/>
+      <path d="M462 537 785 417 885 473 462 645Z" fill="#d4d8d7"/>
+    </g>
+    <g id="s1-paper-rim-highlights" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M180 532 331 447 452 615 860 470 701 361 351 447" stroke="#e3e8ed" stroke-width="20"/>
+      <path d="M176 620 442 723V930" stroke="#dde1d8" stroke-width="15"/>
+      <path d="M477 731 862 568" stroke="#cacfc8" stroke-width="12"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-upright-paper" x1="351" y1="25" x2="547" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e6edf2"/>
+      <stop offset=".48" stop-color="#dbe6f4"/>
+      <stop offset="1" stop-color="#a9c6ff"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper-edge" x1="590" y1="75" x2="723" y2="351" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bac9e3"/>
+      <stop offset="1" stop-color="#95a7d1"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-deck-paper" x1="437" y1="361" x2="557" y2="601" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e2e9ee"/>
+      <stop offset="1" stop-color="#c3c7cb"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-box-front" x1="341" y1="601" x2="341" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d7dbd9"/>
+      <stop offset="1" stop-color="#c3c6c2"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-box-side" x1="692" y1="590" x2="723" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#acaca8"/>
+      <stop offset="1" stop-color="#babbb4"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-ground-shadow">
+    <path d="M142 788 467 1001 916 763 921 593 467 776Z" fill="#797163" opacity=".12"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-upright-sheet" stroke-linejoin="round">
+    <path d="M205 25 547 0Q585 0 601 40L712 351 346 442 301 351 275 180Z" fill="#a9b0bd"/>
+    <path d="M235 35 547 15Q568 15 578 44L683 346 356 412 316 328 293 178Z" fill="url(#s2-upright-paper)"/>
+    <path d="M550 15 587 35 702 346 683 351 570 44Z" fill="url(#s2-paper-edge)"/>
+    <path d="M235 35 262 30 326 200 341 336 316 351 293 180Z" fill="#e6edf2" opacity=".7"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-bottom-sheet" stroke="#878480" stroke-linejoin="round" stroke-width="17">
+    <path d="M163 590 462 706 885 533 885 754 462 970 163 809Z" fill="url(#s2-box-front)"/>
+    <path d="M462 706 885 533V754L462 970Z" fill="url(#s2-box-side)"/>
+    <path d="M163 590 462 706V970L163 809Z" fill="url(#s2-box-front)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-raised-tray" stroke="#9a9992" stroke-linejoin="round" stroke-width="15">
+    <path d="M163 537 331 427 701 336 885 473 885 552 462 723 163 606Z" fill="url(#s2-deck-paper)"/>
+    <path d="M163 537 462 645 885 473 701 336 331 427Z" fill="url(#s2-deck-paper)"/>
+    <path d="M163 537 331 427 462 645Z" fill="#dce2e1"/>
+    <path d="M331 427 701 336 785 417 462 537Z" fill="#e1e7e9"/>
+    <path d="M462 537 785 417 885 473 462 645Z" fill="#d3d8d7"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-paper-rim-highlights" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 532 331 447 452 615 860 470 701 361 351 447" stroke="#e6edf2" stroke-width="20"/>
+    <path d="M176 620 442 723V930" stroke="#dee3dc" stroke-width="15"/>
+    <path d="M477 731 862 568" stroke="#c7cbc6" stroke-width="12"/>
+  </g>
+</g>
+  <g id="state-03-disabled" transform="translate(0 144) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-upright-paper" x1="351" y1="25" x2="547" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ebece7"/>
+      <stop offset=".48" stop-color="#e7e6e4"/>
+      <stop offset="1" stop-color="#d7cedd"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-paper-edge" x1="590" y1="75" x2="723" y2="351" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d4cfd3"/>
+      <stop offset="1" stop-color="#bcb4bf"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-deck-paper" x1="437" y1="361" x2="557" y2="601" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7e8e3"/>
+      <stop offset="1" stop-color="#cfceca"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-box-front" x1="341" y1="601" x2="341" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ddded7"/>
+      <stop offset="1" stop-color="#cdcdc7"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-box-side" x1="692" y1="590" x2="723" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b9b9b4"/>
+      <stop offset="1" stop-color="#c5c5be"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-ground-shadow">
+    <path d="M142 788 467 1001 916 763 921 593 467 776Z" fill="#8c8985" opacity=".12"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-upright-sheet" stroke-linejoin="round">
+    <path d="M205 25 547 0Q585 0 601 40L712 351 346 442 301 351 275 180Z" fill="#bfbcbc"/>
+    <path d="M235 35 547 15Q568 15 578 44L683 346 356 412 316 328 293 178Z" fill="url(#s3-upright-paper)"/>
+    <path d="M550 15 587 35 702 346 683 351 570 44Z" fill="url(#s3-paper-edge)"/>
+    <path d="M235 35 262 30 326 200 341 336 316 351 293 180Z" fill="#ebece7" opacity=".7"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-bottom-sheet" stroke="#9b9997" stroke-linejoin="round" stroke-width="17">
+    <path d="M163 590 462 706 885 533 885 754 462 970 163 809Z" fill="url(#s3-box-front)"/>
+    <path d="M462 706 885 533V754L462 970Z" fill="url(#s3-box-side)"/>
+    <path d="M163 590 462 706V970L163 809Z" fill="url(#s3-box-front)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-raised-tray" stroke="#aba9a5" stroke-linejoin="round" stroke-width="15">
+    <path d="M163 537 331 427 701 336 885 473 885 552 462 723 163 606Z" fill="url(#s3-deck-paper)"/>
+    <path d="M163 537 462 645 885 473 701 336 331 427Z" fill="url(#s3-deck-paper)"/>
+    <path d="M163 537 331 427 462 645Z" fill="#e2e3dd"/>
+    <path d="M331 427 701 336 785 417 462 537Z" fill="#e6e7e1"/>
+    <path d="M462 537 785 417 885 473 462 645Z" fill="#dbdbd5"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-paper-rim-highlights" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 532 331 447 452 615 860 470 701 361 351 447" stroke="#ebece7" stroke-width="20"/>
+    <path d="M176 620 442 723V930" stroke="#e3e4dc" stroke-width="15"/>
+    <path d="M477 731 862 568" stroke="#d2d1cb" stroke-width="12"/>
+  </g>
+</g>
+</svg>

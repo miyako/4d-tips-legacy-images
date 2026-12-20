@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="192" viewBox="0 0 48 192" data-legacy-theme="Glass" data-legacy-file="Graph.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>Glass Graph</dc:title>
+        <dc:description>Display a graph of the current selection.</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Graph.png</dc:source>
+        <legacy:theme>Glass</legacy:theme>
+        <legacy:originalFile>Graph.png</legacy:originalFile>
+        <legacy:originalPath>Glass/Graph.png</legacy:originalPath>
+        <legacy:logicalName>Graph</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:sourceSha256>f4a27d2af4fb5a9c0cd4a5fd814c285d946d5d2a7562e00da71bf0ef602ad4f4</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T12:41:38+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>9c38f0db36eee8813b721b1568620beb88d3da26e98e7f483221c00bfadfaa2f</legacy:artworkSha256>
+        <legacy:artworkMaster>Glass/Graph#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#777976"/>
+      <stop offset=".48" stop-color="#4e514e"/>
+      <stop offset="1" stop-color="#797b77"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d0d2cf"/>
+      <stop offset=".46" stop-color="#b5b8b4"/>
+      <stop offset="1" stop-color="#c6c8c3"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-chart-line" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f04b39"/>
+      <stop offset=".48" stop-color="#c72b20"/>
+      <stop offset="1" stop-color="#a91e18"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-axis-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9aa9b1"/>
+      <stop offset="1" stop-color="#6b7e89"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-shadow">
+    <path d="M149 21H875Q1003 21 1003 149V853Q1003 981 875 981H149Q21 981 21 853V149Q21 21 149 21Z" fill="#000" opacity=".1"/>
+    <path d="M149 43H875Q981 43 981 149V853Q981 960 875 960H149Q43 960 43 853V149Q43 43 149 43Z" fill="#000" opacity=".22"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-instrument-frame">
+    <path d="M149 21H875Q981 21 981 128V853Q981 939 875 939H149Q43 939 43 853V128Q43 21 149 21Z" fill="url(#s0-frame)"/>
+    <path d="M149 53H875Q949 53 949 128V832Q949 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#3c403d"/>
+    <path d="M149 75H875Q928 75 928 128V832Q928 885 875 885H149Q96 885 96 832V128Q96 75 149 75Z" fill="url(#s0-panel)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-frame-highlight">
+    <path d="M149 53H875Q939 53 949 117H928Q917 85 875 85H149Q107 85 107 128V832Q107 875 149 875H875Q917 875 928 832V853Q928 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#fff" opacity=".42"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-chart-shadows" fill="#444b49" opacity=".28">
+    <path d="M213 459H256L352 597 459 491 565 533 661 224 789 576 747 587 661 320 576 587 469 544 352 661 235 512H213Z"/>
+    <path d="M277 224H299V747H747V768H277Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-chart-line">
+    <path d="M213 448H256L352 576 459 469 565 512 661 203 789 555 747 565 661 277 576 544 469 501 352 619 235 480H213Z" fill="url(#s0-chart-line)"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-vertical-axis">
+    <path d="M277 213H299V725H747V747H277Z" fill="url(#s0-axis-fill)"/>
+    <path d="M245 235 288 171 331 235Z" fill="#5c7e99"/>
+    <path d="M256 224 288 181 320 224Z" fill="#90a9bc"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7b96a6"/>
+      <stop offset=".48" stop-color="#62818f"/>
+      <stop offset="1" stop-color="#7c97a6"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b2c5d7"/>
+      <stop offset=".46" stop-color="#a1b7c8"/>
+      <stop offset="1" stop-color="#acbfd1"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-chart-line" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9c5a88"/>
+      <stop offset=".48" stop-color="#864b79"/>
+      <stop offset="1" stop-color="#784774"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-axis-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#94b1c6"/>
+      <stop offset="1" stop-color="#789baf"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-press-offset" transform="translate(0 -0.046875)">
+    <g id="s1-shadow">
+      <path d="M149 21H875Q1003 21 1003 149V853Q1003 981 875 981H149Q21 981 21 853V149Q21 21 149 21Z" fill="#325563" opacity=".1"/>
+      <path d="M149 43H875Q981 43 981 149V853Q981 960 875 960H149Q43 960 43 853V149Q43 43 149 43Z" fill="#325563" opacity=".22"/>
+    </g>
+    <g id="s1-instrument-frame">
+      <path d="M149 21H875Q981 21 981 128V853Q981 939 875 939H149Q43 939 43 853V128Q43 21 149 21Z" fill="url(#s1-frame)"/>
+      <path d="M149 53H875Q949 53 949 128V832Q949 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#577886"/>
+      <path d="M149 75H875Q928 75 928 128V832Q928 885 875 885H149Q96 885 96 832V128Q96 75 149 75Z" fill="url(#s1-panel)"/>
+    </g>
+    <g id="s1-frame-highlight">
+      <path d="M149 53H875Q939 53 949 117H928Q917 85 875 85H149Q107 85 107 128V832Q107 875 149 875H875Q917 875 928 832V853Q928 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#cedcf2" opacity=".42"/>
+    </g>
+    <g id="s1-chart-shadows" fill="#5d7e8c" opacity=".28">
+      <path d="M213 459H256L352 597 459 491 565 533 661 224 789 576 747 587 661 320 576 587 469 544 352 661 235 512H213Z"/>
+      <path d="M277 224H299V747H747V768H277Z"/>
+    </g>
+    <g id="s1-chart-line">
+      <path d="M213 448H256L352 576 459 469 565 512 661 203 789 555 747 565 661 277 576 544 469 501 352 619 235 480H213Z" fill="url(#s1-chart-line)"/>
+    </g>
+    <g id="s1-vertical-axis">
+      <path d="M277 213H299V725H747V747H277Z" fill="url(#s1-axis-fill)"/>
+      <path d="M245 235 288 171 331 235Z" fill="#739db7"/>
+      <path d="M256 224 288 181 320 224Z" fill="#91b2cb"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7b96a6"/>
+      <stop offset=".48" stop-color="#62818f"/>
+      <stop offset="1" stop-color="#7c97a6"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b2c5d7"/>
+      <stop offset=".46" stop-color="#a1b7c8"/>
+      <stop offset="1" stop-color="#acbfd1"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-chart-line" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9c5a88"/>
+      <stop offset=".48" stop-color="#864b79"/>
+      <stop offset="1" stop-color="#784774"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-axis-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#94b1c6"/>
+      <stop offset="1" stop-color="#789baf"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-press-offset" transform="translate(0 -0.046875)">
+    <g id="s2-shadow">
+      <path d="M149 21H875Q1003 21 1003 149V853Q1003 981 875 981H149Q21 981 21 853V149Q21 21 149 21Z" fill="#325563" opacity=".1"/>
+      <path d="M149 43H875Q981 43 981 149V853Q981 960 875 960H149Q43 960 43 853V149Q43 43 149 43Z" fill="#325563" opacity=".22"/>
+    </g>
+    <g id="s2-instrument-frame">
+      <path d="M149 21H875Q981 21 981 128V853Q981 939 875 939H149Q43 939 43 853V128Q43 21 149 21Z" fill="url(#s2-frame)"/>
+      <path d="M149 53H875Q949 53 949 128V832Q949 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#577886"/>
+      <path d="M149 75H875Q928 75 928 128V832Q928 885 875 885H149Q96 885 96 832V128Q96 75 149 75Z" fill="url(#s2-panel)"/>
+    </g>
+    <g id="s2-frame-highlight">
+      <path d="M149 53H875Q939 53 949 117H928Q917 85 875 85H149Q107 85 107 128V832Q107 875 149 875H875Q917 875 928 832V853Q928 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#cedcf2" opacity=".42"/>
+    </g>
+    <g id="s2-chart-shadows" fill="#5d7e8c" opacity=".28">
+      <path d="M213 459H256L352 597 459 491 565 533 661 224 789 576 747 587 661 320 576 587 469 544 352 661 235 512H213Z"/>
+      <path d="M277 224H299V747H747V768H277Z"/>
+    </g>
+    <g id="s2-chart-line">
+      <path d="M213 448H256L352 576 459 469 565 512 661 203 789 555 747 565 661 277 576 544 469 501 352 619 235 480H213Z" fill="url(#s2-chart-line)"/>
+    </g>
+    <g id="s2-vertical-axis">
+      <path d="M277 213H299V725H747V747H277Z" fill="url(#s2-axis-fill)"/>
+      <path d="M245 235 288 171 331 235Z" fill="#739db7"/>
+      <path d="M256 224 288 181 320 224Z" fill="#91b2cb"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-03-disabled" transform="translate(0 144) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#838481"/>
+      <stop offset=".48" stop-color="#6f726c"/>
+      <stop offset="1" stop-color="#848582"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#aeaeaf"/>
+      <stop offset=".46" stop-color="#a2a2a2"/>
+      <stop offset="1" stop-color="#a9a9aa"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-chart-line" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#817aa0"/>
+      <stop offset=".48" stop-color="#716a8a"/>
+      <stop offset="1" stop-color="#69637d"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-axis-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#999a92"/>
+      <stop offset="1" stop-color="#84867a"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-press-offset" transform="translate(-0.046875 -0.046875)">
+    <g id="s3-shadow">
+      <path d="M149 21H875Q1003 21 1003 149V853Q1003 981 875 981H149Q21 981 21 853V149Q21 21 149 21Z" fill="#484c42" opacity=".1"/>
+      <path d="M149 43H875Q981 43 981 149V853Q981 960 875 960H149Q43 960 43 853V149Q43 43 149 43Z" fill="#484c42" opacity=".22"/>
+    </g>
+    <g id="s3-instrument-frame">
+      <path d="M149 21H875Q981 21 981 128V853Q981 939 875 939H149Q43 939 43 853V128Q43 21 149 21Z" fill="url(#s3-frame)"/>
+      <path d="M149 53H875Q949 53 949 128V832Q949 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#676a63"/>
+      <path d="M149 75H875Q928 75 928 128V832Q928 885 875 885H149Q96 885 96 832V128Q96 75 149 75Z" fill="url(#s3-panel)"/>
+    </g>
+    <g id="s3-frame-highlight">
+      <path d="M149 53H875Q939 53 949 117H928Q917 85 875 85H149Q107 85 107 128V832Q107 875 149 875H875Q917 875 928 832V853Q928 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#c5c3c6" opacity=".42"/>
+    </g>
+    <g id="s3-chart-shadows" fill="#6c6f67" opacity=".28">
+      <path d="M213 459H256L352 597 459 491 565 533 661 224 789 576 747 587 661 320 576 587 469 544 352 661 235 512H213Z"/>
+      <path d="M277 224H299V747H747V768H277Z"/>
+    </g>
+    <g id="s3-chart-line">
+      <path d="M213 448H256L352 576 459 469 565 512 661 203 789 555 747 565 661 277 576 544 469 501 352 619 235 480H213Z" fill="url(#s3-chart-line)"/>
+    </g>
+    <g id="s3-vertical-axis">
+      <path d="M277 213H299V725H747V747H277Z" fill="url(#s3-axis-fill)"/>
+      <path d="M245 235 288 171 331 235Z" fill="#83856f"/>
+      <path d="M256 224 288 181 320 224Z" fill="#999a8b"/>
+    </g>
+  </g>
+  </g>
+</svg>

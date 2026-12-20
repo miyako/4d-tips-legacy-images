@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="board-shading" x1="192" y1="128" x2="768" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9d9d9"/>
+      <stop offset=".5" stop-color="#a9a9a9"/>
+      <stop offset="1" stop-color="#c4c4c4"/>
+    </linearGradient>
+    <linearGradient id="paper-shading" x1="320" y1="320" x2="640" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#ededed"/>
+    </linearGradient>
+    <linearGradient id="clip-shading" x1="480" y1="96" x2="480" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c8c8c8"/>
+      <stop offset="1" stop-color="#8e8e8e"/>
+    </linearGradient>
+  </defs>
+  <g id="clipboard-shadow">
+    <path d="M288 160H704C784 160 832 211 832 288V822C832 896 787 944 710 944H285C211 944 160 896 160 822V288C160 211 208 160 288 160Z" fill="#555" opacity=".22"/>
+  </g>
+  <g id="clipboard-board">
+    <path d="M288 128H694C768 128 816 179 816 253V800C816 874 768 922 694 922H288C214 922 166 874 166 800V253C166 179 214 128 288 128Z" fill="#b5b5b5"/>
+    <path d="M288 160H691C752 160 784 198 784 259V797C784 858 752 890 691 890H288C227 890 195 858 195 797V259C195 198 227 160 288 160Z" fill="url(#board-shading)"/>
+    <path d="M288 173H688C739 173 768 202 768 256V794C768 845 739 874 688 874H288C237 874 208 845 208 794V256C208 202 237 173 288 173Z" fill="none" stroke="#eee" opacity=".65" stroke-width="14"/>
+  </g>
+  <g id="paper-shadow">
+    <path d="M282 256H640L723 339V838H282Z" fill="#777" opacity=".45"/>
+  </g>
+  <g id="sheet-underlay">
+    <path d="M259 224H621L707 310V819H259Z" fill="#fff"/>
+    <path d="M614 230 701 310V810H614Z" fill="#d8d8d8"/>
+  </g>
+  <g id="document">
+    <path d="M275 211H595L678 294V810H275Z" fill="url(#paper-shading)" stroke="#a7a7a7" stroke-linejoin="round" stroke-width="22"/>
+    <path d="M304 243H573V320H627V774H304Z" fill="none" stroke="#d0d0d0" stroke-linejoin="round" stroke-width="16"/>
+  </g>
+  <g id="document-writing" fill="#b3b3b3">
+    <path d="M352 355H560V374H352Z"/>
+    <path d="M352 413H560V432H352Z"/>
+    <path d="M352 470H560V490H352Z"/>
+    <path d="M352 528H560V547H352Z"/>
+    <path d="M352 586H560V605H352Z"/>
+    <path d="M352 643H560V662H352Z"/>
+    <path d="M352 701H560V720H352Z"/>
+  </g>
+  <g id="clipboard-clip">
+    <path d="M355 96H557V160H355Z" fill="url(#clip-shading)"/>
+    <path d="M381 96H531V128H381Z" fill="#d5d5d5"/>
+    <path d="M339 141H576V189H339Z" fill="#a4a4a4"/>
+    <path d="M349 147H566V163H349Z" fill="#e0e0e0"/>
+    <path d="M384 186H531V211H384Z" fill="#777"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker LastPage</dc:title>
+    <dc:description>Navigate to the last page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/LastPage.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>LastPage.png</legacy:originalFile>
+    <legacy:originalPath>Marker/LastPage.png</legacy:originalPath>
+    <legacy:logicalName>LastPage</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>4334845372a0b99b26ca1012c7d16e91200f91f442713d5a8092e4d9ba0bd5cd</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:50+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8266</legacy:fidelityIoU>
+    <legacy:fidelityMAE>29.27</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

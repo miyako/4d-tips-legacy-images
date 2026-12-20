@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="panel-shading" x1="64" y1="160" x2="736" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#47516f"/>
+      <stop offset="1" stop-color="#323f55"/>
+    </linearGradient>
+    <linearGradient id="check-shading" x1="384" y1="256" x2="672" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8e939d"/>
+      <stop offset="1" stop-color="#848994"/>
+    </linearGradient>
+  </defs>
+  <g id="document-panel">
+    <path d="M32 64 832 0 768 960 0 1024Z" fill="url(#panel-shading)" stroke="#3e404c" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g id="panel-bevel">
+    <path d="M64 96 800 32 768 96 96 160 64 928 32 992Z" fill="#6e7588" opacity=".8"/>
+    <path d="M800 64 736 928 64 992 64 960 704 896Z" fill="#2f3b4c"/>
+    <path d="M96 160 704 96 704 128 128 192 96 928 64 960Z" fill="#374156"/>
+  </g>
+  <g id="check-mark">
+    <path d="M224 288 384 224 512 544 896 48 1008 160 544 832 448 864Z" fill="url(#check-shading)" stroke="#3e404c" stroke-linejoin="round" stroke-width="32"/>
+    <path d="M256 304 368 256 528 672 960 96 976 112 531 733 480 752Z" fill="#8e939d"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia Done [down state 3/4]</dc:title>
+    <dc:description>Confirm the data entry and store the record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/Done.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>Done.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/Done.png</legacy:originalPath>
+    <legacy:logicalName>Done</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,64,32x32</legacy:cell>
+    <legacy:sourceSha256>bebf596bc03ab464a53a247ff69b3d86400c64a6c14aa45edcb9e0827e584e8c</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:07:54+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/Done#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.4924,-0.1302,-0.0253,56.3993;0.4976,-0.3394,0.1897,58.5305;0.2135,0.4191,-0.2895,69.7198</legacy:colourMatrix>
+    <legacy:geometrySha256>ee88d1c111e1ae83e2c9682df6edac68b14f979acb7c7252189c24aad57a7c81</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.91</legacy:fidelityIoU>
+    <legacy:fidelityMAE>53.98</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

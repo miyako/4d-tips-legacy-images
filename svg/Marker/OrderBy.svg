@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e8e9e5"/>
+    </linearGradient>
+    <linearGradient id="sky-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d9f7ff"/>
+      <stop offset="1" stop-color="#8bd5f4"/>
+    </linearGradient>
+    <path id="calendar-cell" d="M0 0H32V32H0Z"/>
+  </defs>
+  <g id="rear-sheet" stroke="#292a27" stroke-width="22" stroke-linejoin="round">
+    <path d="M336 64H736V576H336Z" fill="#f8f8f4"/>
+    <path d="M384 112H688V528H384Z" fill="#fff" stroke="none"/>
+  </g>
+  <g id="folded-side" stroke="#292a27" stroke-width="22" stroke-linejoin="round">
+    <path d="M704 352 928 576H704Z" fill="#e6e8e5"/>
+    <path d="M752 416 848 512H752Z" fill="#fff" stroke="none"/>
+  </g>
+  <g id="calendar-body" stroke="#242522" stroke-width="22" stroke-linejoin="round">
+    <path d="M224 160H672V672H176V256Z" fill="url(#paper-shading)"/>
+    <path d="M224 160H672V256H176Z" fill="#f1f1ea"/>
+    <path d="M224 224H672V256H224Z" fill="#d5b66c" stroke="none"/>
+    <path d="M224 256H672V672H224Z" fill="#fff"/>
+  </g>
+  <g id="calendar-dates" fill="#b7b9b4">
+    <use href="#calendar-cell" x="272" y="304"/>
+    <use href="#calendar-cell" x="352" y="304"/>
+    <use href="#calendar-cell" x="432" y="304"/>
+    <use href="#calendar-cell" x="512" y="304"/>
+    <use href="#calendar-cell" x="592" y="304"/>
+    <use href="#calendar-cell" x="272" y="384"/>
+    <use href="#calendar-cell" x="352" y="384"/>
+    <use href="#calendar-cell" x="432" y="384"/>
+    <use href="#calendar-cell" x="512" y="384"/>
+    <use href="#calendar-cell" x="272" y="464"/>
+    <use href="#calendar-cell" x="352" y="464"/>
+    <use href="#calendar-cell" x="432" y="464"/>
+    <use href="#calendar-cell" x="272" y="544"/>
+    <use href="#calendar-cell" x="352" y="544"/>
+    <use href="#calendar-cell" x="432" y="544"/>
+  </g>
+  <g id="sky-paper">
+    <path d="M144 448H768V928H144Z" fill="url(#sky-shading)"/>
+    <path d="M144 448H768V496H144Z" fill="#f8ffff"/>
+    <path d="M144 864H768V928H144Z" fill="#b8e9f9"/>
+    <path d="M144 896H768V928H144Z" fill="#eafaff"/>
+  </g>
+  <g id="bird" stroke="#252a28" stroke-width="22" stroke-linejoin="round">
+    <path d="M192 768C288 784 352 752 400 688 432 640 464 608 512 608 560 608 592 640 608 672L704 608 656 720 736 704 640 784 560 784C528 848 480 880 416 896 320 912 240 880 192 832L256 816Z" fill="#eefaff"/>
+    <path d="M256 816C336 832 416 800 464 736L512 672C544 672 576 688 592 720L656 704 608 752C576 816 512 848 432 864 352 880 288 864 256 816Z" fill="#fff" stroke="none"/>
+    <path d="M512 608 512 672 576 688 608 672C592 640 560 608 512 608Z" fill="#d7eef5"/>
+  </g>
+  <g id="ground-details" fill="#3e8fa9">
+    <path d="M160 864H224V896H160Z"/>
+    <path d="M288 912H352V928H288Z"/>
+    <path d="M672 864H736V896H672Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker OrderBy</dc:title>
+    <dc:description>Sort the records of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/OrderBy.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>OrderBy.png</legacy:originalFile>
+    <legacy:originalPath>Marker/OrderBy.png</legacy:originalPath>
+    <legacy:logicalName>OrderBy</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>c317a35423571f927e6681a2be0e87c949b442aa1ec2ead30f05955c6cc3ca50</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:38+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7378</legacy:fidelityIoU>
+    <legacy:fidelityMAE>53.35</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

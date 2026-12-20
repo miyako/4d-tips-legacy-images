@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#767675"/>
+      <stop offset="1" stop-color="#6c6b6b"/>
+    </linearGradient>
+    <linearGradient id="spine-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#272b2c"/>
+      <stop offset="0.5" stop-color="#2a312f"/>
+      <stop offset="1" stop-color="#26292a"/>
+    </linearGradient>
+  </defs>
+  <g id="document-shadow">
+    <path d="M61 195 579 82 707 143 707 963 128 1024 0 990Z" fill="#2c2832" opacity=".35"/>
+  </g>
+  <g id="rear-cover" stroke="#2a252f" stroke-linejoin="round" stroke-width="26">
+    <path d="M579 46 896 0 995 102 995 896 700 963 631 896Z" fill="#25262a"/>
+    <path d="M896 0 995 102 983 887 896 922Z" fill="#272c2d"/>
+    <path d="M691 905 983 850 995 896 700 963Z" fill="#282b2e"/>
+  </g>
+  <g id="page-block">
+    <path d="M102 154 614 92 722 154 717 922 102 1007Z" fill="url(#paper-shading)" stroke="#2e2933" stroke-linejoin="round" stroke-width="28"/>
+    <path d="M102 154 614 92 717 154 154 215Z" fill="#747473" stroke="#2e2933" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M102 154 154 215 154 978 102 1007Z" fill="#676667"/>
+    <path d="M154 978 717 896 717 922 102 1007Z" fill="#636263"/>
+  </g>
+  <g id="binding">
+    <path d="M614 92 717 154 717 922 614 896Z" fill="#676767"/>
+    <path d="M660 128 717 154 717 922 660 932Z" fill="#727171"/>
+    <path d="M614 154 717 154 717 205 614 205Z" fill="#49464b"/>
+    <path d="M614 870 717 870 717 922 614 922Z" fill="#59575a"/>
+  </g>
+  <g id="cover-spine">
+    <path d="M614 102 691 154 691 922 614 942Z" fill="url(#spine-shading)" stroke="#2a252f" stroke-linejoin="round" stroke-width="23"/>
+    <path d="M640 205 666 210 666 870 640 876Z" fill="#303736" opacity=".65"/>
+    <path d="M691 154 717 154 717 922 691 922Z" fill="#25282a"/>
+  </g>
+  <g id="printed-lines" fill="#403d43">
+    <path d="M154 307 532 273 532 307 154 341Z"/>
+    <path d="M154 410 538 375 538 410 154 444Z"/>
+    <path d="M154 512 538 478 538 512 154 546Z"/>
+    <path d="M154 614 538 579 538 614 154 649Z"/>
+    <path d="M154 717 538 683 538 717 154 751Z"/>
+    <path d="M154 819 461 788 461 819 154 850Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia FirstPage [disabled state 4/4]</dc:title>
+    <dc:description>Navigate to the first page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/FirstPage.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>FirstPage.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/FirstPage.png</legacy:originalPath>
+    <legacy:logicalName>FirstPage</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,32x32</legacy:cell>
+    <legacy:sourceSha256>2b6a2e5f5368e7a1866bd050313756e1b6a556ed9a52494a7e257472624a729d</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:31+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/FirstPage#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.2705,0.0751,0.0146,26.4255;0.2287,0.0703,0.0872,19.4426;0.1847,0.3626,-0.2217,33.7242</legacy:colourMatrix>
+    <legacy:geometrySha256>e63b3c4f9e7520baba181fcb1b382a97813a98cf887f5ce36f6cca8f8e0007f8</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8942</legacy:fidelityIoU>
+    <legacy:fidelityMAE>49.86</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

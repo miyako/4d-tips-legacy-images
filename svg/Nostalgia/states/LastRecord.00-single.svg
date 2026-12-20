@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b9b9b9"/>
+      <stop offset="1" stop-color="#555"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e4e4e4"/>
+    </linearGradient>
+  </defs>
+  <g id="cast-shadow">
+    <path d="M512 819 819 474 951 546 640 892Z" fill="#c7c7c7" opacity=".8"/>
+    <path d="M555 819 823 512 896 555 614 853Z" fill="#e1e1e1"/>
+  </g>
+  <g id="rear-document">
+    <path d="M512 137 785 273V666L512 529Z" fill="url(#paper)" stroke="#555" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M785 273 819 256V649L785 666Z" fill="#a5a5a5"/>
+    <path d="M512 137 546 119 819 256 785 273Z" fill="#fff" stroke="#666" stroke-linejoin="round" stroke-width="14"/>
+    <path d="M546 179 734 273V307L546 213Z" fill="#b5b5b5"/>
+  </g>
+  <g id="angled-sheet">
+    <path d="M273 341 717 546V887L273 683Z" fill="url(#paper)" stroke="#555" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M717 546 751 529V870L717 887Z" fill="#a8a8a8"/>
+    <path d="M273 341 307 324 751 529 717 546Z" fill="#fff" stroke="#666" stroke-linejoin="round" stroke-width="14"/>
+  </g>
+  <g id="front-document-shadow">
+    <path d="M290 461 614 614V922L290 768Z" fill="#bdbdbd" opacity=".7"/>
+  </g>
+  <g id="front-document">
+    <path d="M256 410 585 563V905L256 751Z" fill="url(#paper)" stroke="#555" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M256 410 290 393 614 546 585 563Z" fill="#fff" stroke="#666" stroke-linejoin="round" stroke-width="16"/>
+    <path d="M585 563 614 546V887L585 905Z" fill="#999" stroke="#555" stroke-linejoin="round" stroke-width="14"/>
+  </g>
+  <g id="document-heading">
+    <path d="M307 478 529 576V614L307 516Z" fill="#303bff"/>
+    <path d="M307 461 538 567V585L307 478Z" fill="#a8b5ff"/>
+  </g>
+  <g id="document-content">
+    <path d="M307 589 529 686V713L307 614Z" fill="#454545"/>
+    <path d="M307 657 529 754V772L307 674Z" fill="#a2a2a2"/>
+    <path d="M324 717 461 777V802L324 742Z" fill="#777"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia LastRecord</dc:title>
+    <dc:description>Navigate to the last record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/LastRecord.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>LastRecord.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/LastRecord.png</legacy:originalPath>
+    <legacy:logicalName>LastRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,27x27</legacy:cell>
+    <legacy:sourceSha256>6bd2ed1ce60b888becc005c6c4561a146a39ff0d006699111ce8bee0aefd1838</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:20+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.6933</legacy:fidelityIoU>
+    <legacy:fidelityMAE>59.23</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

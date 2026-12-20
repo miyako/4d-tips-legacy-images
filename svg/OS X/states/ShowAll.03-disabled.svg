@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7d7d4"/>
+      <stop offset=".6" stop-color="#d8d8d8"/>
+      <stop offset="1" stop-color="#dadbdc"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#dcdcdd"/>
+      <stop offset=".38" stop-color="#d8d8d8"/>
+      <stop offset="1" stop-color="#dadbdd"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dbdbdb"/>
+      <stop offset=".48" stop-color="#dedede"/>
+      <stop offset="1" stop-color="#dadadb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d8d8d8"/>
+      <stop offset="1" stop-color="#dededf"/>
+    </linearGradient>
+    <g id="print-row" fill="#e0dfe2">
+      <path d="M0 0H32V8H0ZM47 0H64V8H47ZM81 0H124V8H81ZM138 0H160V8H138ZM181 0H218V8H181ZM233 0H256V8H233ZM270 0H314V8H270ZM328 0H350V8H328Z"/>
+      <path d="M14 18H28V23H14ZM59 18H75V23H59ZM93 18H103V23H93ZM190 18H210V23H190ZM241 18H256V23H241ZM282 18H297V23H282Z" opacity=".65"/>
+    </g>
+    <g id="small-type" fill="#dfdfe2">
+      <path d="M0 0H20V6H0ZM32 0H45V6H32ZM57 0H79V6H57ZM91 0H105V6H91ZM119 0H131V6H119ZM144 0H164V6H144Z"/>
+    </g>
+  </defs>
+  <g id="folded-paper">
+    <path fill="#dbdbde" d="M74 460 195 383 193 352 265 303 270 258 338 213 347 176 424 147 441 123 527 112 557 92 629 84 676 113 726 84 781 108 802 207 826 279 839 379 877 437 872 505 907 550 901 596 929 629 891 680 831 691 795 733 702 748 655 785 545 803 475 834 395 848 347 883 279 894 239 824 209 761 181 690 145 626 108 559Z"/>
+    <path fill="url(#paper)" d="M91 469 220 397 209 355 284 310 291 265 361 222 366 190 444 166 455 138 535 127 564 106 631 99 679 129 726 102 766 117 791 233 815 305 829 406 861 460 856 519 890 563 884 610 911 634 870 668 817 676 783 712 694 730 646 765 540 779 468 811 390 826 344 858 289 868 254 809 226 746 202 683 167 619 131 550Z"/>
+  </g>
+  <g id="left-edge-folds">
+    <path fill="#dddedf" d="M81 464 139 430 183 496 164 529 199 601 178 619 142 561 114 533Z"/>
+    <path fill="#dbdbdc" d="M101 469 132 453 164 505 147 523Z"/>
+    <path fill="#d9d9db" d="M137 537 171 514 209 589 190 606 228 696 210 712Z"/>
+    <path fill="#dddde0" d="M174 625 209 606 252 699 228 719Z"/>
+    <path fill="#d9dadb" d="M193 629 210 621 235 676 218 685Z"/>
+    <path fill="#dddde0" d="M206 721 235 703 279 809 256 821Z"/>
+    <path fill="#d7d8d8" d="M228 728 245 721 284 813 270 821Z"/>
+    <path fill="#dbdcde" d="M187 387 258 341 279 399 247 422 295 528 275 542 233 448Z"/>
+    <path fill="#d7d8d8" d="M228 375 254 361 279 414 258 428Z"/>
+    <path fill="#dadbde" d="M284 311 342 279 365 339 335 358 385 482 365 498 319 393Z"/>
+    <path fill="#d7d7d4" d="M289 316 321 299 342 348 319 360Z"/>
+    <path fill="#dcdcdf" d="M337 222 404 193 431 256 404 277 448 397 429 410 375 288Z"/>
+    <path fill="#d7d7d4" d="M352 228 386 213 411 265 388 279Z"/>
+    <path fill="#dedee1" d="M261 831 301 815 344 845 309 866 284 861Z"/>
+    <path fill="#d7d7d4" d="M279 832 303 826 317 843 293 852Z"/>
+  </g>
+  <g id="main-magazine">
+    <path fill="#dddde0" d="M447 171 527 149 571 128 634 125 678 151 724 128 762 144 804 329 826 457 865 552 858 599 887 636 810 666 775 697 655 725 543 763 484 770 450 700 414 587 381 446 352 312 365 241 417 214Z"/>
+    <path fill="url(#paper)" d="M452 188 535 165 575 147 631 142 678 168 723 149 747 158 789 338 812 466 849 555 843 602 871 636 800 651 766 681 651 709 540 747 495 752 461 681 428 580 397 438 369 306 382 252 431 233Z"/>
+    <path fill="#dbdcde" d="M451 190 475 184 512 329 540 475 575 618 597 730 543 747 495 752 461 681 428 580 397 438 369 306 382 252 431 233Z"/>
+    <path fill="#d7d8d9" d="M466 190 484 186 521 331 549 476 584 617 605 725 587 730 564 623 529 480 501 336Z"/>
+    <path fill="#d9dadd" d="M484 190 527 173 569 160 631 156 678 182 723 163 737 209 506 267Z"/>
+    <path fill="url(#fold)" d="M500 265 742 209 794 448 827 553 830 608 860 634 797 645 757 674 645 702 587 725 549 608 517 474Z"/>
+    <path fill="#d7d7d4" opacity=".8" d="M740 213 750 211 800 451 834 553 838 608 828 612 821 555 787 453Z"/>
+    <path fill="#dcdce0" d="M587 725 645 702 757 674 797 645 860 634 871 636 800 651 766 681 651 709 543 747Z"/>
+    <path fill="#d8d9da" d="M544 752 651 716 767 687 796 661 848 651 800 676 773 699 659 727 547 763 498 766 493 753Z"/>
+  </g>
+  <g id="masthead">
+    <path fill="#e1e0e0" d="M477 167 518 155 525 190 484 201ZM531 151 571 141 580 176 540 186ZM585 140 625 137 631 169 591 176ZM641 145 676 161 671 190 639 174Z"/>
+    <path fill="#dadadb" d="M486 173 512 166 515 173 489 180ZM493 186 515 180 517 186 495 192ZM538 159 564 152 566 158 540 165ZM545 171 569 165 571 170 547 177ZM593 147 619 145 621 151 595 154ZM597 160 623 157 625 162 599 165ZM647 158 666 168 665 174 646 165Z"/>
+    <path fill="#ddded2" d="M481 213 736 156 743 193 490 254Z"/>
+    <path fill="#d9dbc9" d="M493 222 522 215 527 237 497 244ZM535 212 564 205 570 227 540 234ZM580 201 609 195 614 217 585 224ZM625 190 654 184 659 206 630 213ZM671 180 700 173 705 195 676 202ZM714 169 730 166 734 188 719 192Z"/>
+    <path fill="#d9d9d9" d="M505 220 513 218 517 235 509 237ZM547 210 555 209 559 226 551 228ZM592 199 600 197 604 214 596 216ZM637 188 645 187 649 204 641 206ZM682 178 690 176 694 193 686 195Z"/>
+  </g>
+  <g id="upper-print">
+    <use href="#print-row" transform="translate(515 276) rotate(-12) scale(.82 .9)"/>
+    <use href="#print-row" transform="translate(523 309) rotate(-12) scale(.9 1)"/>
+    <use href="#print-row" transform="translate(531 346) rotate(-12) scale(.94 1)"/>
+    <use href="#print-row" transform="translate(540 384) rotate(-12)"/>
+    <use href="#print-row" transform="translate(549 426) rotate(-12) scale(1.02 1)"/>
+    <use href="#print-row" transform="translate(559 469) rotate(-12) scale(1.03 1)"/>
+    <use href="#small-type" transform="translate(578 514) rotate(-12) scale(1.2 1)"/>
+    <use href="#print-row" transform="translate(587 559) rotate(-12) scale(1 .9)"/>
+    <use href="#small-type" transform="translate(600 601) rotate(-12) scale(1.45 1)"/>
+    <use href="#small-type" transform="translate(614 638) rotate(-12) scale(1.3 .8)"/>
+    <path fill="#dfdfe2" d="M506 293 539 286 540 293 507 299ZM516 327 546 320 549 327 518 334ZM526 365 557 358 559 365 527 371ZM536 403 569 395 571 403 538 410ZM547 446 582 438 584 445 549 453ZM558 489 594 480 596 487 560 496ZM570 533 606 523 608 530 571 540ZM581 576 619 565 621 572 583 583ZM594 619 629 608 631 615 595 625Z"/>
+    <path fill="#dddde0" d="M725 235 735 233 741 260 731 262ZM732 276 741 274 747 305 738 307ZM740 322 749 320 755 352 746 354ZM748 369 757 367 763 399 754 401ZM757 416 766 414 773 448 763 450ZM768 464 777 462 785 498 775 500ZM781 516 789 514 798 551 789 553Z"/>
+  </g>
+  <g id="left-margin-print">
+    <use href="#small-type" transform="translate(216 459) rotate(65) scale(.72 .8)"/>
+    <use href="#small-type" transform="translate(249 565) rotate(65) scale(.8 .9)"/>
+    <use href="#small-type" transform="translate(282 666) rotate(65) scale(.65 .8)"/>
+    <path fill="#dfdfe3" d="M292 393 310 385 318 405 300 413ZM317 449 335 441 343 462 325 469ZM343 510 361 502 369 523 351 530ZM369 568 387 560 395 581 377 589ZM393 627 411 619 419 640 401 647ZM417 685 435 677 443 698 425 705Z"/>
+    <path fill="#dcdde1" d="M304 482 328 472 333 482 309 492ZM330 540 354 531 359 540 335 550ZM356 599 380 589 385 599 361 608ZM382 656 405 647 410 656 386 666ZM407 717 431 707 436 717 412 726Z"/>
+    <path fill="#dbdce0" d="M270 457 282 453 291 473 279 478ZM297 520 309 516 317 536 305 540ZM321 578 333 574 342 595 330 599ZM347 638 359 634 367 654 356 658ZM373 698 385 694 393 714 381 719Z"/>
+  </g>
+  <g id="lower-fold">
+    <path fill="#dbdcdf" d="M281 863 342 846 393 815 470 799 541 771 649 741 699 727 777 706 804 676 863 662 900 636 915 631 887 676 836 693 800 723 709 751 652 777 545 806 480 830 403 847 349 881 286 892Z"/>
+    <path fill="#d8d8da" d="M293 863 346 855 399 826 475 811 547 783 657 753 704 738 784 717 815 689 870 674 903 649 887 672 831 690 797 721 706 748 651 772 545 800 477 823 401 840 347 870 293 879Z"/>
+    <path fill="#dedfe4" d="M348 872 401 845 480 828 545 804 651 774 706 749 798 723 832 694 887 676 870 692 804 730 712 757 656 781 549 811 484 834 403 852 350 883 286 894 282 884Z"/>
+    <path fill="#d9dadd" d="M403 842 427 834 442 838 415 847ZM493 819 524 806 540 809 506 823ZM577 791 610 781 625 784 591 796ZM666 765 698 752 713 753 681 768ZM749 738 779 728 791 729 763 741ZM830 689 859 680 871 681 843 693Z"/>
+  </g>
+  <g id="curled-margin">
+    <path fill="url(#edge)" d="M807 465C817 499 831 525 853 546 868 559 878 572 875 590 873 603 867 612 855 619L847 603C858 593 859 583 851 571 828 546 812 518 801 487Z"/>
+    <path fill="#d8d8da" d="M809 472C822 513 839 535 862 556 871 565 874 575 871 586 868 572 861 565 849 554 827 533 813 507 805 481Z"/>
+    <path fill="#dedfe2" d="M872 595C881 610 893 622 904 629L897 642C881 636 870 627 863 614Z"/>
+    <path fill="#d9dadd" d="M879 608 899 629 894 633 874 614Z"/>
+  </g>
+  <g id="paper-highlights">
+    <path fill="#d7d7d4" opacity=".7" d="M400 299 411 295 440 414 429 416ZM437 470 448 466 470 559 459 563ZM471 601 482 597 504 692 493 696Z"/>
+    <path fill="#dadade" d="M173 454 190 444 199 457 182 467ZM201 510 218 500 226 512 209 522ZM230 573 247 563 254 576 238 586ZM258 638 275 629 282 642 265 651Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X ShowAll [disabled state 4/4]</dc:title>
+    <dc:description>Show all records of the table.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/ShowAll.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>ShowAll.png</legacy:originalFile>
+    <legacy:originalPath>OS X/ShowAll.png</legacy:originalPath>
+    <legacy:logicalName>ShowAll</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>37e89fc922e1e7aca8a808d2d73effb6672883d247d7ddfaa8070bdc854482e5</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:38:03+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/ShowAll#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.404,-0.3855,-0.0749,229.4796;-0.1627,0.1762,-0.062,227.5704;0.2242,0.4402,-0.719,226.2632</legacy:colourMatrix>
+    <legacy:geometrySha256>cc42ea1d7bb24382627251fc20e3adc0b98657702f789a7376f68e2c83e9194e</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8174</legacy:fidelityIoU>
+    <legacy:fidelityMAE>9.22</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

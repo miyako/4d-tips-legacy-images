@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="case-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#c5c5c5"/>
+      <stop offset="1" stop-color="#a1a1a1"/>
+    </linearGradient>
+    <linearGradient id="key-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a1a1a1"/>
+      <stop offset="1" stop-color="#888"/>
+    </linearGradient>
+  </defs>
+  <g id="computer-case">
+    <path d="M32 192H992V832H32Z" fill="#777"/>
+    <path d="M51 211H973V813H51Z" fill="#dedede"/>
+    <path d="M74 234H950V790H74Z" fill="url(#case-shading)"/>
+  </g>
+  <g id="top-edge">
+    <path d="M51 211H973V234H51Z" fill="#eee"/>
+    <path d="M51 234H973V250H51Z" fill="#999"/>
+  </g>
+  <g id="key-recess">
+    <path d="M320 320H704V704H320Z" fill="#f3f3f3"/>
+    <path d="M352 352H672V672H352Z" fill="#626262"/>
+    <path d="M371 371H653V653H371Z" fill="url(#key-shading)"/>
+    <path d="M352 672H672V691H352Z" fill="#b8b8b8"/>
+  </g>
+  <g id="key">
+    <path d="M416 416H608V608H416Z" fill="#5c5c5c"/>
+    <path d="M435 435H589V589H435Z" fill="#f2f2f2"/>
+    <path d="M461 461H563V563H461Z" fill="#626262"/>
+    <path d="M461 461H563V480H480V563H461Z" fill="#888"/>
+  </g>
+  <g id="side-panel">
+    <path d="M115 288H288V736H115Z" fill="#aaa"/>
+    <path d="M134 307H269V717H134Z" fill="#d8d8d8"/>
+    <path d="M166 339H237V672H166Z" fill="#bdbdbd"/>
+    <path d="M166 339H186V672H166Z" fill="#ececec"/>
+  </g>
+  <g id="case-highlights">
+    <path d="M64 250H90V781H64Z" fill="#e7e7e7"/>
+    <path d="M90 755H934V781H90Z" fill="#bdbdbd"/>
+    <path d="M70 800H954V813H70Z" fill="#ededed"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Hi Tech 25</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 25); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Hi Tech/25.png</dc:source>
+    <legacy:theme>Hi Tech</legacy:theme>
+    <legacy:originalFile>25.png</legacy:originalFile>
+    <legacy:originalPath>Hi Tech/25.png</legacy:originalPath>
+    <legacy:resourceId>25</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x22</legacy:cell>
+    <legacy:sourceSha256>9d5c6ce6c36ae9bc3c20ddb0530d32343a54dcb172379c2e5e035ad75439cf0d</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:55:51+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8523</legacy:fidelityIoU>
+    <legacy:fidelityMAE>46.76</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a3a3a3"/>
+      <stop offset="1" stop-color="#d6d6d6"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f4f4f4"/>
+    </linearGradient>
+  </defs>
+  <g id="stacked-pages" fill="#fff" stroke="#b5b5b5" stroke-linejoin="round" stroke-width="19">
+    <path d="M224 320H256V256H288V208H320V176H352V144H416V128H736V160H800V208H832V768H800V832H768V864H320V832H272V800H240V768H208V320Z"/>
+    <path d="M288 384V288H352V224H432V160H768V224H800V800H736V832H352V800H288Z"/>
+  </g>
+  <g id="book-cover" stroke="#555" stroke-linejoin="round" stroke-width="29">
+    <path d="M352 272H736V816H352Z" fill="url(#cover)"/>
+    <path d="M304 352H352V816H304Z" fill="#bababa"/>
+  </g>
+  <g id="inset-page">
+    <path d="M384 320H704V784H384Z" fill="url(#paper)" stroke="#686868" stroke-width="24"/>
+    <path d="M416 352H672V368H416Z" fill="#ddd"/>
+  </g>
+  <g id="binding-details" fill="#666">
+    <path d="M368 256H416V272H368ZM448 256H496V272H448ZM528 256H576V272H528ZM608 256H656V272H608Z"/>
+    <path d="M368 800H416V816H368ZM448 800H496V816H448ZM528 800H576V816H528ZM608 800H656V816H608Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker FirstPage</dc:title>
+    <dc:description>Navigate to the first page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/FirstPage.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>FirstPage.png</legacy:originalFile>
+    <legacy:originalPath>Marker/FirstPage.png</legacy:originalPath>
+    <legacy:logicalName>FirstPage</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>02844a29b99d8273cb3f92ef7bf35efcfe0021d41ff754bfbc9f78617063fe61</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:13:29+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7769</legacy:fidelityIoU>
+    <legacy:fidelityMAE>32.09</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

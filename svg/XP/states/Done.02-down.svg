@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="289" y1="175" x2="709" y2="883" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aed6b2"/>
+      <stop offset=".35" stop-color="#56a244"/>
+      <stop offset="1" stop-color="#2a8516"/>
+    </linearGradient>
+    <radialGradient id="button" cx="382" cy="263" r="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7fc369"/>
+      <stop offset=".28" stop-color="#4aa635"/>
+      <stop offset=".63" stop-color="#219016"/>
+      <stop offset="1" stop-color="#067b02"/>
+    </radialGradient>
+    <linearGradient id="edge-light" x1="351" y1="162" x2="622" y2="863" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dff4dd"/>
+      <stop offset=".45" stop-color="#82c267"/>
+      <stop offset="1" stop-color="#91c268"/>
+    </linearGradient>
+    <linearGradient id="symbol" x1="419" y1="289" x2="584" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ebfbea"/>
+    </linearGradient>
+  </defs>
+  <g id="button-shadow">
+    <path fill="#005600" opacity=".12" d="M907 531A385 385 0 1 1 137 531 385 385 0 1 1 907 531Z"/>
+    <path fill="#006100" opacity=".18" d="M897 521A385 385 0 1 1 127 521 385 385 0 1 1 897 521Z"/>
+  </g>
+  <g id="button-rim">
+    <path fill="url(#rim)" d="M897 510A385 385 0 1 1 127 510 385 385 0 1 1 897 510Z"/>
+    <path fill="url(#edge-light)" d="M883 512A371 371 0 1 1 141 512 371 371 0 1 1 883 512Z"/>
+  </g>
+  <g id="button-face">
+    <path fill="url(#button)" d="M870 512A358 358 0 1 1 154 512 358 358 0 1 1 870 512Z"/>
+  </g>
+  <g id="power-symbol-shadow" fill="#007400" opacity=".3">
+    <path d="M404 327 434 380C384 410 355 461 355 517 355 609 427 680 512 680S669 609 669 517C669 461 640 410 590 380L620 327C686 367 725 437 725 517 725 638 628 737 512 737S299 638 299 517C299 437 338 367 404 327Z"/>
+    <path d="M494 308H540V514H494Z"/>
+  </g>
+  <g id="power-symbol" fill="url(#symbol)">
+    <path d="M397 314 427 367C375 397 346 448 346 507 346 596 419 667 505 667S663 596 663 507C663 448 634 397 582 367L612 314C678 353 717 424 717 505 717 626 620 724 505 724S293 626 293 505C293 424 332 353 397 314Z"/>
+    <path d="M485 297H531V503H485Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Done [down state 3/4]</dc:title>
+    <dc:description>Confirm the data entry and store the record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Done.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Done.png</legacy:originalFile>
+    <legacy:originalPath>XP/Done.png</legacy:originalPath>
+    <legacy:logicalName>Done</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>de9ffa2ad8be8890977c2eab97fb8de3a6e6a5970d807d1079dcd1f78d2c682e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:16:32+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/Done#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.9864,0.2165,0.042,-57.8322;0.2513,0.5021,0.0958,48.741;0.1221,0.2398,0.9753,-65.048</legacy:colourMatrix>
+    <legacy:geometrySha256>2265ad897e46a8299de7995420e4c024287fd831135503774863af00cddfa1b6</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8977</legacy:fidelityIoU>
+    <legacy:fidelityMAE>15.02</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

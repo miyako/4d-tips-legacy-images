@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8b8e89"/>
+      <stop offset=".48" stop-color="#71756e"/>
+      <stop offset="1" stop-color="#63675f"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#cccccd"/>
+      <stop offset=".42" stop-color="#afb0af"/>
+      <stop offset="1" stop-color="#959694"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d1d2d3"/>
+      <stop offset="1" stop-color="#d4d2d4"/>
+    </linearGradient>
+    <linearGradient id="front-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d6d6d6"/>
+      <stop offset="1" stop-color="#d9d6d7"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d1d2d3"/>
+      <stop offset=".55" stop-color="#c5c5c6"/>
+      <stop offset="1" stop-color="#b3b2b2"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0 -0.046875)">
+    <g id="outer-frame">
+      <path d="M171 13H853C945 13 990 62 990 154V853C990 947 947 992 853 992H171C77 992 34 947 34 853V154C34 60 77 13 171 13Z" fill="#6b6f68"/>
+      <path d="M171 30H853C932 30 971 70 971 154V853C971 934 932 973 853 973H171C92 973 53 934 53 853V154C53 70 92 30 171 30Z" fill="url(#frame)"/>
+      <path d="M171 51H853C919 51 949 83 949 154V832C949 909 919 949 853 949H171C105 949 75 909 75 832V154C75 83 105 51 171 51Z" fill="url(#edge)"/>
+    </g>
+    <g id="inset-surface">
+      <path d="M177 73H847C905 73 928 98 928 156V828C928 898 905 922 847 922H177C117 922 96 898 96 828V156C96 98 117 73 177 73Z" fill="url(#surface)"/>
+      <path d="M179 75H843C898 75 922 100 922 154V175C911 115 885 100 830 100H188C137 100 113 117 96 175V156C96 100 119 75 179 75Z" fill="#d1d2d3" opacity=".65"/>
+      <path d="M96 811V828C96 898 119 922 179 922H847C905 922 928 898 928 828V811C917 873 900 887 843 887H181C124 887 107 873 96 811Z" fill="#c7c7c7" opacity=".65"/>
+    </g>
+    <g id="document-shadows" fill="#8c898b" opacity=".45">
+      <path d="M209 188H508V557H209Z"/>
+      <path d="M271 250H570V629H271Z"/>
+      <path d="M334 311H634V691H334Z"/>
+      <path d="M518 416H853V796H518Z"/>
+    </g>
+    <g id="rear-document">
+      <path d="M196 171H493V533H196Z" fill="url(#paper)" stroke="#a29fa1" stroke-width="15"/>
+      <path d="M211 186H478V207H211Z" fill="#d1d2d3"/>
+      <path d="M224 228H461V239H224ZM224 273H461V284H224ZM224 318H461V329H224ZM224 363H461V373H224ZM224 407H461V418H224ZM224 452H461V463H224Z" fill="#aeabae"/>
+    </g>
+    <g id="second-document">
+      <path d="M258 233H555V595H258Z" fill="url(#paper)" stroke="#a29fa1" stroke-width="15"/>
+      <path d="M273 247H540V269H273Z" fill="#d1d2d3"/>
+      <path d="M286 290H523V301H286ZM286 335H523V346H286ZM286 380H523V390H286ZM286 425H523V435H286ZM286 469H523V480H286ZM286 514H523V525H286Z" fill="#afabaf"/>
+    </g>
+    <g id="third-document">
+      <path d="M320 294H617V657H320Z" fill="url(#paper)" stroke="#a6a2a3" stroke-width="15"/>
+      <path d="M335 309H602V331H335Z" fill="#d1d2d3"/>
+      <path d="M348 352H585V363H348ZM348 397H585V407H348ZM348 442H585V452H348ZM348 486H585V497H348ZM348 531H585V542H348ZM348 576H585V587H348Z" fill="#afacaf"/>
+    </g>
+    <g id="front-document">
+      <path d="M512 399H836V770H512Z" fill="url(#front-paper)" stroke="#aaa8a4" stroke-width="17"/>
+      <path d="M527 414H821V435H527Z" fill="#d1d2d3"/>
+      <path d="M540 457H798V469H540ZM540 501H798V512H540ZM540 544H798V555H540ZM540 587H798V599H540ZM540 631H798V642H540ZM540 674H798V685H540ZM540 717H798V729H540Z" fill="#aeacac"/>
+      <path d="M527 444H540V753H527Z" fill="#d1d2d3" opacity=".55"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass ShowSubset [disabled state 4/4]</dc:title>
+    <dc:description>Restrict the list to the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/ShowSubset.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>ShowSubset.png</legacy:originalFile>
+    <legacy:originalPath>Glass/ShowSubset.png</legacy:originalPath>
+    <legacy:logicalName>ShowSubset</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>f2e40118a061814da22be45e239ebaa55f4a6c39e5462d9d95e6f75256c2a72e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:47:31+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Glass/ShowSubset#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>-1.2966,1.5191,0.295,77.3831;-1.9892,3.2477,-0.7584,82.4065;-0.2565,-0.5036,1.301,72.9048</legacy:colourMatrix>
+    <legacy:geometrySha256>a40585d238793deaf4e54d2d9bd62e7d3dd68f2d8b7e73bdcb2ec2a40466fcdd</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.9802</legacy:fidelityIoU>
+    <legacy:fidelityMAE>30.2</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

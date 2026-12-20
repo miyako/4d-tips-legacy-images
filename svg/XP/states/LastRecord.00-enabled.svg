@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="deck" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#f0f0ec"/>
+      <stop offset=".5" stop-color="#c2c6c5"/>
+      <stop offset="1" stop-color="#9a9f9e"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b8bcb6"/>
+      <stop offset="1" stop-color="#82877f"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a3ab9b"/>
+      <stop offset="1" stop-color="#747c6e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f2ffff"/>
+      <stop offset="1" stop-color="#c5e8e4"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#b7e5a4"/>
+      <stop offset=".45" stop-color="#83cc6b"/>
+      <stop offset="1" stop-color="#3f9c37"/>
+    </linearGradient>
+    <linearGradient id="upright" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a4d88b"/>
+      <stop offset=".45" stop-color="#77be58"/>
+      <stop offset="1" stop-color="#3f9238"/>
+    </linearGradient>
+  </defs>
+
+  <g id="platform-shadow">
+    <path fill="#d5d6d1" opacity=".65" d="M41 737 512 963 983 758 983 782 512 987 31 758Z"/>
+  </g>
+
+  <g id="platform-body" stroke-linejoin="round">
+    <path fill="url(#side)" stroke="#777d72" d="M512 727 983 553V758L512 973Z" stroke-width="27"/>
+    <path fill="url(#front)" stroke="#777d72" d="M41 553 512 727V973L41 758Z" stroke-width="27"/>
+    <path fill="#d4d8d0" stroke="#8b9188" d="M41 553 512 389 983 553 512 737Z" stroke-width="23"/>
+    <path fill="none" stroke="#f0f1e9" d="M61 553 512 410 952 553" stroke-width="14"/>
+    <path fill="#757e6e" d="M512 937 983 727V758L512 973Z"/>
+    <path fill="#e0e1d6" d="M61 727 451 901V942L61 758Z"/>
+  </g>
+
+  <g id="recessed-deck">
+    <path fill="#a6aaa7" stroke="#737b76" d="M174 553 512 437 840 553 512 686Z" stroke-width="15"/>
+    <path fill="url(#deck)" stroke="#f4f4ee" d="M205 553 512 451 809 553 512 666Z" stroke-width="12"/>
+    <path fill="#a2a6a5" stroke="#777e7c" d="M328 573 584 481 730 532 474 625Z" stroke-width="14"/>
+    <path fill="url(#glass)" d="M348 573 584 492 707 532 474 614Z"/>
+    <path fill="#fff" opacity=".8" d="M369 573 584 498 635 512 420 594Z"/>
+    <path fill="#e8f8f3" opacity=".8" d="M481 635 737 543 788 558 532 650Z"/>
+  </g>
+
+  <g id="front-display">
+    <path fill="#697a64" d="M553 778 942 614V727L553 891Z"/>
+    <path fill="#b9d9a0" stroke="#d8e6c6" d="M573 788 922 645V717L573 860Z" stroke-width="10"/>
+    <path fill="#77b95c" d="M594 788 901 666V707L594 829Z"/>
+    <path fill="#e3f4d2" d="M604 788 901 671V686L604 804Z"/>
+    <path fill="#91c773" d="M625 809 881 707V717L625 819Z"/>
+  </g>
+
+  <g id="front-edge-trim" fill="none" stroke-linecap="round">
+    <path stroke="#e2e4d9" d="M532 758V922" stroke-width="14"/>
+    <path stroke="#656d61" d="M512 737V963" stroke-width="17"/>
+    <path stroke="#c2c7b9" d="M72 594 430 737V881L72 727Z" stroke-width="12"/>
+    <path stroke="#858d7e" d="M72 594V727" stroke-width="12"/>
+  </g>
+
+  <g id="upright-support">
+    <path fill="#7b9270" stroke="#63765b" d="M676 87C676 51 700 31 737 31 778 31 799 51 799 87V532L737 563 676 532Z" stroke-width="20"/>
+    <path fill="url(#upright)" d="M696 87C696 61 712 51 737 51 763 51 778 61 778 87V522L737 543 696 522Z"/>
+    <path fill="#c0e4a8" opacity=".8" d="M707 82C707 68 717 61 727 61V512L707 502Z"/>
+    <path fill="#3e8235" d="M768 82 778 87V522L737 543 737 512 768 502Z"/>
+  </g>
+
+  <g id="return-arrow">
+    <path fill="#3b7e36" opacity=".3" d="M338 51C297 31 266 61 266 102 266 133 287 154 317 174L461 266 287 389C246 420 246 461 287 492L338 522 604 328C645 297 645 246 604 215Z"/>
+    <path fill="url(#arrow)" stroke="#4b8c40" stroke-linejoin="round" d="M338 41 594 195C635 220 635 266 594 297L338 492C307 512 276 502 256 481 236 461 246 430 266 410L461 266 297 164C266 143 256 123 266 82 276 41 307 20 338 41Z" stroke-width="22"/>
+    <path fill="#d0efbd" opacity=".85" d="M317 51C297 41 276 61 276 92 276 113 287 123 307 138L543 276 302 451C287 461 276 461 266 451 266 471 287 481 307 471L573 276C594 256 584 236 563 225L297 72C287 68 287 82 287 92 287 102 297 113 307 113L328 92C338 72 328 61 317 51Z"/>
+    <path fill="#5eb54b" d="M563 276C584 266 594 246 584 225 614 246 604 276 573 297L317 481C297 492 276 492 266 471 287 481 297 471 317 461Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP LastRecord [enabled state 1/4]</dc:title>
+    <dc:description>Navigate to the last record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/LastRecord.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>LastRecord.png</legacy:originalFile>
+    <legacy:originalPath>XP/LastRecord.png</legacy:originalPath>
+    <legacy:logicalName>LastRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>7a2e297847566d2c161a21247cf1b068dfe24035a63c4e07ae764ded03d91b9a</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:18:53+00:00</legacy:convertedAt>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.841</legacy:fidelityIoU>
+    <legacy:fidelityMAE>26.86</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="arrow-fill" x1="192" y1="320" x2="352" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8edf2"/>
+    </linearGradient>
+    <linearGradient id="mesh-fill" x1="448" y1="224" x2="608" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b9e6ff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#6cbaff" stop-opacity=".85"/>
+    </linearGradient>
+  </defs>
+  <g id="cast-shadow">
+    <path d="M192 304 416 512 192 736Z" fill="#26303b" opacity=".14"/>
+  </g>
+  <g id="arrow">
+    <path d="M192 272 416 496 192 720Z" fill="url(#arrow-fill)" stroke="#626b76" stroke-linejoin="round" stroke-width="24"/>
+    <path d="M208 323 378 496 208 675Z" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="16"/>
+  </g>
+  <g id="mesh-silhouette">
+    <path d="M400 256 464 208 544 240 592 307 659 336 688 400 752 432 784 496 816 544 800 618 752 672 688 720 608 752 544 784 464 768 400 720 368 656 384 592 352 528 384 464 352 400 368 336Z" fill="url(#mesh-fill)" stroke="#419cff" stroke-linejoin="round" stroke-width="26"/>
+  </g>
+  <g id="lattice" fill="none" stroke="#469fff" stroke-linejoin="round" stroke-width="16">
+    <path d="M464 208 448 288 400 368 432 448 400 528 432 608 400 688 464 768"/>
+    <path d="M544 240 512 320 464 400 496 480 464 560 496 640 464 720 544 784"/>
+    <path d="M592 307 560 384 512 464 544 544 512 624 560 704 608 752"/>
+    <path d="M659 336 624 416 576 496 608 576 576 656 624 736"/>
+    <path d="M688 400 656 480 624 560 656 640 688 720"/>
+    <path d="M752 432 720 512 688 592 720 672"/>
+    <path d="M784 496 752 576 768 640"/>
+    <path d="M368 336 448 288 512 320 560 384 624 416 688 400"/>
+    <path d="M352 400 400 368 464 400 512 464 576 496 656 480 720 512 784 496"/>
+    <path d="M384 464 432 448 496 480 544 544 608 576 688 592 752 576 816 544"/>
+    <path d="M352 528 400 528 464 560 512 624 576 656 656 640 720 672 800 618"/>
+    <path d="M384 592 432 608 496 640 560 704 624 736 688 720"/>
+    <path d="M368 656 400 688 464 720 544 784"/>
+  </g>
+  <g id="mesh-highlights" fill="none" stroke="#d4f2ff" opacity=".95" stroke-width="13">
+    <path d="M464 224 432 336 464 400 432 480 464 560 432 640 464 720"/>
+    <path d="M528 256 496 352 528 416 496 496 528 576 496 656 528 752"/>
+    <path d="M592 336 560 432 592 496 560 576 592 656 560 736"/>
+    <path d="M656 384 624 480 656 544 624 624 656 704"/>
+    <path d="M720 448 688 544 720 608 688 688"/>
+    <path d="M384 384 400 368 464 400 496 480 576 496 656 480 720 512 784 496"/>
+    <path d="M384 544 432 608 512 624 576 656 656 640 720 672"/>
+    <path d="M400 688 464 720 560 704 624 736 688 720"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker NextRecord</dc:title>
+    <dc:description>Navigate to the next record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/NextRecord.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>NextRecord.png</legacy:originalFile>
+    <legacy:originalPath>Marker/NextRecord.png</legacy:originalPath>
+    <legacy:logicalName>NextRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>0151a4edd141105e48075f646f9f5c2a23459ce11ecce1b3835e8a55a8a101cf</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:23+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7494</legacy:fidelityIoU>
+    <legacy:fidelityMAE>15.84</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

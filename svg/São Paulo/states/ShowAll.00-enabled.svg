@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="32" height="32">
+  <g id="bottom-sheet" stroke="#163c36" stroke-linejoin="round" stroke-width="22">
+    <path d="M68 603 461 381 967 722 973 768 529 978 68 637Z" fill="#f2f5e9"/>
+    <path d="M68 603 529 936 967 722 973 768 529 978 68 637Z" fill="#e7eee1"/>
+  </g>
+  <g id="lower-sheet-edges" stroke="#163c36" stroke-linejoin="round" stroke-width="20">
+    <path d="M40 512 455 290 990 631 990 677 523 887 40 546Z" fill="#f5f7ec"/>
+    <path d="M40 546 523 887 990 677 990 717 523 927 40 586Z" fill="#dce8db"/>
+  </g>
+  <g id="middle-sheet" stroke="#163c36" stroke-linejoin="round" stroke-width="22">
+    <path d="M40 415 455 193 990 535 990 580 523 791 40 449Z" fill="#f5f8ee"/>
+    <path d="M40 449 523 791 990 580 990 620 523 831 40 489Z" fill="#e1ebde"/>
+  </g>
+  <g id="top-sheet" stroke="#163c36" stroke-linejoin="round" stroke-width="22">
+    <path d="M40 296 455 74 990 466 990 512 523 722 40 330Z" fill="#f8faf0"/>
+    <path d="M40 330 523 722 990 512 990 546 523 757 40 364Z" fill="#e5eee2"/>
+  </g>
+  <g id="printed-lines" fill="#1a443b">
+    <path d="M128 358 455 188 486 210 159 381Z"/>
+    <path d="M171 401 503 230 535 253 197 424Z"/>
+    <path d="M219 444 552 273 583 296 250 466Z"/>
+    <path d="M265 486 597 316 629 338 296 509Z"/>
+    <path d="M299 538 683 367 700 379 316 550Z"/>
+    <path d="M265 637 358 592 390 614 296 660Z"/>
+    <path d="M268 705 358 660 390 683 299 728Z"/>
+    <path d="M296 768 387 722 418 745 327 791Z"/>
+  </g>
+  <g id="sheet-paper-highlights" fill="#fff" opacity=".75">
+    <path d="M80 310 455 102 506 139 461 119 105 316Z"/>
+    <path d="M529 708 967 503 956 521 535 722Z"/>
+    <path d="M535 808 956 614 939 634 535 822Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo ShowAll [enabled state 1/4]</dc:title>
+    <dc:description>Show all records of the table.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/ShowAll.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>ShowAll.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/ShowAll.png</legacy:originalPath>
+    <legacy:logicalName>ShowAll</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>ebc686ba50f5e4ae2d840e6663b9ef2af023e02900d52cc5a660c23952e27c4d</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:37+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8334</legacy:fidelityIoU>
+    <legacy:fidelityMAE>63.63</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

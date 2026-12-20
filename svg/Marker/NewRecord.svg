@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e5e9e7"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f3da91"/>
+      <stop offset="1" stop-color="#bda15e"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#eef5fa"/>
+    </linearGradient>
+    <path id="fine-grid-line" d="M0 0V480" fill="none" stroke="#9cbbc9" stroke-width="10"/>
+    <path id="short-grid-line" d="M0 0V448" fill="none" stroke="#a9bdc7" stroke-width="7"/>
+  </defs>
+
+  <g id="rear-document">
+    <path d="M634 166H787L848 224V659H634Z" fill="url(#frame)" stroke="#494b49" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M659 192H781L822 234V627H659Z" fill="#e1ebee"/>
+    <path d="M781 192V234H822" fill="#fff" stroke="#a9bdc7" stroke-width="8"/>
+    <path d="M672 259H787V272H672ZM672 304H787V317H672ZM672 349H787V362H672ZM672 394H787V406H672ZM672 438H787V451H672ZM672 483H787V496H672ZM672 528H787V541H672Z" fill="#8fa9b8"/>
+  </g>
+
+  <g id="circular-impression">
+    <path d="M941 550C941 723 778 864 560 864S125 723 125 550 291 234 560 234 941 374 941 550Z" fill="#a0d9f0" stroke="#5b9dcc" stroke-width="18"/>
+    <path d="M899 547C899 698 758 819 560 819S170 698 170 547 314 275 560 275 899 397 899 547Z" fill="none" stroke="#e9f8ff" stroke-width="21"/>
+    <path d="M822 547C822 662 704 758 560 758S301 662 301 547 416 339 560 339 822 429 822 547Z" fill="none" stroke="#d9f0fa" stroke-width="16"/>
+    <path d="M867 550C867 691 749 810 560 810" fill="none" stroke="#4d98ca" stroke-width="14"/>
+  </g>
+
+  <g id="rear-spreading-art">
+    <path d="M269 374 179 467 198 496 144 538 192 579 176 621 250 646 294 707 374 698 438 752 512 726 598 771 646 710 726 698 746 630 822 602 787 528 819 477 755 432 746 368 666 352 618 291 528 307 454 278 387 330 314 323Z" fill="#a6d9f3" stroke="#4f9bcb" stroke-width="13" stroke-linejoin="round"/>
+    <path d="M211 515 294 534 259 467 339 480 307 400 390 429 410 352 480 403 538 336 579 413 656 381 640 458 726 464 675 525 755 566 669 589 682 662 602 637 557 704 502 646 426 685 394 608 314 624 333 557 259 579Z" fill="#e5f5fc"/>
+    <path d="M205 582 269 598 250 643M304 387 342 422M669 358 659 406M746 486 701 509M736 640 685 614M432 730 445 685" fill="none" stroke="#6aaed5" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <g id="upper-sparkle">
+    <path d="M720 96 742 186 832 202 752 227 736 307 710 234 627 218 704 195Z" fill="#e8c46e" stroke="#665c43" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M720 134 733 198 787 208 730 218 720 266 714 214 666 208 714 202Z" fill="#fff6c9"/>
+  </g>
+
+  <g id="front-document">
+    <path d="M211 298H656V742H211Z" fill="url(#frame)" stroke="#393e3d" stroke-width="16" stroke-linejoin="round"/>
+    <path d="M240 330H627V707H240Z" fill="url(#paper)" stroke="#a2b1b9" stroke-width="10"/>
+    <path d="M214 304H653V333H214Z" fill="#f7e5b4"/>
+    <path d="M253 342H614V355H253Z" fill="#d8e1e5"/>
+    <path d="M214 717H653V739H214Z" fill="#d3bb7c"/>
+  </g>
+
+  <g id="document-heading">
+    <path d="M275 368H589V381H275ZM275 410H326V422H275ZM352 410H442V422H352ZM464 410H560V422H464Z" fill="#7f929c"/>
+    <path d="M275 448H346V461H275ZM365 448H429V461H365ZM448 448H550V461H448Z" fill="#a1b0b7"/>
+  </g>
+
+  <g id="document-table">
+    <use href="#fine-grid-line" x="275" y="493"/>
+    <use href="#short-grid-line" x="339" y="493"/>
+    <path d="M390 486V650M448 486V650M502 486V650M560 486V650" fill="none" stroke="#9cafbb" stroke-width="8"/>
+    <path d="M275 534H589M275 576H589M275 618H589" fill="none" stroke="#a5b7c1" stroke-width="7"/>
+    <path d="M275 496H314V528H275ZM349 541H387V573H349ZM403 496H442V528H403ZM458 541H496V573H458ZM512 496H550V528H512ZM566 541H589V573H566ZM275 582H314V614H275ZM403 582H442V614H403ZM512 582H550V614H512Z" fill="#c4d8e4"/>
+    <path d="M275 646H589V659H275Z" fill="#d4e1e8"/>
+  </g>
+
+  <g id="document-footer">
+    <path d="M272 675H323V688H272ZM346 675H397V688H346ZM416 675H467V688H416ZM486 675H538V688H486ZM560 675H589V688H560Z" fill="#a6b8c3"/>
+    <path d="M320 701H570V707H320Z" fill="#d0dce3"/>
+  </g>
+
+  <g id="lower-sparkle">
+    <path d="M173 634 195 691 246 710 195 733 176 787 154 733 102 717 150 694Z" fill="#e9f7ff" stroke="#559dcc" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M173 666 182 701 214 714 179 723 173 755 163 723 134 714 163 704Z" fill="#a7d9f2"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker NewRecord</dc:title>
+    <dc:description>Create a new record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/NewRecord.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>NewRecord.png</legacy:originalFile>
+    <legacy:originalPath>Marker/NewRecord.png</legacy:originalPath>
+    <legacy:logicalName>NewRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>30ed6b29c187b84bceda9f1f55d6bd5f706599f6a288a24a04acc10fba99dd4d</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:11+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8079</legacy:fidelityIoU>
+    <legacy:fidelityMAE>31.48</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

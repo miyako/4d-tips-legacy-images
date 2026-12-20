@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b9b9"/>
+      <stop offset=".48" stop-color="#858585"/>
+      <stop offset="1" stop-color="#aaa"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a6a6a6"/>
+      <stop offset=".42" stop-color="#b8b8b8"/>
+      <stop offset="1" stop-color="#d0d0d0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#666"/>
+      <stop offset=".5" stop-color="#424242"/>
+      <stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f1f1"/>
+      <stop offset=".45" stop-color="#c9c9c9"/>
+      <stop offset="1" stop-color="#e0e0e0"/>
+    </linearGradient>
+    <linearGradient id="symbol" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffde5"/>
+      <stop offset=".48" stop-color="#fff6b7"/>
+      <stop offset="1" stop-color="#ffe17c"/>
+    </linearGradient>
+    <linearGradient id="inset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#858585"/>
+      <stop offset="1" stop-color="#aaa"/>
+    </linearGradient>
+  </defs>
+  <g id="button-shadow">
+    <path d="M149 21H875C943 21 981 64 981 128V853C981 924 943 960 875 960H149C81 960 43 922 43 853V128C43 60 81 21 149 21Z" fill="#000" opacity=".12"/>
+    <path d="M149 21H875C937 21 981 64 981 128V853C981 917 943 949 875 949H149C81 949 43 917 43 853V128C43 64 81 21 149 21Z" fill="#000" opacity=".2"/>
+  </g>
+  <g id="button-rim">
+    <path d="M149 21H875C937 21 969 62 969 124V841C969 907 934 939 870 939H149C85 939 51 905 51 841V124C51 62 83 21 149 21Z" fill="url(#rim)"/>
+    <path d="M151 47H873C919 47 943 75 943 124V838C943 887 919 913 870 913H151C102 913 77 887 77 838V124C77 75 102 47 151 47Z" fill="#555"/>
+  </g>
+  <g id="button-face">
+    <path d="M154 64H870C909 64 926 83 926 124V836C926 877 909 896 868 896H154C113 896 96 877 96 836V124C96 83 113 64 154 64Z" fill="url(#bezel)"/>
+    <path d="M171 102H853C881 102 896 117 896 145V813C896 843 881 858 853 858H171C143 858 128 843 128 813V145C128 117 143 102 171 102Z" fill="url(#face)"/>
+    <path d="M171 102H853C877 102 892 115 896 139V154C890 132 877 122 853 122H171C147 122 134 132 128 154V145C128 117 143 102 171 102Z" fill="#fff" opacity=".22"/>
+    <path d="M128 815C128 843 143 858 171 858H853C881 858 896 843 896 815V836C896 868 881 879 853 879H171C143 879 128 868 128 836Z" fill="#f4f4f4" opacity=".35"/>
+  </g>
+  <g id="power-symbol-shadow">
+    <path d="M405 247C416 258 416 277 403 288 335 335 299 405 299 480 299 593 390 685 503 685S708 593 708 480C708 405 672 335 604 288 591 277 589 258 602 247 612 235 629 235 642 245 723 305 768 390 768 480 768 623 651 742 503 742S239 623 239 480C239 390 286 305 367 245 380 235 397 235 405 247Z" fill="#555" opacity=".34"/>
+    <path d="M465 203C465 188 476 177 491 177S518 188 518 203V493C518 508 506 518 491 518S465 508 465 493ZM352 250C363 239 380 239 390 250S401 277 390 288C335 331 301 397 301 469 301 587 390 678 503 678S706 587 706 469C706 397 672 331 617 288 606 277 606 260 617 250S644 239 655 250C730 307 774 390 774 482 774 629 653 751 503 751S233 629 233 482C233 390 277 307 352 250Z" fill="#6b6b62" opacity=".4"/>
+  </g>
+  <g id="power-symbol">
+    <path d="M397 226C410 239 410 256 397 267 331 316 292 390 292 467 292 578 386 670 499 670 612 670 706 578 706 467 706 390 666 316 602 267 589 256 589 239 602 226 612 215 629 215 642 226 719 286 764 375 764 467 764 614 644 734 499 734 354 734 233 614 233 467 233 375 277 286 354 226 367 215 384 215 397 226Z" fill="url(#symbol)"/>
+    <path d="M474 198C474 183 484 173 499 173S523 183 523 198V476C523 491 512 501 499 501S474 491 474 476Z" fill="url(#symbol)"/>
+    <path d="M480 198C480 190 486 181 493 181V476C493 486 489 491 484 491 480 491 480 484 480 476Z" fill="#fff" opacity=".65"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass Done [enabled state 1/4]</dc:title>
+    <dc:description>Confirm the data entry and store the record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Done.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>Done.png</legacy:originalFile>
+    <legacy:originalPath>Glass/Done.png</legacy:originalPath>
+    <legacy:logicalName>Done</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>af4f87d5dae8c9f7545287b9e68e27cf36a59bdd518219b949a946fe1d57f7e9</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:40:22+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9252</legacy:fidelityIoU>
+    <legacy:fidelityMAE>49.88</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

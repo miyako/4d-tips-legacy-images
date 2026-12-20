@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <pattern id="halftone" width="42" height="42" patternUnits="userSpaceOnUse" x="0" y="0">
+      <circle cx="10" cy="10" r="8" fill="#087b43"/>
+      <circle cx="31" cy="31" r="8" fill="#087b43"/>
+    </pattern>
+  </defs>
+  <g id="woven-badge">
+    <path fill="#65ba8b" d="M320 205C419 166 541 154 634 131L755 118 794 189 768 333 778 474 762 576 867 774 864 832 790 877 630 896 518 883 406 918 237 915 147 877 125 810 154 730 214 650 205 563 147 509 134 429 166 346 253 288 288 237Z"/>
+    <path fill="#9ed2ac" d="M326 208 502 176 637 150 749 131 768 186 746 333 762 474 746 579 848 774 838 826 768 861 627 877 515 864 403 899 250 896 166 861 144 810 173 736 240 646 227 554 170 502 157 432 186 355 269 301 301 250Z"/>
+    <path fill="url(#halftone)" d="M326 208 502 176 637 150 749 131 768 186 746 333 762 474 746 579 848 774 838 826 768 861 627 877 515 864 403 899 250 896 166 861 144 810 173 736 240 646 227 554 170 502 157 432 186 355 269 301 301 250Z"/>
+    <path fill="#c6e0c6" d="M346 237 512 205 675 182 714 176 717 301 704 451 720 602 781 752 765 813 618 835 499 826 397 854 256 851 195 816 250 714 285 630 269 512 221 458 246 374 323 310Z"/>
+  </g>
+  <g id="document-shadow">
+    <path fill="#a9c3aa" d="M314 288H672L733 349V787L685 842H298L250 784V352Z"/>
+  </g>
+  <g id="document">
+    <path fill="#fff" d="M323 269H653V787H323Z"/>
+    <path fill="#e8eee8" d="M611 282H653V787H611Z"/>
+  </g>
+  <g id="document-header">
+    <path fill="#83a78d" d="M349 301H579V422H349Z"/>
+    <path fill="#f8faf5" d="M371 317H557V400H371Z"/>
+    <path fill="#d7e3d7" d="M371 317H557V336H371Z"/>
+  </g>
+  <g id="document-columns">
+    <path fill="#91ad98" d="M355 454H598V483H355ZM355 557H598V582H355ZM355 659H598V685H355Z"/>
+    <path fill="#f5f7ee" d="M355 483H598V496H355ZM355 582H598V595H355ZM355 685H598V698H355Z"/>
+    <path fill="#c1d0bd" d="M352 717H602V762H352Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker Validate</dc:title>
+    <dc:description>Validate the record data.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/Validate.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>Validate.png</legacy:originalFile>
+    <legacy:originalPath>Marker/Validate.png</legacy:originalPath>
+    <legacy:logicalName>Validate</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>c50e0587ab598573ffd46268da0e113d39e59188feeb5fd6f56c79d25000a81e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:45+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7778</legacy:fidelityIoU>
+    <legacy:fidelityMAE>51.42</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

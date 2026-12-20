@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="341" y1="85" x2="853" y2="725" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5c5c5d"/>
+      <stop offset=".35" stop-color="#2e2e30"/>
+      <stop offset=".7" stop-color="#131413"/>
+      <stop offset="1" stop-color="#060505"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="213" y1="683" x2="341" y2="853" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#535355"/>
+      <stop offset=".4" stop-color="#29292b"/>
+      <stop offset="1" stop-color="#0b0b0c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="427" y1="171" x2="811" y2="597" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6e6e6e"/>
+      <stop offset=".42" stop-color="#787877"/>
+      <stop offset=".75" stop-color="#727272"/>
+      <stop offset="1" stop-color="#5f5f60"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="597" y1="213" x2="811" y2="469" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#787877" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#787877" stop-opacity=".25"/>
+    </linearGradient>
+  </defs>
+  <g id="handle">
+    <path d="M350 533 469 657 162 969Q141 990 124 964L34 819Q23 802 46 785Z" fill="url(#handle)" stroke="#010002" stroke-linejoin="round" stroke-width="34"/>
+    <path d="M70 811 358 580 384 606 94 836Z" fill="#676767" opacity=".8"/>
+    <path d="M154 930 427 649 452 674 175 956Z" fill="#060606" opacity=".7"/>
+  </g>
+  <g id="magnifier-frame">
+    <path d="M990 384C990 589 828 751 623 751S256 589 256 384 418 17 623 17 990 179 990 384Z" fill="url(#rim)" stroke="#000001" stroke-width="38"/>
+    <path d="M956 384C956 572 802 717 623 717S290 572 290 384 444 51 623 51 956 196 956 384Z" fill="none" stroke="#5b5b5d" stroke-width="23"/>
+    <path d="M930 384C930 555 794 691 623 691S316 555 316 384 452 77 623 77 930 213 930 384Z" fill="none" stroke="#090909" stroke-width="20"/>
+  </g>
+  <g id="lens">
+    <path d="M922 384C922 546 785 683 623 683S324 546 324 384 461 85 623 85 922 222 922 384Z" fill="url(#glass)"/>
+    <path d="M393 384C393 247 503 137 640 137 700 137 751 154 794 188 708 166 631 188 572 239 512 290 486 367 486 444 486 503 503 555 529 597 452 563 393 486 393 384Z" fill="url(#reflection)"/>
+    <path d="M393 333C410 205 521 119 640 119 700 119 751 137 794 171 734 145 674 137 614 145 503 158 427 230 393 333Z" fill="#787877" opacity=".8"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia Query [disabled state 4/4]</dc:title>
+    <dc:description>Search the table through a query.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/Query.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>Query.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/Query.png</legacy:originalPath>
+    <legacy:logicalName>Query</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,32x32</legacy:cell>
+    <legacy:sourceSha256>5a3540b4d211bbff502331cb181fc544af059fbc3a74040ce2b974163793a676</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:27+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/Query#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.366,0.1152,0.0224,-8.8253;0.4057,-0.0496,0.1547,-10.3865;0.2617,0.5138,-0.2794,-7.5544</legacy:colourMatrix>
+    <legacy:geometrySha256>7929d124eac1f7e5b07d077701059ce0219648845825238030b443fcf5c7d9e2</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8408</legacy:fidelityIoU>
+    <legacy:fidelityMAE>29.48</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

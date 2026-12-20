@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="panel-shading" x1="160" y1="128" x2="832" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32bce0"/>
+      <stop offset=".48" stop-color="#149bc5"/>
+      <stop offset="1" stop-color="#08769d"/>
+    </linearGradient>
+    <linearGradient id="edge-shading" x1="96" y1="64" x2="864" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b4b8b9"/>
+      <stop offset="1" stop-color="#646e73"/>
+    </linearGradient>
+  </defs>
+  <g id="outer-frame">
+    <path d="M83 42 877 13 883 1008 93 1018Z" fill="url(#edge-shading)" stroke="#161a1c" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g id="inset-panel">
+    <path d="M141 99 806 77 819 941 160 957Z" fill="url(#panel-shading)" stroke="#172b33" stroke-linejoin="round" stroke-width="26"/>
+  </g>
+  <g id="panel-highlights">
+    <path d="M157 109 797 90 797 122 179 141 192 934 166 944Z" fill="#84d7e9" opacity=".65"/>
+    <path d="M787 128 806 128 816 934 794 928Z" fill="#075e7e" opacity=".7"/>
+  </g>
+  <g id="cross-shadow">
+    <path d="M576 349 746 326 752 531 966 515 976 704 752 717 762 912 579 928 573 726 362 739 355 550 576 538Z" fill="#07516d" opacity=".5"/>
+  </g>
+  <g id="light-cross">
+    <path d="M557 330 723 307 730 512 950 493 960 678 736 694 746 886 566 902 560 701 352 714 346 528 560 515Z" fill="#fff" stroke="#25383f" stroke-linejoin="round" stroke-width="22"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia NewRecord [enabled state 1/4]</dc:title>
+    <dc:description>Create a new record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/NewRecord.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>NewRecord.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/NewRecord.png</legacy:originalPath>
+    <legacy:logicalName>NewRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>06fb2683e8ce1d25e8c8cdbb396be44408114e6bab29e168fc9f0108a55dc6f8</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:10:20+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9587</legacy:fidelityIoU>
+    <legacy:fidelityMAE>47.36</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="deck" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#bbbbb7"/>
+      <stop offset="1" stop-color="#adaca8"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b9b8b4"/>
+      <stop offset="1" stop-color="#a4a39f"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ababa7"/>
+      <stop offset="1" stop-color="#999995"/>
+    </linearGradient>
+    <linearGradient id="green-stem" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#979592"/>
+      <stop offset="0.5" stop-color="#848583"/>
+      <stop offset="1" stop-color="#707474"/>
+    </linearGradient>
+    <linearGradient id="green-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a09e9b"/>
+      <stop offset="1" stop-color="#7c7e7c"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0)">
+    <g id="platform">
+      <path fill="#9c9b97" stroke="#898783" stroke-linejoin="round" d="M41 561 471 434 983 561V748L512 983 41 748Z" stroke-width="14"/>
+      <path fill="url(#deck)" stroke="#969590" stroke-linejoin="round" d="M41 561 471 434 983 561 512 748Z" stroke-width="12"/>
+      <path fill="url(#front)" stroke="#8c8b87" stroke-linejoin="round" d="M512 748 983 561V748L512 983Z" stroke-width="14"/>
+      <path fill="#b2b1ad" stroke="#93918d" stroke-linejoin="round" d="M41 561 512 748V983L41 748Z" stroke-width="14"/>
+    </g>
+    <g id="deck-panels" stroke="#979692" stroke-linejoin="round" stroke-width="12">
+      <path fill="#bbbab6" d="M82 561 236 512 410 573 307 614Z"/>
+      <path fill="#b2b1ad" d="M256 509 372 473 546 532 430 573Z"/>
+      <path fill="#babab6" d="M393 471 473 449 649 504 567 536Z"/>
+      <path fill="#b3b3af" d="M495 587 649 523 829 580 676 649Z"/>
+      <path fill="#bbbbb7" d="M324 625 430 584 584 642 481 686Z"/>
+      <path fill="#aeaeaa" d="M666 659 845 584 928 608 748 689Z"/>
+    </g>
+    <g id="deck-insets">
+      <path fill="#a2a19d" d="M154 559 236 532 324 565 242 592Z"/>
+      <path fill="#aeaeaa" d="M317 512 372 495 461 526 406 548Z"/>
+      <path fill="#a4a3a0" d="M512 594 649 536 778 580 645 638Z"/>
+      <path fill="#b0b0ac" d="M355 625 430 597 532 635 471 666Z"/>
+      <path fill="#9e9e9a" d="M594 594 652 570 731 594 672 621Z"/>
+    </g>
+    <g id="platform-bevels" stroke-linejoin="round" stroke-width="12">
+      <path fill="#b9b8b5" stroke="#969692" d="M72 649 430 788V901L72 741Z"/>
+      <path fill="#b6b5b1" stroke="#969692" d="M572 788 943 628V717L572 887Z"/>
+      <path fill="#bebdb9" d="M543 754 959 582 968 601 543 780Z"/>
+      <path fill="#bebdb9" opacity=".8" d="M68 594 430 727V744L68 612Z"/>
+      <path fill="#91908c" opacity=".45" d="M512 932 969 727V748L512 963Z"/>
+    </g>
+    <g id="plant-shadow">
+      <path fill="#8a8985" opacity=".3" d="M369 662 529 607 729 662 553 748Z"/>
+    </g>
+    <g id="plant-leaves" stroke-linejoin="round">
+      <path fill="url(#green-stem)" stroke="#7c7b77" d="M526 628 551 526 584 399 616 276 659 142 698 46 729 20 768 49 741 132 705 248 672 365 628 492 580 625 556 664Z" stroke-width="14"/>
+      <path fill="#a9a7a2" opacity=".7" d="M696 56 713 41 684 147 649 280 608 416 565 580 550 621 563 536 600 387 640 244Z"/>
+      <path fill="url(#green-leaf)" stroke="#7d7d7a" d="M556 637 509 580 451 509 389 447 352 406 375 370 406 358 454 406 502 461 539 524 580 608 567 664Z" stroke-width="12"/>
+      <path fill="#a6a49f" opacity=".75" d="M369 393 387 375 430 418 485 480 536 556 553 608 520 558 471 489 416 429Z"/>
+      <path fill="#787a78" d="M567 618 611 471 649 358 685 229 717 127 741 58 751 61 725 157 692 276 655 397 618 512 580 630Z"/>
+    </g>
+    <g id="front-rim">
+      <path fill="#bbbab6" stroke="#979793" stroke-linejoin="round" d="M430 719 512 748V983L430 942Z" stroke-width="14"/>
+      <path fill="#aeaeaa" d="M449 754 492 768V939L449 920Z"/>
+      <path fill="#bebdb9" d="M440 737 451 741V928L440 924Z"/>
+    </g>
+    <g id="side-panel">
+      <path fill="#b4b4b0" stroke="#91918d" stroke-linejoin="round" d="M567 778 945 623V717L567 887Z" stroke-width="12"/>
+      <path fill="#bcbbb7" d="M584 785 928 645V662L584 806Z"/>
+      <path fill="#a2a29e" d="M584 850 928 700V715L584 870Z"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Validate [disabled state 4/4]</dc:title>
+    <dc:description>Validate the record data.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Validate.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Validate.png</legacy:originalFile>
+    <legacy:originalPath>XP/Validate.png</legacy:originalPath>
+    <legacy:logicalName>Validate</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>d3b67c1ec1274ab54957f71cc3104165e4640ec102eb071c7b8b2d4b80d68308</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:23+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/Validate#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3894,0.0586,0.0114,72.5939;0.2311,0.1625,0.0881,66.3475;0.1228,0.2411,0.1323,58.6677</legacy:colourMatrix>
+    <legacy:geometrySha256>70d3abb1e30daac833267d9fce9cfa198b4d4e3a4f55e191c2b231b3a01167e6</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.7793</legacy:fidelityIoU>
+    <legacy:fidelityMAE>15.79</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

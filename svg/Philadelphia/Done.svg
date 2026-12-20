@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="128" viewBox="0 0 32 128" data-legacy-theme="Philadelphia" data-legacy-file="Done.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>Philadelphia Done</dc:title>
+        <dc:description>Confirm the data entry and store the record.</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/Done.png</dc:source>
+        <legacy:theme>Philadelphia</legacy:theme>
+        <legacy:originalFile>Done.png</legacy:originalFile>
+        <legacy:originalPath>Philadelphia/Done.png</legacy:originalPath>
+        <legacy:logicalName>Done</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,32x32,over@0,32,32x32,down@0,64,32x32,disabled@0,96,32x32</legacy:spriteLayout>
+        <legacy:sourceSha256>bebf596bc03ab464a53a247ff69b3d86400c64a6c14aa45edcb9e0827e584e8c</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T13:59:40+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>ee88d1c111e1ae83e2c9682df6edac68b14f979acb7c7252189c24aad57a7c81</legacy:artworkSha256>
+        <legacy:artworkMaster>Philadelphia/Done#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.03125 0.03125)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-panel-shading" x1="64" y1="160" x2="736" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64d8f5"/>
+      <stop offset="1" stop-color="#269cc9"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-check-shading" x1="384" y1="256" x2="672" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e3e8ea"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-document-panel">
+    <path d="M32 64 832 0 768 960 0 1024Z" fill="url(#s0-panel-shading)" stroke="#111" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-panel-bevel">
+    <path d="M64 96 800 32 768 96 96 160 64 928 32 992Z" fill="#b9edf9" opacity=".8"/>
+    <path d="M800 64 736 928 64 992 64 960 704 896Z" fill="#126e96"/>
+    <path d="M96 160 704 96 704 128 128 192 96 928 64 960Z" fill="#2987a8"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-check-mark">
+    <path d="M224 288 384 224 512 544 896 48 1008 160 544 832 448 864Z" fill="url(#s0-check-shading)" stroke="#111" stroke-linejoin="round" stroke-width="32"/>
+    <path d="M256 304 368 256 528 672 960 96 976 112 531 733 480 752Z" fill="#fff"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 32) scale(0.03125 0.03125)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-panel-shading" x1="64" y1="160" x2="736" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d6a8e"/>
+      <stop offset="1" stop-color="#00678f"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-check-shading" x1="384" y1="256" x2="672" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#828487"/>
+      <stop offset="1" stop-color="#788287"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-press-offset" transform="translate(0.03125 0.03125)">
+    <g id="s1-document-panel">
+      <path d="M32 64 832 0 768 960 0 1024Z" fill="url(#s1-panel-shading)" stroke="#497384" stroke-linejoin="round" stroke-width="32"/>
+    </g>
+    <g id="s1-panel-bevel">
+      <path d="M64 96 800 32 768 96 96 160 64 928 32 992Z" fill="#4e788a" opacity=".8"/>
+      <path d="M800 64 736 928 64 992 64 960 704 896Z" fill="#08698d"/>
+      <path d="M96 160 704 96 704 128 128 192 96 928 64 960Z" fill="#0d698d"/>
+    </g>
+    <g id="s1-check-mark">
+      <path d="M224 288 384 224 512 544 896 48 1008 160 544 832 448 864Z" fill="url(#s1-check-shading)" stroke="#497384" stroke-linejoin="round" stroke-width="32"/>
+      <path d="M256 304 368 256 528 672 960 96 976 112 531 733 480 752Z" fill="#828487"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-02-down" transform="translate(0 64) scale(0.03125 0.03125)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-panel-shading" x1="64" y1="160" x2="736" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#47516f"/>
+      <stop offset="1" stop-color="#323f55"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-check-shading" x1="384" y1="256" x2="672" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8e939d"/>
+      <stop offset="1" stop-color="#848994"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-document-panel">
+    <path d="M32 64 832 0 768 960 0 1024Z" fill="url(#s2-panel-shading)" stroke="#3e404c" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-panel-bevel">
+    <path d="M64 96 800 32 768 96 96 160 64 928 32 992Z" fill="#6e7588" opacity=".8"/>
+    <path d="M800 64 736 928 64 992 64 960 704 896Z" fill="#2f3b4c"/>
+    <path d="M96 160 704 96 704 128 128 192 96 928 64 960Z" fill="#374156"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-check-mark">
+    <path d="M224 288 384 224 512 544 896 48 1008 160 544 832 448 864Z" fill="url(#s2-check-shading)" stroke="#3e404c" stroke-linejoin="round" stroke-width="32"/>
+    <path d="M256 304 368 256 528 672 960 96 976 112 531 733 480 752Z" fill="#8e939d"/>
+  </g>
+</g>
+  <g id="state-03-disabled" transform="translate(0 96) scale(0.03125 0.03125)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-panel-shading" x1="64" y1="160" x2="736" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#343336"/>
+      <stop offset="1" stop-color="#282926"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-check-shading" x1="384" y1="256" x2="672" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5a5a59"/>
+      <stop offset="1" stop-color="#545453"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-document-panel">
+    <path d="M32 64 832 0 768 960 0 1024Z" fill="url(#s3-panel-shading)" stroke="#2e2d30" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-panel-bevel">
+    <path d="M64 96 800 32 768 96 96 160 64 928 32 992Z" fill="#494849" opacity=".8"/>
+    <path d="M800 64 736 928 64 992 64 960 704 896Z" fill="#272724"/>
+    <path d="M96 160 704 96 704 128 128 192 96 928 64 960Z" fill="#2b2b2a"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-check-mark">
+    <path d="M224 288 384 224 512 544 896 48 1008 160 544 832 448 864Z" fill="url(#s3-check-shading)" stroke="#2e2d30" stroke-linejoin="round" stroke-width="32"/>
+    <path d="M256 304 368 256 528 672 960 96 976 112 531 733 480 752Z" fill="#5a5a59"/>
+  </g>
+</g>
+</svg>

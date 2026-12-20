@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <g id="carton-back">
+    <path d="M82 341 418 12 856 226 835 683 542 1006 198 841Z" fill="#879b3c" stroke="#256127" stroke-linejoin="round" stroke-width="29"/>
+    <path d="M418 15 847 226 539 509 88 341Z" fill="#859f43" stroke="#356f2b" stroke-linejoin="round" stroke-width="23"/>
+  </g>
+  <g id="carton-interior">
+    <path d="M143 344 418 76 792 235 530 482Z" fill="#8fa43d" stroke="#4c7d2b" stroke-width="17"/>
+    <path d="M418 79 418 329 143 344Z" fill="#739647"/>
+    <path d="M418 329 786 238 530 478Z" fill="#719636"/>
+    <path d="M418 79 418 329 786 238Z" fill="none" stroke="#437a2a" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g id="lid-fold">
+    <path d="M414 64 433 76 430 329 414 344 399 335Z" fill="#7a9d45" stroke="#467d2b" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M436 219 573 271 582 294 436 253Z" fill="#789d45" stroke="#407a2c" stroke-linejoin="round" stroke-width="15"/>
+  </g>
+  <g id="carton-front">
+    <path d="M88 341 539 509 542 1006 198 841Z" fill="#8aa63e" stroke="#346e28" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M128 405 509 530 509 926 235 802Z" fill="#7fa244"/>
+    <path d="M140 430 201 448 222 542 168 527ZM244 469 311 491 326 582 259 561ZM354 506 421 527 427 625 366 597Z" fill="#809e4a"/>
+    <path d="M180 573 244 594 265 674 207 652ZM286 613 354 640 369 728 305 698ZM402 658 466 683 466 771 418 750Z" fill="#7da048"/>
+    <path d="M226 704 290 738 311 808 250 777ZM335 756 399 786 414 859 357 832ZM442 802 485 823 485 899 457 881Z" fill="#7fa148"/>
+    <path d="M131 399 219 805 509 945 506 530Z" fill="none" stroke="#6e9931" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M119 393 530 518 530 555 131 430Z" fill="#7b9d47" stroke="#47802b" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M530 512 835 241 835 686 542 1006Z" fill="#89a441" stroke="#346e28" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M570 555 798 338 798 677 573 911Z" fill="#7ea045"/>
+  </g>
+  <g id="carton-side-fold">
+    <path d="M823 277 841 253 832 677 573 963 564 926 805 674Z" fill="#91a535" stroke="#3a7028" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g id="carton-edge-details">
+    <path d="M207 829 539 975 539 1006 201 844Z" fill="#83a339" stroke="#286627" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M573 923 808 680 832 683 582 960Z" fill="#7fa242" stroke="#306d28" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M558 546 570 546 576 920 561 936Z" fill="#7f9f49" opacity=".7"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo DeleteSelection [down state 3/4]</dc:title>
+    <dc:description>Delete the selected record(s).</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/DeleteSelection.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>DeleteSelection.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/DeleteSelection.png</legacy:originalPath>
+    <legacy:logicalName>DeleteSelection</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,64,32x32</legacy:cell>
+    <legacy:sourceSha256>035138187b1908b799a747da4e549c751404be9a3adf3f1975d33b050bbcc639</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T14:00:09+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>São Paulo/DeleteSelection#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>-2.6667,3.156,0.6129,-125.1497;-1.346,2.4064,-0.5132,6.0844;-0.0023,-0.0046,0.2578,22.0245</legacy:colourMatrix>
+    <legacy:geometrySha256>826c44597119c18c3c28b1116083c197424bf85ab701bd3d2b65b57eec11f86b</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8511</legacy:fidelityIoU>
+    <legacy:fidelityMAE>36.67</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

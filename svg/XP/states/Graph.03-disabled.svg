@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ebebe6"/>
+      <stop offset=".55" stop-color="#e7e7e2"/>
+      <stop offset="1" stop-color="#d6d5d4"/>
+    </linearGradient>
+    <linearGradient id="bottom-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ebebe6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#adabb2" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="axis-fill" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ebebe6"/>
+      <stop offset=".5" stop-color="#cececc"/>
+      <stop offset="1" stop-color="#78787f"/>
+    </linearGradient>
+  </defs>
+  <g id="document-shadow">
+    <path fill="#7d788c" opacity=".13" d="M154 68H707L879 239V973H154Z"/>
+    <path fill="#9591a1" opacity=".16" d="M171 85H700L853 239V956H171Z"/>
+  </g>
+  <g id="document">
+    <path fill="url(#paper-fill)" stroke="#9995a2" d="M183 60H696L836 201V939H183Z" stroke-width="17"/>
+    <path fill="url(#bottom-shading)" d="M196 828H826V930H196Z"/>
+    <path fill="#ebebe6" opacity=".9" d="M196 77H683V94H213V922H196Z"/>
+    <path fill="#bcbbbe" d="M815 222H828V930H196V918H815Z"/>
+  </g>
+  <g id="chart-axes">
+    <path fill="url(#axis-fill)" stroke="#817f8a" stroke-linejoin="round" d="M290 164H307V751H751V768H307V853H290V768H205V751H290Z" stroke-width="10"/>
+    <path fill="#ebebe6" opacity=".9" d="M294 177H299V754H742V759H299V843H294V759H213V754H294Z"/>
+  </g>
+  <g id="chart-line">
+    <path fill="#b8b3b0" d="M239 529 324 623 416 567 512 606 608 352 638 338 751 649 734 655 623 375 521 627 418 587 324 649 226 542Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Graph [disabled state 4/4]</dc:title>
+    <dc:description>Display a graph of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Graph.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Graph.png</legacy:originalFile>
+    <legacy:originalPath>XP/Graph.png</legacy:originalPath>
+    <legacy:logicalName>Graph</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>17d6e2e0bab92a1367ec0a2bed4def1326da6e114fe4c31883f632b2e12680b1</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:17:53+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/Graph#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.4165,0.2106,0.0409,64.9285;0.4373,0.1109,0.1667,52.5996;0.2612,0.5128,-0.2561,97.8266</legacy:colourMatrix>
+    <legacy:geometrySha256>a71671d3c315ac343044ffbac4e188022e07ae6f703838498c84b68307abeaec</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8454</legacy:fidelityIoU>
+    <legacy:fidelityMAE>15.21</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

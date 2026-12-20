@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b2c7d0"/>
+      <stop offset=".55" stop-color="#a1a295"/>
+      <stop offset="1" stop-color="#8c7957"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#a7979b"/>
+      <stop offset=".45" stop-color="#acb2b3"/>
+      <stop offset="1" stop-color="#aab4b3"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#b3bad0"/>
+      <stop offset=".4" stop-color="#bcd8f4"/>
+      <stop offset="1" stop-color="#bddcf9"/>
+    </linearGradient>
+    <linearGradient id="page-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9f9c91"/>
+      <stop offset=".45" stop-color="#b9d5eb"/>
+      <stop offset="1" stop-color="#b7cce1"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0.046875)">
+    <g id="ground-shadow">
+      <path fill="#abadb9" opacity=".5" d="M169 801 572 898 985 660 1004 689 582 942 164 840Z"/>
+    </g>
+    <g id="binding">
+      <path fill="url(#cover)" stroke="#8d7557" stroke-linejoin="round" d="M20 270 430 396 707 133 983 664 580 916 177 819Z" stroke-width="10"/>
+      <path fill="#b3c8d3" d="M36 287 420 406 575 884 188 799Z"/>
+      <path fill="#948770" d="M191 806 575 893 975 667 580 918 184 826Z"/>
+      <path fill="#aebcc2" d="M707 147 965 662 940 676 686 164Z"/>
+    </g>
+    <g id="raised-spine">
+      <path fill="url(#spine)" stroke="#978370" d="M41 307 164 348 328 823 195 788Z" stroke-width="8"/>
+      <path fill="#b5cddb" d="M51 328 82 338 220 778 195 773Z"/>
+      <path fill="#a18585" d="M92 369 125 379 225 727 193 717Z"/>
+      <path fill="#aab4b4" d="M133 389 164 399 297 804 266 795Z"/>
+    </g>
+    <g id="page-block">
+      <path fill="#a09291" stroke="#937465" d="M430 406 707 133 942 664 575 877Z" stroke-width="8"/>
+      <path fill="url(#page-edge)" d="M444 399 700 143 925 657 580 860Z"/>
+      <path fill="#bbd9f3" d="M461 399 686 174 901 654 584 840Z"/>
+      <path fill="#a8abaf" d="M430 406 451 389 594 840 575 860Z"/>
+      <path fill="none" stroke="#a29699" stroke-linecap="round" d="M451 410 582 819M471 394 604 809M492 379 625 795M512 364 645 782M532 348 666 768M553 333 686 754M573 317 707 741M594 302 727 727M614 287 748 713" stroke-width="6"/>
+      <path fill="none" stroke="#abaab6" stroke-linecap="round" d="M471 399 594 788M512 369 635 758M553 338 676 727M594 307 717 696" stroke-width="8"/>
+      <path fill="#b8cfe6" d="M700 143 717 164 932 655 911 666Z"/>
+      <path fill="none" stroke="#9d8987" d="M717 205 901 645M727 225 891 635" stroke-width="5"/>
+    </g>
+    <g id="raised-page">
+      <path fill="#ada8b9" stroke="#9f868a" stroke-linejoin="round" d="M430 399 563 184 778 686 575 840Z" stroke-width="8"/>
+      <path fill="url(#paper)" d="M444 396 563 205 758 684 580 819Z"/>
+      <path fill="#bddcf9" opacity=".8" d="M451 399 471 369 594 799 580 814Z"/>
+      <path fill="#b2bacf" d="M563 205 575 225 768 676 758 684Z"/>
+    </g>
+    <g id="binding-highlights">
+      <path fill="#b3c9d6" d="M205 819 570 905 957 671 573 922 205 836Z"/>
+      <path fill="#bddcf9" opacity=".65" d="M205 809 561 891 563 901 205 819Z"/>
+      <path fill="#a7afac" d="M51 287 416 396 420 410 55 300Z"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP FirstPage [over state 2/4]</dc:title>
+    <dc:description>Navigate to the first page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/FirstPage.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>FirstPage.png</legacy:originalFile>
+    <legacy:originalPath>XP/FirstPage.png</legacy:originalPath>
+    <legacy:logicalName>FirstPage</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>00e5255c37df532b3b5730cd746894c2371cce7b86346dc1347cfb9aaed712e4</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:16:49+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/FirstPage#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.0218,0.3793,0.0737,67.9021;0.4537,0.6249,0.173,-98.9581;0.4344,0.8529,0.4107,-183.6846</legacy:colourMatrix>
+    <legacy:geometrySha256>4e2e397ad477eb548f5812b06a2684a4a0be6cc5065b954e1fdfaa5505977421</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.812</legacy:fidelityIoU>
+    <legacy:fidelityMAE>28.22</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

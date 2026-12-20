@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="upright-paper" x1="351" y1="25" x2="547" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".48" stop-color="#f5f9fb"/>
+      <stop offset="1" stop-color="#c8deed"/>
+    </linearGradient>
+    <linearGradient id="paper-edge" x1="590" y1="75" x2="723" y2="351" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d2dce0"/>
+      <stop offset="1" stop-color="#a9b8c0"/>
+    </linearGradient>
+    <linearGradient id="deck-paper" x1="437" y1="361" x2="557" y2="601" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#d5d7d4"/>
+    </linearGradient>
+    <linearGradient id="box-front" x1="341" y1="601" x2="341" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ecece8"/>
+      <stop offset="1" stop-color="#d4d5cf"/>
+    </linearGradient>
+    <linearGradient id="box-side" x1="692" y1="590" x2="723" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8b9b2"/>
+      <stop offset="1" stop-color="#c9cac2"/>
+    </linearGradient>
+  </defs>
+  <g id="ground-shadow">
+    <path d="M142 788 467 1001 916 763 921 593 467 776Z" fill="#77786b" opacity=".12"/>
+  </g>
+  <g id="upright-sheet" stroke-linejoin="round">
+    <path d="M205 25 547 0Q585 0 601 40L712 351 346 442 301 351 275 180Z" fill="#b9bfbe"/>
+    <path d="M235 35 547 15Q568 15 578 44L683 346 356 412 316 328 293 178Z" fill="url(#upright-paper)"/>
+    <path d="M550 15 587 35 702 346 683 351 570 44Z" fill="url(#paper-edge)"/>
+    <path d="M235 35 262 30 326 200 341 336 316 351 293 180Z" fill="#fff" opacity=".7"/>
+  </g>
+  <g id="bottom-sheet" stroke="#8b8e85" stroke-linejoin="round" stroke-width="17">
+    <path d="M163 590 462 706 885 533 885 754 462 970 163 809Z" fill="url(#box-front)"/>
+    <path d="M462 706 885 533V754L462 970Z" fill="url(#box-side)"/>
+    <path d="M163 590 462 706V970L163 809Z" fill="url(#box-front)"/>
+  </g>
+  <g id="raised-tray" stroke="#a2a49b" stroke-linejoin="round" stroke-width="15">
+    <path d="M163 537 331 427 701 336 885 473 885 552 462 723 163 606Z" fill="url(#deck-paper)"/>
+    <path d="M163 537 462 645 885 473 701 336 331 427Z" fill="url(#deck-paper)"/>
+    <path d="M163 537 331 427 462 645Z" fill="#f3f3f0"/>
+    <path d="M331 427 701 336 785 417 462 537Z" fill="#f9f9f7"/>
+    <path d="M462 537 785 417 885 473 462 645Z" fill="#e8e9e5"/>
+  </g>
+  <g id="paper-rim-highlights" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 532 331 447 452 615 860 470 701 361 351 447" stroke="#fff" stroke-width="20"/>
+    <path d="M176 620 442 723V930" stroke="#f5f5ef" stroke-width="15"/>
+    <path d="M477 731 862 568" stroke="#dadcd5" stroke-width="12"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Print [enabled state 1/4]</dc:title>
+    <dc:description>Print the current record or list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Print.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Print.png</legacy:originalFile>
+    <legacy:originalPath>XP/Print.png</legacy:originalPath>
+    <legacy:logicalName>Print</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>5d1b6a6f28f5a8aca2f764c80e3729795af9ac8dff5b20cd8c1a5d1ba5b9ca0a</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:21:08+00:00</legacy:convertedAt>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8241</legacy:fidelityIoU>
+    <legacy:fidelityMAE>14.29</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

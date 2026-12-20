@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#657883"/>
+      <stop offset=".55" stop-color="#5e6d73"/>
+      <stop offset="1" stop-color="#535c59"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#2c4e8a"/>
+      <stop offset=".45" stop-color="#405e8a"/>
+      <stop offset="1" stop-color="#576e84"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#474b46"/>
+      <stop offset=".3" stop-color="#60717a"/>
+      <stop offset=".65" stop-color="#667984"/>
+      <stop offset="1" stop-color="#4d5453"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#657781"/>
+      <stop offset="1" stop-color="#596569"/>
+    </linearGradient>
+    <clipPath id="sheetClip">
+      <path d="M174 192 645 87 905 722 343 937Z"/>
+    </clipPath>
+  </defs>
+  <g id="ground-shadow">
+    <path fill="#586262" opacity=".18" d="M261 901Q430 850 635 814L905 722 923 759 681 855 425 969Q311 983 261 901Z"/>
+  </g>
+  <g id="envelope">
+    <path fill="#4d534d" stroke="#56605f" d="M174 192 645 87 905 722 343 937Z" stroke-width="10"/>
+    <path fill="url(#paper)" d="M189 200 640 101 889 713 350 919Z"/>
+    <g clip-path="url(#sheetClip)">
+      <path fill="#63757e" d="M210 215 626 119 855 681 357 855Z"/>
+      <path fill="#596567" d="M215 343 686 242 710 302 236 410ZM261 489 745 370 768 427 282 556ZM311 649 805 512 832 573 335 725Z"/>
+      <path fill="#657780" d="M215 332 681 232 690 254 222 357ZM261 480 741 361 751 384 268 503ZM311 642 802 503 814 526 319 666Z"/>
+      <path fill="#525b5a" d="M343 795 843 635 887 725 366 910Z"/>
+      <path fill="#617177" d="M366 795 850 645 864 672 375 826Z"/>
+    </g>
+    <path fill="url(#edge)" d="M640 90 678 96 925 717 893 729 847 635 845 583 802 535 803 502 761 445 763 410 725 353 726 318 691 262Z"/>
+    <path fill="#44463c" opacity=".75" d="M642 91 660 95 889 690 900 724 886 729 866 674 845 637 847 599 808 545 808 514 771 459 772 430 737 374 737 345 709 291Z"/>
+    <path fill="#657881" d="M184 199 633 101 627 123 202 218 366 878 343 891Z"/>
+  </g>
+  <g id="envelope-print">
+    <path fill="#403f33" d="M324 214 579 154 595 199 339 261Z"/>
+    <path fill="#617178" d="M339 218 356 215 362 242 344 247ZM373 211 388 207 394 234 379 238ZM408 203 423 199 429 225 414 229ZM442 195 458 191 464 217 447 221ZM477 187 492 183 498 209 483 213ZM511 179 527 175 532 202 517 205ZM546 171 562 167 567 193 551 197Z"/>
+    <path fill="#464b49" d="M357 300 575 247 583 262 361 315ZM368 323 560 276 567 286 371 334Z"/>
+    <path fill="#505853" d="M402 373 564 333 570 343 405 383ZM411 396 553 360 558 368 414 405ZM420 420 541 389 545 396 424 428ZM428 444 524 420 528 427 432 451Z"/>
+    <path fill="#45473e" d="M708 385 759 374 766 385 713 396ZM717 404 772 394 778 404 722 415ZM725 423 779 413 785 424 731 434ZM736 444 774 438 780 447 739 453Z"/>
+    <path fill="#46473d" d="M676 502 803 474 810 485 681 514ZM685 522 800 498 806 508 690 532ZM694 543 810 518 815 528 699 553ZM702 563 783 546 790 556 706 574Z"/>
+    <path fill="#434338" d="M645 640 841 590 847 601 650 651ZM653 662 829 617 834 627 658 672ZM662 683 847 638 852 648 667 693ZM670 705 818 668 824 678 674 715Z"/>
+    <path fill="#4b504a" d="M599 773 850 706 856 717 603 784Z"/>
+  </g>
+  <g id="paper-creases">
+    <path fill="#525c5a" opacity=".65" d="M192 219 225 215 372 858 350 870Z"/>
+    <path fill="url(#fold)" d="M224 210 275 199 435 857 375 871Z"/>
+    <path fill="#677b89" opacity=".55" d="M274 200 285 199 443 853 435 857Z"/>
+    <path fill="#4c524d" d="M186 218 205 214 211 241 193 246ZM210 288 229 284 238 313 219 317ZM233 364 252 360 261 389 242 393ZM257 442 276 437 285 466 266 471ZM280 518 299 513 308 542 289 547ZM303 594 322 590 331 619 313 624ZM327 670 346 666 355 695 335 700Z"/>
+  </g>
+  <g id="blue-fold-shadow">
+    <path fill="#354355" opacity=".28" d="M649 119 742 181 541 876 454 947 412 908 482 686Z"/>
+  </g>
+  <g id="blue-fold">
+    <path fill="url(#blue)" d="M654 94Q677 81 695 101L739 153 535 854 466 937 419 900 483 665 568 343Z"/>
+    <path fill="#4a6588" d="M654 94 673 93 597 375 514 689 439 908 419 900 483 665 568 343Z"/>
+    <path fill="#345385" d="M739 153 739 190 535 854 466 937 466 907 520 843Z"/>
+    <path fill="#5a7084" opacity=".8" d="M670 108 686 111 613 388 525 699 458 893 449 898 512 691 596 386Z"/>
+    <path fill="#4f6885" d="M420 900 444 911 466 937 446 935Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X Validate [over state 2/4]</dc:title>
+    <dc:description>Validate the record data.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/Validate.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>Validate.png</legacy:originalFile>
+    <legacy:originalPath>OS X/Validate.png</legacy:originalPath>
+    <legacy:logicalName>Validate</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>6529dd03bd3ae888bdf49c92f2ad0e4cbfb3eea2f36070ee2d6e7b2df8d19d80</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:39:04+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/Validate#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.5327,-0.2668,-0.0518,48.2805;0.3258,-0.1017,0.1242,34.5225;-0.0865,-0.1697,0.7669,6.8675</legacy:colourMatrix>
+    <legacy:geometrySha256>7d2281451883eb643238acc34a8792756639afd975c89d21df1e4d1faed872e5</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.7216</legacy:fidelityIoU>
+    <legacy:fidelityMAE>27.02</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

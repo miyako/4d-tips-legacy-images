@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="housing" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e3e4e5"/>
+      <stop offset="1" stop-color="#b7b9bc"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d8e1e6"/>
+      <stop offset="1" stop-color="#aeb8c0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f3e9"/>
+      <stop offset="1" stop-color="#c7d6d9"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f9fbfc"/>
+      <stop offset="1" stop-color="#d1e8f3"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#548de5"/>
+      <stop offset="1" stop-color="#276ac4"/>
+    </linearGradient>
+    <linearGradient id="drive" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8dbd82"/>
+      <stop offset="1" stop-color="#4d8b4b"/>
+    </linearGradient>
+  </defs>
+  <g id="ground-shadow">
+    <path fill="#c6c5b8" opacity=".45" d="M32 738 480 986 992 762 992 672 480 864Z"/>
+    <path fill="#b2b2a5" opacity=".5" d="M48 746 480 954 976 752 976 710 480 906Z"/>
+  </g>
+  <g id="printer-housing" stroke-linejoin="round">
+    <path fill="url(#housing)" stroke="#868b91" d="M32 566 480 435 976 570V742L480 947 32 746Z" stroke-width="21"/>
+    <path fill="#9a9da2" stroke="#858b90" d="M480 720 976 570V742L480 947Z" stroke-width="16"/>
+    <path fill="url(#lid)" stroke="#8b9298" stroke-linejoin="round" d="M32 566 480 435 976 570 480 736Z" stroke-width="21"/>
+    <path fill="#eff0e9" d="M64 566 480 451 944 573 480 714Z"/>
+  </g>
+  <g id="top-instrument" stroke-linejoin="round">
+    <path fill="#8e9da7" d="M224 538 448 474 752 550 528 630Z"/>
+    <path fill="#e7edf0" d="M259 538 448 490 704 554 528 605Z"/>
+    <path fill="#b6c6d0" d="M304 544 448 506 637 554 528 589Z"/>
+    <path fill="#faf9ed" d="M240 544 528 624 736 554 736 570 528 645 240 560Z"/>
+    <path fill="#a1b4c1" d="M128 560 192 544 368 595 304 613Z"/>
+    <path fill="#f7f7ee" d="M128 560 304 605 304 626 128 579Z"/>
+  </g>
+  <g id="paper-sheet" stroke-linejoin="round">
+    <path fill="#8d9ba6" opacity=".4" d="M464 138H720L784 208V531L464 502Z"/>
+    <path fill="url(#paper)" stroke="#9eb6c9" d="M480 134H710L768 195V515L480 490Z" stroke-width="21"/>
+    <path fill="#e9f3f9" stroke="#b2c9d8" d="M710 134 768 195H710Z" stroke-width="16"/>
+    <path fill="#b5d3e6" d="M512 246H720V272H512ZM512 314H720V339H512ZM512 381H720V406H512ZM512 448H720V474H512Z"/>
+    <path fill="#fff" opacity=".7" d="M496 154H512V480H496Z"/>
+  </g>
+  <g id="side-drive" stroke-linejoin="round">
+    <path fill="#f4f3e9" stroke="url(#panel)" d="M48 598 432 749V896L48 736Z" stroke-width="26"/>
+    <path fill="#d0d2d5" d="M64 630 416 768V864L64 723Z"/>
+    <path fill="#f1f0e8" d="M64 640 416 778V851L64 714Z"/>
+    <path fill="#777d84" d="M432 736 464 749V912L432 899Z"/>
+    <path fill="#f4f5e9" stroke="#a8b5b7" d="M480 752 944 592V720L480 899Z" stroke-width="16"/>
+    <path fill="#7b8d8b" d="M560 784 928 653V720L560 864Z"/>
+    <path fill="url(#drive)" stroke="#65866b" d="M576 794 912 675V714L576 845Z" stroke-width="13"/>
+    <path fill="#b2d3a4" d="M592 794 896 688V701L592 816Z"/>
+    <path fill="#d8e0d6" d="M512 752 544 739V864L512 877Z"/>
+  </g>
+  <g id="transfer-arrows" stroke-linejoin="round">
+    <path fill="#c1d6f3" opacity=".35" d="M256 272C240 154 288 80 400 80H464V48L544 112 464 176V128H400C320 128 288 176 304 272ZM544 208V272C544 352 496 400 416 400V432L320 368 416 304V352C464 352 496 320 496 272V208Z"/>
+    <path fill="url(#arrow)" stroke="#467ed0" d="M256 240C240 138 288 64 384 64H448V32L528 96 448 160V112H384C320 112 288 160 304 240Z" stroke-width="9"/>
+    <path fill="url(#arrow)" stroke="#467ed0" d="M528 192V256C528 336 480 384 400 384H352V416L288 352 352 304V336H400C448 336 480 304 480 256V192Z" stroke-width="9"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP OrderBy [enabled state 1/4]</dc:title>
+    <dc:description>Sort the records of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/OrderBy.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>OrderBy.png</legacy:originalFile>
+    <legacy:originalPath>XP/OrderBy.png</legacy:originalPath>
+    <legacy:logicalName>OrderBy</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>db097872f1835eb55f664e0da7a616e2302d3708fb214e3c4c45b55b9da77d78</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:20:13+00:00</legacy:convertedAt>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8245</legacy:fidelityIoU>
+    <legacy:fidelityMAE>22.12</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

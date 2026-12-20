@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="192" viewBox="0 0 48 192" data-legacy-theme="XP" data-legacy-file="Done.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>XP Done</dc:title>
+        <dc:description>Confirm the data entry and store the record.</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Done.png</dc:source>
+        <legacy:theme>XP</legacy:theme>
+        <legacy:originalFile>Done.png</legacy:originalFile>
+        <legacy:originalPath>XP/Done.png</legacy:originalPath>
+        <legacy:logicalName>Done</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:sourceSha256>de9ffa2ad8be8890977c2eab97fb8de3a6e6a5970d807d1079dcd1f78d2c682e</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T12:16:21+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>2265ad897e46a8299de7995420e4c024287fd831135503774863af00cddfa1b6</legacy:artworkSha256>
+        <legacy:artworkMaster>XP/Done#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-rim" x1="289" y1="175" x2="709" y2="883" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b7ccb0"/>
+      <stop offset=".35" stop-color="#6c9c55"/>
+      <stop offset="1" stop-color="#487b32"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s0-button" cx="382" cy="263" r="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8bc96c"/>
+      <stop offset=".28" stop-color="#5caf42"/>
+      <stop offset=".63" stop-color="#39982d"/>
+      <stop offset="1" stop-color="#247c22"/>
+    </radialGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-edge-light" x1="351" y1="162" x2="622" y2="863" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0edcf"/>
+      <stop offset=".45" stop-color="#8fc56a"/>
+      <stop offset="1" stop-color="#a0bc6b"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-symbol" x1="419" y1="289" x2="584" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffff5"/>
+      <stop offset="1" stop-color="#eaf4d9"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-shadow">
+    <path fill="#173b12" opacity=".12" d="M907 531A385 385 0 1 1 137 531 385 385 0 1 1 907 531Z"/>
+    <path fill="#24491a" opacity=".18" d="M897 521A385 385 0 1 1 127 521 385 385 0 1 1 897 521Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-rim">
+    <path fill="url(#s0-rim)" d="M897 510A385 385 0 1 1 127 510 385 385 0 1 1 897 510Z"/>
+    <path fill="url(#s0-edge-light)" d="M883 512A371 371 0 1 1 141 512 371 371 0 1 1 883 512Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-face">
+    <path fill="url(#s0-button)" d="M870 512A358 358 0 1 1 154 512 358 358 0 1 1 870 512Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-power-symbol-shadow" fill="#1f711f" opacity=".3">
+    <path d="M404 327 434 380C384 410 355 461 355 517 355 609 427 680 512 680S669 609 669 517C669 461 640 410 590 380L620 327C686 367 725 437 725 517 725 638 628 737 512 737S299 638 299 517C299 437 338 367 404 327Z"/>
+    <path d="M494 308H540V514H494Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-power-symbol" fill="url(#s0-symbol)">
+    <path d="M397 314 427 367C375 397 346 448 346 507 346 596 419 667 505 667S663 596 663 507C663 448 634 397 582 367L612 314C678 353 717 424 717 505 717 626 620 724 505 724S293 626 293 505C293 424 332 353 397 314Z"/>
+    <path d="M485 297H531V503H485Z"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-rim" x1="289" y1="175" x2="709" y2="883" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#88c680"/>
+      <stop offset=".35" stop-color="#4ea443"/>
+      <stop offset="1" stop-color="#2d8f22"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s1-button" cx="382" cy="263" r="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#73bd66"/>
+      <stop offset=".28" stop-color="#52ab45"/>
+      <stop offset=".63" stop-color="#399b2c"/>
+      <stop offset="1" stop-color="#228c16"/>
+    </radialGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-edge-light" x1="351" y1="162" x2="622" y2="863" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a9dba2"/>
+      <stop offset=".45" stop-color="#71bc65"/>
+      <stop offset="1" stop-color="#70b965"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-symbol" x1="419" y1="289" x2="584" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c0e8ba"/>
+      <stop offset="1" stop-color="#b1dfaa"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-press-offset" transform="translate(0.046875 0.046875)">
+    <g id="s1-button-shadow">
+      <path fill="#006a00" opacity=".12" d="M907 531A385 385 0 1 1 137 531 385 385 0 1 1 907 531Z"/>
+      <path fill="#037300" opacity=".18" d="M897 521A385 385 0 1 1 127 521 385 385 0 1 1 897 521Z"/>
+    </g>
+    <g id="s1-button-rim">
+      <path fill="url(#s1-rim)" d="M897 510A385 385 0 1 1 127 510 385 385 0 1 1 897 510Z"/>
+      <path fill="url(#s1-edge-light)" d="M883 512A371 371 0 1 1 141 512 371 371 0 1 1 883 512Z"/>
+    </g>
+    <g id="s1-button-face">
+      <path fill="url(#s1-button)" d="M870 512A358 358 0 1 1 154 512 358 358 0 1 1 870 512Z"/>
+    </g>
+    <g id="s1-power-symbol-shadow" fill="#1a860e" opacity=".3">
+      <path d="M404 327 434 380C384 410 355 461 355 517 355 609 427 680 512 680S669 609 669 517C669 461 640 410 590 380L620 327C686 367 725 437 725 517 725 638 628 737 512 737S299 638 299 517C299 437 338 367 404 327Z"/>
+      <path d="M494 308H540V514H494Z"/>
+    </g>
+    <g id="s1-power-symbol" fill="url(#s1-symbol)">
+      <path d="M397 314 427 367C375 397 346 448 346 507 346 596 419 667 505 667S663 596 663 507C663 448 634 397 582 367L612 314C678 353 717 424 717 505 717 626 620 724 505 724S293 626 293 505C293 424 332 353 397 314Z"/>
+      <path d="M485 297H531V503H485Z"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-rim" x1="289" y1="175" x2="709" y2="883" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aed6b2"/>
+      <stop offset=".35" stop-color="#56a244"/>
+      <stop offset="1" stop-color="#2a8516"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s2-button" cx="382" cy="263" r="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7fc369"/>
+      <stop offset=".28" stop-color="#4aa635"/>
+      <stop offset=".63" stop-color="#219016"/>
+      <stop offset="1" stop-color="#067b02"/>
+    </radialGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-edge-light" x1="351" y1="162" x2="622" y2="863" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dff4dd"/>
+      <stop offset=".45" stop-color="#82c267"/>
+      <stop offset="1" stop-color="#91c268"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-symbol" x1="419" y1="289" x2="584" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ebfbea"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-button-shadow">
+    <path fill="#005600" opacity=".12" d="M907 531A385 385 0 1 1 137 531 385 385 0 1 1 907 531Z"/>
+    <path fill="#006100" opacity=".18" d="M897 521A385 385 0 1 1 127 521 385 385 0 1 1 897 521Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-button-rim">
+    <path fill="url(#s2-rim)" d="M897 510A385 385 0 1 1 127 510 385 385 0 1 1 897 510Z"/>
+    <path fill="url(#s2-edge-light)" d="M883 512A371 371 0 1 1 141 512 371 371 0 1 1 883 512Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-button-face">
+    <path fill="url(#s2-button)" d="M870 512A358 358 0 1 1 154 512 358 358 0 1 1 870 512Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-power-symbol-shadow" fill="#007400" opacity=".3">
+    <path d="M404 327 434 380C384 410 355 461 355 517 355 609 427 680 512 680S669 609 669 517C669 461 640 410 590 380L620 327C686 367 725 437 725 517 725 638 628 737 512 737S299 638 299 517C299 437 338 367 404 327Z"/>
+    <path d="M494 308H540V514H494Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-power-symbol" fill="url(#s2-symbol)">
+    <path d="M397 314 427 367C375 397 346 448 346 507 346 596 419 667 505 667S663 596 663 507C663 448 634 397 582 367L612 314C678 353 717 424 717 505 717 626 620 724 505 724S293 626 293 505C293 424 332 353 397 314Z"/>
+    <path d="M485 297H531V503H485Z"/>
+  </g>
+</g>
+  <g id="state-03-disabled" transform="translate(0 144) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-rim" x1="289" y1="175" x2="709" y2="883" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bdbec0"/>
+      <stop offset=".35" stop-color="#868582"/>
+      <stop offset="1" stop-color="#696864"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s3-button" cx="382" cy="263" r="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a2a09d"/>
+      <stop offset=".28" stop-color="#807f7d"/>
+      <stop offset=".63" stop-color="#676869"/>
+      <stop offset="1" stop-color="#555659"/>
+    </radialGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-edge-light" x1="351" y1="162" x2="622" y2="863" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dcdcdc"/>
+      <stop offset=".45" stop-color="#a3a09b"/>
+      <stop offset="1" stop-color="#aaa69c"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-symbol" x1="419" y1="289" x2="584" y2="724" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2f3f5"/>
+      <stop offset="1" stop-color="#e3e4e4"/>
+    </linearGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-button-shadow">
+    <path fill="#3f3f3d" opacity=".12" d="M907 531A385 385 0 1 1 137 531 385 385 0 1 1 907 531Z"/>
+    <path fill="#494947" opacity=".18" d="M897 521A385 385 0 1 1 127 521 385 385 0 1 1 897 521Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-button-rim">
+    <path fill="url(#s3-rim)" d="M897 510A385 385 0 1 1 127 510 385 385 0 1 1 897 510Z"/>
+    <path fill="url(#s3-edge-light)" d="M883 512A371 371 0 1 1 141 512 371 371 0 1 1 883 512Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-button-face">
+    <path fill="url(#s3-button)" d="M870 512A358 358 0 1 1 154 512 358 358 0 1 1 870 512Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-power-symbol-shadow" fill="#505154" opacity=".3">
+    <path d="M404 327 434 380C384 410 355 461 355 517 355 609 427 680 512 680S669 609 669 517C669 461 640 410 590 380L620 327C686 367 725 437 725 517 725 638 628 737 512 737S299 638 299 517C299 437 338 367 404 327Z"/>
+    <path d="M494 308H540V514H494Z"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-power-symbol" fill="url(#s3-symbol)">
+    <path d="M397 314 427 367C375 397 346 448 346 507 346 596 419 667 505 667S663 596 663 507C663 448 634 397 582 367L612 314C678 353 717 424 717 505 717 626 620 724 505 724S293 626 293 505C293 424 332 353 397 314Z"/>
+    <path d="M485 297H531V503H485Z"/>
+  </g>
+</g>
+</svg>

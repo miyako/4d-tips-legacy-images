@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6dc4"/>
+      <stop offset=".55" stop-color="#6076cd"/>
+      <stop offset="1" stop-color="#8496ce"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b6bec6"/>
+      <stop offset=".45" stop-color="#bec9d1"/>
+      <stop offset="1" stop-color="#abaeb0"/>
+    </linearGradient>
+    <linearGradient id="leftPage" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#acaeaf"/>
+      <stop offset=".18" stop-color="#b8c0c5"/>
+      <stop offset=".82" stop-color="#b9c1c7"/>
+      <stop offset="1" stop-color="#a7a6a5"/>
+    </linearGradient>
+    <linearGradient id="rightPage" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a5a4a2"/>
+      <stop offset=".24" stop-color="#b4b9bd"/>
+      <stop offset=".76" stop-color="#bec9d1"/>
+      <stop offset="1" stop-color="#b7bfc4"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a6a6a6"/>
+      <stop offset=".48" stop-color="#bbc5cb"/>
+      <stop offset="1" stop-color="#aeb2b4"/>
+    </linearGradient>
+    <linearGradient id="gutter" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a4a3a1"/>
+      <stop offset=".5" stop-color="#b3b9bd"/>
+      <stop offset="1" stop-color="#a09d9a"/>
+    </linearGradient>
+  </defs>
+  <g id="book-shadow">
+    <path fill="#b4bbc1" opacity=".45" d="M75 849Q299 815 503 838L906 821V884Q674 926 484 906L75 896Z"/>
+  </g>
+  <g id="back-cover">
+    <path fill="url(#cover)" d="M75 246 154 233 196 828 503 858 890 815V866L503 890 75 871Z"/>
+    <path fill="#bdc7ce" d="M94 256 137 246 142 823 94 845Z"/>
+    <path fill="#aaadb0" d="M137 239 166 233 196 828 503 858 890 815V834L503 880 166 849Z"/>
+  </g>
+  <g id="page-block">
+    <path fill="#a6a6a5" d="M144 147 495 256 894 181V815L503 880 151 815Z"/>
+    <path fill="url(#edge)" d="M162 179 495 273 868 209V802L503 858 174 802Z"/>
+    <path fill="url(#leftPage)" d="M179 154 495 256V838L181 784Z"/>
+    <path fill="#bdc7cd" d="M179 154 207 162V789L179 784Z"/>
+    <path fill="#a6a5a4" d="M486 256 514 263V846L486 840Z"/>
+    <path fill="url(#gutter)" d="M495 256 546 256V843L495 853Z"/>
+    <path fill="url(#rightPage)" d="M546 256 834 196V785L546 838Z"/>
+    <path fill="#bec9d1" d="M827 196 853 191V792L827 799Z"/>
+    <path fill="#aeb2b5" d="M853 191 894 181V815L853 822Z"/>
+    <path fill="#b9c2c7" d="M864 196 880 191V802L864 807Z"/>
+    <path fill="#aaacac" d="M181 775 495 833 853 777V799L503 858 181 799Z"/>
+    <path fill="#b9c1c6" d="M191 782 493 837 843 782V791L503 851 191 796Z"/>
+  </g>
+  <g id="left-page-illustration" fill="#968f89">
+    <path d="M249 195 266 202 399 273V290L266 222 249 215Z"/>
+    <path d="M249 245 266 251 399 317V333L266 271 249 263Z"/>
+    <path d="M249 294 266 300 399 365V381L266 321 249 314Z"/>
+    <path d="M249 343 266 350 399 411V427L266 370 249 362Z"/>
+    <path d="M249 393 266 399 399 454V469L266 418 249 411Z"/>
+    <path d="M249 442 266 449 399 498V514L266 469 249 461Z"/>
+    <path d="M249 492 266 498 399 539V555L266 517 249 510Z"/>
+    <path d="M249 541 266 548 324 563V577L266 563 249 557Z"/>
+    <path d="M399 273 418 266 418 283 399 290Z"/>
+    <path d="M399 367 418 360V375L399 381Z"/>
+    <path d="M399 452 418 445V461L399 469Z"/>
+    <path d="M399 497 418 490V507L399 514Z"/>
+  </g>
+  <g id="right-page-illustration" fill="#9f9c98">
+    <path d="M573 290 713 239V256L573 307Z"/>
+    <path d="M573 341 713 290V307L573 358Z"/>
+    <path d="M573 393 713 341V358L573 410Z"/>
+    <path d="M573 444 713 393V410L573 461Z"/>
+    <path d="M573 495 713 444V461L573 512Z"/>
+    <path d="M573 546 713 495V512L573 563Z"/>
+    <path d="M573 597 669 563V580L573 614Z"/>
+    <path d="M573 649 628 628V645L573 666Z"/>
+    <path d="M580 297 597 290 717 444V474Z"/>
+    <path d="M573 341 589 333 717 498V526Z"/>
+    <path d="M573 386 589 379 717 543V573Z"/>
+    <path d="M573 432 589 425 708 580 691 585Z"/>
+    <path d="M573 478 589 471 655 563 638 570Z"/>
+    <path d="M573 524 589 517 614 556 597 563Z"/>
+  </g>
+  <g id="page-details">
+    <path fill="#bfcbd4" opacity=".65" d="M563 265 572 263V804L563 806Z"/>
+    <path fill="#a6a7a6" d="M445 725 478 719V759L445 765Z"/>
+    <path fill="#bdc7cd" d="M444 721 470 717V731L444 736Z"/>
+    <path fill="#a9abab" d="M471 751 497 747V782L471 786Z"/>
+    <path fill="#b7bec2" d="M452 794 487 798V806L452 802Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X FirstPage [down state 3/4]</dc:title>
+    <dc:description>Navigate to the first page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/FirstPage.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>FirstPage.png</legacy:originalFile>
+    <legacy:originalPath>OS X/FirstPage.png</legacy:originalPath>
+    <legacy:logicalName>FirstPage</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>6d2e7b01d6d9b51db20c65ff16074cd8e2e7b7df3de34319e5097fe899e19d18</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:28:34+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/FirstPage#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.5453,-0.2252,-0.0437,120.8555;0.4329,-0.1835,0.165,97.3724;-0.0805,-0.1579,0.7725,75.7268</legacy:colourMatrix>
+    <legacy:geometrySha256>668cb1cbb86b4cd993663ea38e65b26e10875565734b4e3520c8515c8b5ebe91</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8148</legacy:fidelityIoU>
+    <legacy:fidelityMAE>20.81</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

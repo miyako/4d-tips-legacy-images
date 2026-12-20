@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d2d3d4"/>
+      <stop offset=".3" stop-color="#e0dfde"/>
+      <stop offset="1" stop-color="#e5e6e8"/>
+    </linearGradient>
+    <linearGradient id="edge-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#c4c4c5"/>
+      <stop offset="1" stop-color="#d8d8d7"/>
+    </linearGradient>
+  </defs>
+  <g id="paper-edge">
+    <path fill="url(#edge-shading)" d="M222 424 469 273 800 745 402 962 341 933Z"/>
+    <path fill="#c7c7c8" d="M222 424 250 414 379 928 341 933Z"/>
+    <path fill="#dbdbda" d="M250 414 469 273 800 745 427 928Z"/>
+  </g>
+  <g id="paper-face">
+    <path fill="url(#paper-shading)" d="M280 400 469 273 800 745 448 928Z"/>
+    <path fill="#e5e6e8" opacity=".55" d="M469 273 800 745 779 757 457 290Z"/>
+    <path fill="#cbcbcb" opacity=".65" d="M280 400 299 389 469 907 448 928Z"/>
+  </g>
+  <g id="paper-creases">
+    <path fill="#c2c3c3" d="M357 363 375 352 597 809 578 818Z"/>
+    <path fill="#e5e6e8" opacity=".65" d="M375 352 384 348 607 804 597 809Z"/>
+    <path fill="#c9c9c9" d="M384 517 407 505 439 571 416 583ZM512 640 535 629 567 695 544 706Z"/>
+  </g>
+  <g id="binding">
+    <path fill="#bdbdbe" d="M229 105 249 93 389 384 369 395Z"/>
+    <path fill="#d1d1d0" d="M249 93 256 100 397 379 389 384Z"/>
+    <path fill="#b8b8b9" d="M363 386 386 373 419 442 395 455Z"/>
+    <path fill="#d8d8d7" d="M395 455 419 442 422 452 399 465Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X Label [disabled state 3/4]</dc:title>
+    <dc:description>Print labels for the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/Label.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>Label.png</legacy:originalFile>
+    <legacy:originalPath>OS X/Label.png</legacy:originalPath>
+    <legacy:logicalName>Label</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>4863d04ea97c6aa3d32e526674742bc316e280dfe27b4fe19375ae06c95f964b</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:55:33+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/Label#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>1.4513,-0.838,-0.1628,114.1131;0.952,-0.8763,0.363,117.9704;-0.437,-0.8579,1.7015,128.3367</legacy:colourMatrix>
+    <legacy:geometrySha256>5343dcafcd2c7d6f66c186739391bfdeea444dc2bdee4eea1bbfd891b66b9688</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.7091</legacy:fidelityIoU>
+    <legacy:fidelityMAE>5.43</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

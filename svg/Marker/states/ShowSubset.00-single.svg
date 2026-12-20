@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e5e9e9"/>
+    </linearGradient>
+    <linearGradient id="folder" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a8e9a0"/>
+      <stop offset="1" stop-color="#58b66c"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d8f0ff"/>
+      <stop offset="1" stop-color="#8bc8f4"/>
+    </linearGradient>
+    <path id="key" d="M0 0H38V38H0Z"/>
+  </defs>
+  <g id="rear-cloud" stroke="#8b9da6" stroke-width="13" stroke-linejoin="round">
+    <path d="M368 112H730Q758 112 758 141V560Q758 589 730 589H368Q342 589 342 560V141Q342 112 368 112Z" fill="url(#paper)"/>
+    <path d="M374 144H726V557H374Z" fill="#fff" stroke="#c3cdce"/>
+  </g>
+  <g id="rear-files" stroke="#4d5b50" stroke-width="14" stroke-linejoin="round">
+    <path d="M256 176H320L342 198H682L701 221V666H240V198Z" fill="#d7dcd6"/>
+    <path d="M256 218H685V662H256Z" fill="url(#folder)"/>
+    <path d="M288 253H653V288H288Z" fill="#e9f5d9" stroke="none"/>
+    <path d="M208 240H272L294 262H634L653 285V672H195V262Z" fill="#eef0e8"/>
+    <path d="M211 282H637V666H211Z" fill="url(#folder)"/>
+    <path d="M243 317H605V352H243Z" fill="#e9f5d9" stroke="none"/>
+  </g>
+  <g id="cloud-shadow">
+    <path d="M118 835C122 755 186 701 266 701 307 634 400 618 467 656 528 598 618 608 666 656 730 637 797 678 810 736 883 749 928 803 915 861 899 934 813 963 733 960H218C150 960 106 909 118 835Z" fill="#b8d9ed" opacity=".45"/>
+  </g>
+  <g id="floating-cloud">
+    <path d="M106 794C109 730 163 688 230 688 256 634 323 611 381 630 435 589 512 592 560 627 614 598 688 614 710 662 781 653 838 694 842 752 899 765 928 810 915 858 899 922 829 950 755 947H227C150 947 93 899 99 842 99 822 102 806 106 794Z" fill="url(#floor)" stroke="#7eb4d8" stroke-width="14"/>
+    <path d="M141 797C150 749 192 723 246 723 278 669 339 653 394 672 445 634 509 637 550 669 605 643 669 659 694 701 758 694 800 730 803 778 851 787 874 819 861 854 842 899 787 912 733 909H234C173 909 131 870 141 797Z" fill="#e6f5ff"/>
+    <path d="M150 797C147 838 179 867 227 870H730C771 870 803 854 816 826 816 877 771 902 723 902H230C176 902 138 867 150 797Z" fill="#b7e0fc"/>
+  </g>
+  <g id="spreadsheet-shadow">
+    <path d="M144 432H611L662 483V842H141Z" fill="#6e8d9b" opacity=".35"/>
+  </g>
+  <g id="spreadsheet-document" stroke-linejoin="round">
+    <path d="M128 403H586L634 451V819H125Z" fill="#f8fbfa" stroke="#4d5b5c" stroke-width="16"/>
+    <path d="M586 403V451H634Z" fill="#c1d0d1"/>
+    <path d="M154 438H560V454H154Z" fill="#a6b7b8"/>
+    <path d="M154 477H560V774H154Z" fill="#fff"/>
+    <path d="M154 477H560V499H154Z" fill="#e5ebeb"/>
+  </g>
+  <g id="spreadsheet-cells" fill="#d9e3e5">
+    <path d="M173 525H221V560H173ZM246 525H294V560H246ZM320 525H368V560H320ZM394 525H442V560H394ZM467 525H515V560H467Z"/>
+    <path d="M173 590H221V624H173ZM246 590H294V624H246ZM320 590H368V624H320ZM394 590H442V624H394ZM467 590H515V624H467Z"/>
+    <path d="M173 654H221V688H173ZM246 654H294V688H246ZM320 654H368V688H320ZM394 654H442V688H394ZM467 654H515V688H467Z"/>
+    <path d="M173 718H221V752H173ZM246 718H294V752H246ZM320 718H368V752H320ZM394 718H442V752H394ZM467 718H515V752H467Z"/>
+  </g>
+  <g id="document-bottom-edge">
+    <path d="M154 794H560V813H154Z" fill="#e4e9e9"/>
+    <path d="M154 813H560V822H154Z" fill="#b9cbd1"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker ShowSubset</dc:title>
+    <dc:description>Restrict the list to the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/ShowSubset.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>ShowSubset.png</legacy:originalFile>
+    <legacy:originalPath>Marker/ShowSubset.png</legacy:originalPath>
+    <legacy:logicalName>ShowSubset</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>c67280b75dbca6de0ee57235ac8b5b9d8aa15f40b75f39133a2e528bba1613ef</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:59+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7327</legacy:fidelityIoU>
+    <legacy:fidelityMAE>52.68</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

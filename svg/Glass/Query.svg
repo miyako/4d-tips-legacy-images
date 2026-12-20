@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="192" viewBox="0 0 48 192" data-legacy-theme="Glass" data-legacy-file="Query.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>Glass Query</dc:title>
+        <dc:description>Search the table through a query.</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Query.png</dc:source>
+        <legacy:theme>Glass</legacy:theme>
+        <legacy:originalFile>Query.png</legacy:originalFile>
+        <legacy:originalPath>Glass/Query.png</legacy:originalPath>
+        <legacy:logicalName>Query</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:sourceSha256>a538f50617745fb3940765d13641700061eb3c151b4b4ba0e316e87707866d29</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T12:45:42+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>8588385b626ed4a63ce4712eb7d5faa20a25385eb5831902e34a1e62e3c0ac56</legacy:artworkSha256>
+        <legacy:artworkMaster>Glass/Query#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#777"/>
+      <stop offset=".5" stop-color="#4a4a4a"/>
+      <stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-surface" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#f0f0f0"/>
+      <stop offset=".17" stop-color="#c4c4c4"/>
+      <stop offset=".45" stop-color="#a8a8a8"/>
+      <stop offset=".82" stop-color="#c6c6c6"/>
+      <stop offset="1" stop-color="#dedede"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#a0a0a0"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-left-bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f5f5f5"/>
+      <stop offset="1" stop-color="#aaa"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6cc747"/>
+      <stop offset=".4" stop-color="#43a72d"/>
+      <stop offset=".75" stop-color="#2e7b1e"/>
+      <stop offset="1" stop-color="#28601c"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s0-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a6b0b5"/>
+      <stop offset=".45" stop-color="#8e9da5"/>
+      <stop offset="1" stop-color="#7f909a"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s0-ground-shadow">
+      <stop stop-color="#000" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-cast-shadow">
+    <ellipse cx="512" cy="907" rx="480" ry="96" fill="url(#s0-ground-shadow)"/>
+    <path d="M85 64H939Q992 64 992 128V896Q992 960 928 960H96Q32 960 32 896V128Q32 64 85 64Z" fill="#000" opacity=".12"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-button-frame">
+    <path d="M85 21H939Q1003 21 1003 85V875Q1003 939 939 939H85Q21 939 21 875V85Q21 21 85 21Z" fill="url(#s0-frame)"/>
+    <path d="M96 43H928Q981 43 981 96V864Q981 917 928 917H96Q43 917 43 864V96Q43 43 96 43Z" fill="url(#s0-top-bevel)"/>
+    <path d="M128 85H896Q939 85 939 128V853Q939 896 896 896H128Q85 896 85 853V128Q85 85 128 85Z" fill="url(#s0-surface)"/>
+    <path d="M128 85H896Q939 85 939 128V171H85V128Q85 85 128 85Z" fill="#fff" opacity=".2"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-insertion-rim">
+    <path d="M85 85H128V853Q128 896 171 896H128Q64 896 64 832V128Q64 85 85 85Z" fill="url(#s0-left-bevel)"/>
+    <path d="M896 85H939V832Q939 896 875 896H832Q896 896 896 832Z" fill="#777" opacity=".65"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-magnifier-handle">
+    <path d="M397 525Q416 508 433 525L457 550Q474 567 457 585L282 759Q262 779 243 759L218 734Q201 717 218 700Z" fill="#4b5a43" opacity=".35"/>
+    <path d="M397 512Q414 495 431 512L454 535Q471 553 454 570L279 745Q262 762 243 745L220 721Q203 704 220 687Z" fill="url(#s0-handle)"/>
+    <path d="M224 691 399 516Q410 506 422 516L433 525 245 717Z" fill="#91d66b" opacity=".55"/>
+    <path d="M247 747 452 542Q461 553 450 565L275 742Q260 757 247 747Z" fill="#215920" opacity=".65"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-magnifier-lens">
+    <circle cx="589" cy="384" r="213" fill="#6d7478" opacity=".4"/>
+    <circle cx="587" cy="378" r="203" fill="#f9fafb"/>
+    <circle cx="587" cy="378" r="173" fill="#7d878d"/>
+    <circle cx="587" cy="382" r="158" fill="url(#s0-glass)"/>
+    <path d="M437 384Q437 228 587 228 687 228 736 314 676 237 587 237 461 237 437 384Z" fill="#c2cbd0" opacity=".5"/>
+    <path d="M469 503Q589 608 710 493 655 561 587 561 514 561 469 503Z" fill="#657984" opacity=".3"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7297a7"/>
+      <stop offset=".5" stop-color="#517f8f"/>
+      <stop offset="1" stop-color="#7297a7"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-surface" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#cad7e6"/>
+      <stop offset=".17" stop-color="#aac0cf"/>
+      <stop offset=".45" stop-color="#95b1c0"/>
+      <stop offset=".82" stop-color="#abc1d0"/>
+      <stop offset="1" stop-color="#bdcedd"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d1ddeb"/>
+      <stop offset="1" stop-color="#8fadbc"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-left-bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#cddae9"/>
+      <stop offset="1" stop-color="#97b2c1"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#719d3f"/>
+      <stop offset=".4" stop-color="#558b39"/>
+      <stop offset=".75" stop-color="#437c42"/>
+      <stop offset="1" stop-color="#3d764f"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#95b3ce"/>
+      <stop offset=".45" stop-color="#84a8c9"/>
+      <stop offset="1" stop-color="#79a1c6"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s1-ground-shadow">
+      <stop stop-color="#1b5868" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#1b5868" stop-opacity="0"/>
+    </radialGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-press-offset" transform="translate(-0.046875 -0.046875)">
+    <g id="s1-cast-shadow">
+      <ellipse cx="512" cy="907" rx="480" ry="96" fill="url(#s1-ground-shadow)"/>
+      <path d="M85 64H939Q992 64 992 128V896Q992 960 928 960H96Q32 960 32 896V128Q32 64 85 64Z" fill="#1b5868" opacity=".12"/>
+    </g>
+    <g id="s1-button-frame">
+      <path d="M85 21H939Q1003 21 1003 85V875Q1003 939 939 939H85Q21 939 21 875V85Q21 21 85 21Z" fill="url(#s1-frame)"/>
+      <path d="M96 43H928Q981 43 981 96V864Q981 917 928 917H96Q43 917 43 864V96Q43 43 96 43Z" fill="url(#s1-top-bevel)"/>
+      <path d="M128 85H896Q939 85 939 128V853Q939 896 896 896H128Q85 896 85 853V128Q85 85 128 85Z" fill="url(#s1-surface)"/>
+      <path d="M128 85H896Q939 85 939 128V171H85V128Q85 85 128 85Z" fill="#d5dfee" opacity=".2"/>
+    </g>
+    <g id="s1-insertion-rim">
+      <path d="M85 85H128V853Q128 896 171 896H128Q64 896 64 832V128Q64 85 85 85Z" fill="url(#s1-left-bevel)"/>
+      <path d="M896 85H939V832Q939 896 875 896H832Q896 896 896 832Z" fill="#7297a7" opacity=".65"/>
+    </g>
+    <g id="s1-magnifier-handle">
+      <path d="M397 525Q416 508 433 525L457 550Q474 567 457 585L282 759Q262 779 243 759L218 734Q201 717 218 700Z" fill="#53827d" opacity=".35"/>
+      <path d="M397 512Q414 495 431 512L454 535Q471 553 454 570L279 745Q262 762 243 745L220 721Q203 704 220 687Z" fill="url(#s1-handle)"/>
+      <path d="M224 691 399 516Q410 506 422 516L433 525 245 717Z" fill="#8aad5d" opacity=".55"/>
+      <path d="M247 747 452 542Q461 553 450 565L275 742Q260 757 247 747Z" fill="#38735a" opacity=".65"/>
+    </g>
+    <g id="s1-magnifier-lens">
+      <circle cx="589" cy="384" r="213" fill="#6b94ac" opacity=".4"/>
+      <circle cx="587" cy="378" r="203" fill="#d0dced"/>
+      <circle cx="587" cy="378" r="173" fill="#779eba"/>
+      <circle cx="587" cy="382" r="158" fill="url(#s1-glass)"/>
+      <path d="M437 384Q437 228 587 228 687 228 736 314 676 237 587 237 461 237 437 384Z" fill="#a9c2dc" opacity=".5"/>
+      <path d="M469 503Q589 608 710 493 655 561 587 561 514 561 469 503Z" fill="#6794bc" opacity=".3"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7297a7"/>
+      <stop offset=".5" stop-color="#517f8f"/>
+      <stop offset="1" stop-color="#7297a7"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-surface" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#cad7e6"/>
+      <stop offset=".17" stop-color="#aac0cf"/>
+      <stop offset=".45" stop-color="#95b1c0"/>
+      <stop offset=".82" stop-color="#abc1d0"/>
+      <stop offset="1" stop-color="#bdcedd"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d1ddeb"/>
+      <stop offset="1" stop-color="#8fadbc"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-left-bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#cddae9"/>
+      <stop offset="1" stop-color="#97b2c1"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#719d3f"/>
+      <stop offset=".4" stop-color="#558b39"/>
+      <stop offset=".75" stop-color="#437c42"/>
+      <stop offset="1" stop-color="#3d764f"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#95b3ce"/>
+      <stop offset=".45" stop-color="#84a8c9"/>
+      <stop offset="1" stop-color="#79a1c6"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s2-ground-shadow">
+      <stop stop-color="#1b5868" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#1b5868" stop-opacity="0"/>
+    </radialGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-press-offset" transform="translate(-0.046875 -0.046875)">
+    <g id="s2-cast-shadow">
+      <ellipse cx="512" cy="907" rx="480" ry="96" fill="url(#s2-ground-shadow)"/>
+      <path d="M85 64H939Q992 64 992 128V896Q992 960 928 960H96Q32 960 32 896V128Q32 64 85 64Z" fill="#1b5868" opacity=".12"/>
+    </g>
+    <g id="s2-button-frame">
+      <path d="M85 21H939Q1003 21 1003 85V875Q1003 939 939 939H85Q21 939 21 875V85Q21 21 85 21Z" fill="url(#s2-frame)"/>
+      <path d="M96 43H928Q981 43 981 96V864Q981 917 928 917H96Q43 917 43 864V96Q43 43 96 43Z" fill="url(#s2-top-bevel)"/>
+      <path d="M128 85H896Q939 85 939 128V853Q939 896 896 896H128Q85 896 85 853V128Q85 85 128 85Z" fill="url(#s2-surface)"/>
+      <path d="M128 85H896Q939 85 939 128V171H85V128Q85 85 128 85Z" fill="#d5dfee" opacity=".2"/>
+    </g>
+    <g id="s2-insertion-rim">
+      <path d="M85 85H128V853Q128 896 171 896H128Q64 896 64 832V128Q64 85 85 85Z" fill="url(#s2-left-bevel)"/>
+      <path d="M896 85H939V832Q939 896 875 896H832Q896 896 896 832Z" fill="#7297a7" opacity=".65"/>
+    </g>
+    <g id="s2-magnifier-handle">
+      <path d="M397 525Q416 508 433 525L457 550Q474 567 457 585L282 759Q262 779 243 759L218 734Q201 717 218 700Z" fill="#53827d" opacity=".35"/>
+      <path d="M397 512Q414 495 431 512L454 535Q471 553 454 570L279 745Q262 762 243 745L220 721Q203 704 220 687Z" fill="url(#s2-handle)"/>
+      <path d="M224 691 399 516Q410 506 422 516L433 525 245 717Z" fill="#8aad5d" opacity=".55"/>
+      <path d="M247 747 452 542Q461 553 450 565L275 742Q260 757 247 747Z" fill="#38735a" opacity=".65"/>
+    </g>
+    <g id="s2-magnifier-lens">
+      <circle cx="589" cy="384" r="213" fill="#6b94ac" opacity=".4"/>
+      <circle cx="587" cy="378" r="203" fill="#d0dced"/>
+      <circle cx="587" cy="378" r="173" fill="#779eba"/>
+      <circle cx="587" cy="382" r="158" fill="url(#s2-glass)"/>
+      <path d="M437 384Q437 228 587 228 687 228 736 314 676 237 587 237 461 237 437 384Z" fill="#a9c2dc" opacity=".5"/>
+      <path d="M469 503Q589 608 710 493 655 561 587 561 514 561 469 503Z" fill="#6794bc" opacity=".3"/>
+    </g>
+  </g>
+  </g>
+  <g id="state-03-disabled" transform="translate(0 144) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#797d7f"/>
+      <stop offset=".5" stop-color="#5d6367"/>
+      <stop offset="1" stop-color="#797d7f"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-surface" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#c4c3c2"/>
+      <stop offset=".17" stop-color="#a9a9aa"/>
+      <stop offset=".45" stop-color="#97999a"/>
+      <stop offset=".82" stop-color="#aaabab"/>
+      <stop offset="1" stop-color="#b9b8b8"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-top-bevel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#cac9c7"/>
+      <stop offset="1" stop-color="#929596"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-left-bevel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#c7c6c5"/>
+      <stop offset="1" stop-color="#999a9b"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-handle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#aa9974"/>
+      <stop offset=".4" stop-color="#988565"/>
+      <stop offset=".75" stop-color="#7d7059"/>
+      <stop offset="1" stop-color="#6b6555"/>
+    </linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="s3-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9f9da0"/>
+      <stop offset=".45" stop-color="#949197"/>
+      <stop offset="1" stop-color="#8d8a90"/>
+    </linearGradient>
+    <radialGradient xmlns="http://www.w3.org/2000/svg" id="s3-ground-shadow">
+      <stop stop-color="#2f383e" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2f383e" stop-opacity="0"/>
+    </radialGradient>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-press-offset" transform="translate(-0.046875 -0.046875)">
+    <g id="s3-cast-shadow">
+      <ellipse cx="512" cy="907" rx="480" ry="96" fill="url(#s3-ground-shadow)"/>
+      <path d="M85 64H939Q992 64 992 128V896Q992 960 928 960H96Q32 960 32 896V128Q32 64 85 64Z" fill="#2f383e" opacity=".12"/>
+    </g>
+    <g id="s3-button-frame">
+      <path d="M85 21H939Q1003 21 1003 85V875Q1003 939 939 939H85Q21 939 21 875V85Q21 21 85 21Z" fill="url(#s3-frame)"/>
+      <path d="M96 43H928Q981 43 981 96V864Q981 917 928 917H96Q43 917 43 864V96Q43 43 96 43Z" fill="url(#s3-top-bevel)"/>
+      <path d="M128 85H896Q939 85 939 128V853Q939 896 896 896H128Q85 896 85 853V128Q85 85 128 85Z" fill="url(#s3-surface)"/>
+      <path d="M128 85H896Q939 85 939 128V171H85V128Q85 85 128 85Z" fill="#cdccca" opacity=".2"/>
+    </g>
+    <g id="s3-insertion-rim">
+      <path d="M85 85H128V853Q128 896 171 896H128Q64 896 64 832V128Q64 85 85 85Z" fill="url(#s3-left-bevel)"/>
+      <path d="M896 85H939V832Q939 896 875 896H832Q896 896 896 832Z" fill="#797d7f" opacity=".65"/>
+    </g>
+    <g id="s3-magnifier-handle">
+      <path d="M397 525Q416 508 433 525L457 550Q474 567 457 585L282 759Q262 779 243 759L218 734Q201 717 218 700Z" fill="#666966" opacity=".35"/>
+      <path d="M397 512Q414 495 431 512L454 535Q471 553 454 570L279 745Q262 762 243 745L220 721Q203 704 220 687Z" fill="url(#s3-handle)"/>
+      <path d="M224 691 399 516Q410 506 422 516L433 525 245 717Z" fill="#b2a586" opacity=".55"/>
+      <path d="M247 747 452 542Q461 553 450 565L275 742Q260 757 247 747Z" fill="#686156" opacity=".65"/>
+    </g>
+    <g id="s3-magnifier-lens">
+      <circle cx="589" cy="384" r="213" fill="#797a7f" opacity=".4"/>
+      <circle cx="587" cy="378" r="203" fill="#cbc9c8"/>
+      <circle cx="587" cy="378" r="173" fill="#85858a"/>
+      <circle cx="587" cy="382" r="158" fill="url(#s3-glass)"/>
+      <path d="M437 384Q437 228 587 228 687 228 736 314 676 237 587 237 461 237 437 384Z" fill="#afadaf" opacity=".5"/>
+      <path d="M469 503Q589 608 710 493 655 561 587 561 514 561 469 503Z" fill="#7f7c84" opacity=".3"/>
+    </g>
+  </g>
+  </g>
+</svg>

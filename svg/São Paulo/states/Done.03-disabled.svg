@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4f5752"/>
+      <stop offset=".48" stop-color="#434b46"/>
+      <stop offset="1" stop-color="#404140"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#414241"/>
+      <stop offset=".5" stop-color="#4c5350"/>
+      <stop offset="1" stop-color="#414546"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#727267"/>
+      <stop offset="1" stop-color="#646566"/>
+    </linearGradient>
+    <linearGradient id="check" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#777384"/>
+      <stop offset=".55" stop-color="#706c91"/>
+      <stop offset="1" stop-color="#65608e"/>
+    </linearGradient>
+  </defs>
+  <g id="book-outline">
+    <path d="M320 76 905 273 960 329 937 963 870 1018 384 794 128 589 154 282 256 323 256 154 320 179Z" fill="#433f41" stroke="#453c40" stroke-linejoin="round" stroke-width="20"/>
+  </g>
+  <g id="back-cover">
+    <path d="M343 102 896 282 934 333 911 947 870 988 410 768 166 573 174 312 282 361 282 189 343 210Z" fill="url(#cover)"/>
+    <path d="M896 282 934 333 911 947 870 988 881 358Z" fill="#413f40"/>
+    <path d="M361 128 881 297 896 333 358 166Z" fill="#575c58"/>
+    <path d="M896 358 911 358 893 922 876 937Z" fill="#4f5553"/>
+    <path d="M896 384 905 384 896 896 886 911Z" fill="#626365" opacity=".6"/>
+  </g>
+  <g id="page-block">
+    <path d="M317 192 868 364 860 886 794 934 287 689 284 358 317 374Z" fill="url(#paper)" stroke="#444648" stroke-width="13"/>
+    <path d="M338 223 845 384 835 855 799 881 320 666Z" fill="#6f6e69"/>
+    <path d="M358 241 371 246 366 660 353 653Z" fill="#76746f"/>
+    <path d="M783 364 804 371 796 896 778 886Z" fill="#57595d"/>
+    <path d="M819 381 829 384 822 865 812 873Z" fill="#767471"/>
+    <path d="M292 666 794 919 858 878 858 896 796 940 292 681Z" fill="#55585d"/>
+    <path d="M384 701 773 891 773 901 384 712Z" fill="#72716f"/>
+  </g>
+  <g id="front-cover">
+    <path d="M174 323 297 374 292 676 768 919 794 963 404 783 161 589Z" fill="url(#cover)" stroke="#424245" stroke-width="13"/>
+    <path d="M189 346 271 384 269 620 189 566Z" fill="#4c5353"/>
+    <path d="M195 366 210 371 205 553 192 543Z" fill="#5d605f"/>
+    <path d="M282 691 753 927 753 940 279 701Z" fill="#5c5f5c"/>
+    <path d="M164 573 404 771 783 960 768 973 394 788 156 589Z" fill="#413e40"/>
+  </g>
+  <g id="binding">
+    <path d="M256 154 317 177 317 369 282 358 279 486 241 466Z" fill="url(#spine)" stroke="#434245" stroke-width="13"/>
+    <path d="M269 179 287 187 287 335 269 328Z" fill="#666667"/>
+    <path d="M241 361 276 379 271 435 236 417Z" fill="#6e6c75"/>
+    <path d="M241 384 266 397 264 410 241 399Z" fill="#56565f"/>
+  </g>
+  <g id="cover-label">
+    <path d="M394 279 742 397 740 509 389 389Z" fill="#73726b" stroke="#666669" stroke-width="8"/>
+    <path d="M410 300 428 305 428 384 410 379Z" fill="#595961"/>
+    <path d="M445 317 456 320 456 397 445 394ZM471 325 481 328 481 404 471 402ZM497 333 507 335 507 412 497 410ZM522 343 532 346 532 422 522 420ZM548 351 558 353 558 430 548 428ZM573 358 584 361 584 438 573 435ZM599 369 609 371 609 448 599 445ZM625 376 635 379 635 456 625 453ZM650 384 660 387 660 463 650 461ZM676 392 686 394 686 471 676 468Z" fill="#53535a"/>
+    <path d="M701 404 719 410 719 425 701 420ZM701 435 719 440 719 456 701 451Z" fill="#5d5d62"/>
+  </g>
+  <g id="check-mark">
+    <path d="M87 538 154 497 225 707 374 553 451 589 230 896 154 896Z" fill="#433c44" stroke="#433b42" stroke-linejoin="round" stroke-width="15"/>
+    <path d="M102 543 151 515 220 748 374 573 425 596 218 870 164 870Z" fill="url(#check)" stroke="#747088" stroke-linejoin="round" stroke-width="10"/>
+    <path d="M118 550 143 535 205 783 184 804Z" fill="#78757e" opacity=".8"/>
+    <path d="M212 819 384 596 404 602 218 850 182 850 174 824Z" fill="#696591"/>
+    <path d="M108 550 123 540 182 809 169 822Z" fill="#666188"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo Done [disabled state 4/4]</dc:title>
+    <dc:description>Confirm the data entry and store the record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/Done.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>Done.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/Done.png</legacy:originalPath>
+    <legacy:logicalName>Done</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,32x32</legacy:cell>
+    <legacy:sourceSha256>2f8d6e31adb3a1a342e40b88ec0274919daff9810689de0fadc3e669833ca286</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T11:59:12+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>São Paulo/Done#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3195,-0.0873,-0.017,65.7963;0.0817,0.1696,0.0311,49.0436;0.3547,0.6963,-0.9249,61.1485</legacy:colourMatrix>
+    <legacy:geometrySha256>276a33abfd50765941b5c2140027e69770778f98b9aebf1f0d1d5f8ad934f1d5</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8331</legacy:fidelityIoU>
+    <legacy:fidelityMAE>40.1</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

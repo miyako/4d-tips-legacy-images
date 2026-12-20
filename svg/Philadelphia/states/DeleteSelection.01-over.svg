@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a1b9c9"/>
+      <stop offset=".42" stop-color="#94b0c1"/>
+      <stop offset="1" stop-color="#58859e"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2=".12">
+      <stop offset="0" stop-color="#105d84"/>
+      <stop offset=".3" stop-color="#2085b2"/>
+      <stop offset=".58" stop-color="#3e93b7"/>
+      <stop offset="1" stop-color="#0b597e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".45" cy=".3" r=".72">
+      <stop offset="0" stop-color="#6dadc6" stop-opacity=".75"/>
+      <stop offset=".55" stop-color="#3893ba" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#0b597c" stop-opacity=".6"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6c8290"/>
+      <stop offset=".18" stop-color="#9bb2c0"/>
+      <stop offset=".5" stop-color="#8aa0ad"/>
+      <stop offset=".82" stop-color="#6e838f"/>
+      <stop offset="1" stop-color="#445764"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <path fill="#a1b9c9" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="bucket-rim">
+    <path d="M51 205C51 108 250 41 512 41S973 108 973 205L928 346C879 410 721 442 512 442S145 410 96 346Z" fill="url(#rim)" stroke="#101114" stroke-linejoin="round" stroke-width="32"/>
+    <path d="M90 193C131 122 297 84 512 84S896 125 934 193C879 260 708 301 512 301S148 262 90 193Z" fill="#8aa7b6" stroke="#445965" stroke-width="17"/>
+    <path d="M131 195C215 145 355 119 512 119S806 148 890 196C819 241 678 269 512 269S212 241 131 195Z" fill="#9ab3c2" stroke="#6a8493" stroke-width="17"/>
+  </g>
+  <g id="bucket-body">
+    <path d="M73 276C177 355 335 384 512 384S847 355 951 276L847 966C695 1007 314 1007 169 966Z" fill="url(#body)" stroke="#101317" stroke-linejoin="round" stroke-width="32"/>
+    <path d="M102 314C230 396 358 410 512 410S794 390 922 314L819 948C655 986 369 986 205 948Z" fill="url(#glow)"/>
+    <path d="M145 410 233 943C239 951 250 957 265 960L196 410Z" fill="#79aec3" opacity=".35"/>
+    <path d="M870 410 788 960 819 951 905 393Z" fill="#093d56" opacity=".35"/>
+  </g>
+  <g id="metal-lid">
+    <path d="M196 0H768L742 323C660 353 343 353 218 320Z" fill="url(#metal)" stroke="#121417" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M230 20H737L730 58C599 82 375 79 239 55Z" fill="#9db5c3" stroke="#7f96a3" stroke-width="15"/>
+    <path d="M247 99 268 300C369 323 596 326 700 300L717 102C596 119 375 116 247 99Z" fill="url(#metal)"/>
+    <path d="M230 67 253 305C256 314 266 320 282 324L259 73Z" fill="#a1b9c9" opacity=".7"/>
+    <path d="M239 323C358 358 614 361 730 326" fill="none" stroke="#97b4c5" stroke-linecap="round" stroke-width="15"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia DeleteSelection [over state 2/4]</dc:title>
+    <dc:description>Delete the selected record(s).</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/DeleteSelection.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>DeleteSelection.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/DeleteSelection.png</legacy:originalPath>
+    <legacy:logicalName>DeleteSelection</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,32,32x32</legacy:cell>
+    <legacy:sourceSha256>b096dffa1a236f6f273fb2c45efa1b2f26fd2b46f8612650d1985cde2eac22fc</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:07:23+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/DeleteSelection#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.5644,0.0407,0.0079,5.024;-0.0164,0.7625,-0.0063,-3.8502;-0.0124,-0.0244,0.848,-6.2977</legacy:colourMatrix>
+    <legacy:geometrySha256>465f8399606fa6fbc4ea0bdc0212a70621bcc57a7da56ff0da0e5215c545b6dd</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.7513</legacy:fidelityIoU>
+    <legacy:fidelityMAE>63.48</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

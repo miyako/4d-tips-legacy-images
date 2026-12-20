@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="globe-light" x1="256" y1="256" x2="704" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffef6"/>
+      <stop offset="1" stop-color="#dce6ed"/>
+    </linearGradient>
+    <linearGradient id="globe-water" x1="320" y1="448" x2="544" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7cb8e3"/>
+      <stop offset="1" stop-color="#e0eef7"/>
+    </linearGradient>
+  </defs>
+  <g id="orbital-track">
+    <path d="M256 144C141 96 96 192 160 304 192 352 224 384 272 416L291 390C246 358 211 320 186 275 147 198 166 147 250 173Z" fill="#111"/>
+    <path d="M800 237C864 384 803 592 666 726 515 874 291 902 170 810 99 758 93 682 144 611L166 627C125 688 131 746 189 790 304 874 506 848 650 704 774 576 832 384 774 253Z" fill="#151515"/>
+  </g>
+  <g id="globe">
+    <path d="M800 512A320 320 0 1 1 160 512 320 320 0 1 1 800 512Z" fill="url(#globe-light)" stroke="#111" stroke-width="35"/>
+    <g id="continents" fill="#111">
+      <path d="M282 291 346 250 416 237 451 259 496 253 534 275 579 282 608 323 582 358 541 368 515 406 461 410 438 448 467 480 518 496 541 531 496 547 461 525 432 493 384 486 365 445 320 438 291 400 250 384 240 342Z"/>
+      <path d="M237 461 278 474 294 512 339 525 355 563 406 579 432 621 413 656 365 662 346 698 298 707 256 662 237 598 214 554Z"/>
+      <path d="M592 621 637 608 669 627 710 624 739 666 704 710 662 723 637 765 586 778 554 736 560 694 538 669Z"/>
+      <path d="M749 333 778 381 787 445 758 470 723 458 704 419 720 390 707 358Z"/>
+    </g>
+    <path d="M774 512A262 262 0 1 1 250 512 262 262 0 1 1 774 512Z" fill="url(#globe-light)" stroke="#111" stroke-width="32"/>
+  </g>
+  <g id="surface-water">
+    <path d="M291 570C326 627 371 662 435 685L512 765C422 787 333 758 282 691 259 659 250 618 253 582Z" fill="url(#globe-water)"/>
+    <path d="M333 646C384 694 454 720 522 717L538 739C461 752 387 723 333 672Z" fill="#111"/>
+  </g>
+  <g id="surface-highlight">
+    <path d="M269 394C307 320 381 278 461 275L493 288C397 288 326 326 269 394Z" fill="#fff" opacity=".75"/>
+  </g>
+  <g id="orbit-markers" fill="#fff" stroke="#111" stroke-width="26">
+    <circle cx="221" cy="122" r="19"/>
+    <circle cx="838" cy="211" r="19"/>
+    <circle cx="131" cy="854" r="19"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker Graph</dc:title>
+    <dc:description>Display a graph of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/Graph.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>Graph.png</legacy:originalFile>
+    <legacy:originalPath>Marker/Graph.png</legacy:originalPath>
+    <legacy:logicalName>Graph</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>f16ef9a23c649f5702627488a7b4f5888d67471dcfc6e6d07ed54bb477b822e8</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:55:42+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8293</legacy:fidelityIoU>
+    <legacy:fidelityMAE>52.07</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

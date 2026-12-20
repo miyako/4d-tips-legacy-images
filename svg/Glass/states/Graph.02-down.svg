@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7b96a6"/>
+      <stop offset=".48" stop-color="#62818f"/>
+      <stop offset="1" stop-color="#7c97a6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b2c5d7"/>
+      <stop offset=".46" stop-color="#a1b7c8"/>
+      <stop offset="1" stop-color="#acbfd1"/>
+    </linearGradient>
+    <linearGradient id="chart-line" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9c5a88"/>
+      <stop offset=".48" stop-color="#864b79"/>
+      <stop offset="1" stop-color="#784774"/>
+    </linearGradient>
+    <linearGradient id="axis-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#94b1c6"/>
+      <stop offset="1" stop-color="#789baf"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0 -0.046875)">
+    <g id="shadow">
+      <path d="M149 21H875Q1003 21 1003 149V853Q1003 981 875 981H149Q21 981 21 853V149Q21 21 149 21Z" fill="#325563" opacity=".1"/>
+      <path d="M149 43H875Q981 43 981 149V853Q981 960 875 960H149Q43 960 43 853V149Q43 43 149 43Z" fill="#325563" opacity=".22"/>
+    </g>
+    <g id="instrument-frame">
+      <path d="M149 21H875Q981 21 981 128V853Q981 939 875 939H149Q43 939 43 853V128Q43 21 149 21Z" fill="url(#frame)"/>
+      <path d="M149 53H875Q949 53 949 128V832Q949 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#577886"/>
+      <path d="M149 75H875Q928 75 928 128V832Q928 885 875 885H149Q96 885 96 832V128Q96 75 149 75Z" fill="url(#panel)"/>
+    </g>
+    <g id="frame-highlight">
+      <path d="M149 53H875Q939 53 949 117H928Q917 85 875 85H149Q107 85 107 128V832Q107 875 149 875H875Q917 875 928 832V853Q928 907 875 907H149Q75 907 75 832V128Q75 53 149 53Z" fill="#cedcf2" opacity=".42"/>
+    </g>
+    <g id="chart-shadows" fill="#5d7e8c" opacity=".28">
+      <path d="M213 459H256L352 597 459 491 565 533 661 224 789 576 747 587 661 320 576 587 469 544 352 661 235 512H213Z"/>
+      <path d="M277 224H299V747H747V768H277Z"/>
+    </g>
+    <g id="chart-line">
+      <path d="M213 448H256L352 576 459 469 565 512 661 203 789 555 747 565 661 277 576 544 469 501 352 619 235 480H213Z" fill="url(#chart-line)"/>
+    </g>
+    <g id="vertical-axis">
+      <path d="M277 213H299V725H747V747H277Z" fill="url(#axis-fill)"/>
+      <path d="M245 235 288 171 331 235Z" fill="#739db7"/>
+      <path d="M256 224 288 181 320 224Z" fill="#91b2cb"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass Graph [down state 3/4]</dc:title>
+    <dc:description>Display a graph of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/Graph.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>Graph.png</legacy:originalFile>
+    <legacy:originalPath>Glass/Graph.png</legacy:originalPath>
+    <legacy:logicalName>Graph</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>f4a27d2af4fb5a9c0cd4a5fd814c285d946d5d2a7562e00da71bf0ef602ad4f4</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:41:51+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Glass/Graph#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3721,0.2026,0.0393,49.6841;-0.2199,0.8305,-0.0838,85.2675;0.0194,0.0381,0.5018,99.378</legacy:colourMatrix>
+    <legacy:geometrySha256>9c38f0db36eee8813b721b1568620beb88d3da26e98e7f483221c00bfadfaa2f</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.9337</legacy:fidelityIoU>
+    <legacy:fidelityMAE>33.7</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

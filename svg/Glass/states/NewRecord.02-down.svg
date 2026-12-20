@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9db1c4"/>
+      <stop offset=".48" stop-color="#7d90a5"/>
+      <stop offset="1" stop-color="#b3c9da"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#899db1"/>
+      <stop offset=".35" stop-color="#a5b9cc"/>
+      <stop offset=".7" stop-color="#b4cadb"/>
+      <stop offset="1" stop-color="#9bb0c3"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#c6ddee"/>
+      <stop offset="1" stop-color="#b4cee3"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#c7deed"/>
+      <stop offset=".55" stop-color="#bad0e0"/>
+      <stop offset="1" stop-color="#90a4b8"/>
+    </linearGradient>
+    <radialGradient id="paper-shadow">
+      <stop stop-color="#4a5b75" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#4a5b75" stop-opacity="0"/>
+    </radialGradient>
+    <path id="text-rule" d="M352 0H608" fill="none" stroke="#8da8c3" stroke-width="16" stroke-linecap="round"/>
+  </defs>
+  <g id="button-frame">
+    <path d="M171 21H853C926 21 981 77 981 149V832C981 905 926 960 853 960H171C98 960 43 905 43 832V149C43 77 98 21 171 21Z" fill="url(#frame)" stroke="#677991" stroke-width="30"/>
+    <path d="M171 64H853C900 64 939 102 939 149V832C939 879 900 917 853 917H171C124 917 85 879 85 832V149C85 102 124 64 171 64Z" fill="url(#panel)" stroke="#bcd2e2" stroke-width="21"/>
+    <path d="M171 107H853C879 107 896 124 896 149V192H128V149C128 124 145 107 171 107Z" fill="#c7deed" opacity=".13"/>
+    <path d="M64 832C64 883 102 926 171 926H853C922 926 960 883 960 832V853C960 905 917 939 853 939H171C107 939 64 905 64 853Z" fill="#c0d6e6" opacity=".65"/>
+  </g>
+  <g id="document-shadow">
+    <path d="M267 320H619C704 320 747 363 747 448V789C747 853 708 896 640 896H260C201 896 171 853 171 789V448C171 363 201 320 267 320Z" fill="url(#paper-shadow)"/>
+  </g>
+  <g id="document">
+    <path d="M363 277H619C657 277 683 303 683 341V789C683 806 674 811 657 811H256C239 811 235 802 235 789V448C235 431 243 420 262 410Z" fill="url(#paper)" stroke="#809ab8" stroke-width="21" stroke-linejoin="round"/>
+    <path d="M363 299H619C642 299 661 316 661 341V384H284Z" fill="#c7deed" opacity=".75"/>
+    <path d="M256 789V448C256 433 265 425 282 425H657" fill="none" stroke="#c7deed" stroke-width="15" opacity=".85"/>
+  </g>
+  <g id="document-lines">
+    <use href="#text-rule" transform="translate(0 457)"/>
+    <use href="#text-rule" transform="translate(0 508)"/>
+    <use href="#text-rule" transform="translate(0 559)"/>
+    <use href="#text-rule" transform="translate(0 610)"/>
+    <use href="#text-rule" transform="translate(0 661)"/>
+    <use href="#text-rule" transform="translate(0 713)"/>
+  </g>
+  <g id="add-badge">
+    <path d="M832 277A128 128 0 1 1 576 277 128 128 0 1 1 832 277Z" fill="#5f7189" opacity=".3" transform="translate(0 17)"/>
+    <path d="M832 267A128 128 0 1 1 576 267 128 128 0 1 1 832 267Z" fill="url(#badge)" stroke="#6a7d94" stroke-width="21"/>
+    <path d="M619 277C619 222 655 192 704 192 749 192 783 220 794 256" fill="none" stroke="#c7deed" stroke-width="17" stroke-linecap="round" opacity=".8"/>
+  </g>
+  <g id="plus-symbol" fill="#697b92">
+    <path d="M695 226H721V267H762V294H721V335H695V294H653V267H695Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Glass NewRecord [down state 3/4]</dc:title>
+    <dc:description>Create a new record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Glass/NewRecord.png</dc:source>
+    <legacy:theme>Glass</legacy:theme>
+    <legacy:originalFile>NewRecord.png</legacy:originalFile>
+    <legacy:originalPath>Glass/NewRecord.png</legacy:originalPath>
+    <legacy:logicalName>NewRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,96,48x48</legacy:cell>
+    <legacy:sourceSha256>469dcf36f6152f5eaaf9547cd0f5a7407225f8a91597c825e1bb2789a0df960b</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:43:36+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Glass/NewRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>-0.025,0.5344,0.1038,43.1294;-0.4654,1.2843,-0.1774,58.487;-0.0495,-0.0972,0.7381,86.6271</legacy:colourMatrix>
+    <legacy:geometrySha256>73a8f12b002257e5801eae27af24099b6b1f207133512953120bae11a207212c</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.9685</legacy:fidelityIoU>
+    <legacy:fidelityMAE>31.17</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

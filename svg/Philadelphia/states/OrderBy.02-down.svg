@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="panel-fill" x1="160" y1="160" x2="832" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#717a96"/>
+      <stop offset=".5" stop-color="#525c7b"/>
+      <stop offset="1" stop-color="#414b63"/>
+    </linearGradient>
+    <linearGradient id="arrow-fill" x1="512" y1="224" x2="512" y2="864" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c5c7c3"/>
+      <stop offset="1" stop-color="#b8bbba"/>
+    </linearGradient>
+  </defs>
+  <g id="button-body" stroke="#272d2e" stroke-linejoin="round">
+    <path d="M96 83 688 22 870 224 832 928 134 992Z" fill="url(#panel-fill)" stroke-width="38"/>
+    <path d="M134 102 678 48 832 224 806 902 157 960Z" fill="none" stroke="#8b92a4" stroke-width="19"/>
+  </g>
+  <g id="button-edge-details">
+    <path d="M688 22 682 141 774 224 870 224Z" fill="#a8acb1" stroke="#272d2e" stroke-linejoin="round" stroke-width="24"/>
+    <path d="M160 966 816 902" fill="none" stroke="#333a47" stroke-width="22"/>
+    <path d="M205 179 643 144 701 227 243 259Z" fill="#81889e" opacity=".32"/>
+  </g>
+  <g id="refresh-shadow" fill="#313948" opacity=".35">
+    <path d="M454 307C326 317 237 426 237 563 237 701 323 810 454 822L454 704C387 694 339 634 339 563 339 486 387 426 454 416Z"/>
+    <path d="M714 323C854 346 947 464 947 602 947 707 890 800 797 851L781 736C826 710 851 659 851 602 851 525 800 464 723 448Z"/>
+  </g>
+  <g id="refresh-arrows" fill="url(#arrow-fill)" stroke="#3e4449" stroke-linejoin="round" stroke-width="22">
+    <path d="M448 288C323 301 237 410 237 544 237 685 320 790 448 806L448 685C384 675 336 618 336 544 336 467 384 406 448 397Z"/>
+    <path d="M704 307C845 330 938 448 938 586 938 691 880 784 787 835L771 723C816 698 842 646 842 586 842 509 794 448 717 432Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia OrderBy [down state 3/4]</dc:title>
+    <dc:description>Sort the records of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/OrderBy.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>OrderBy.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/OrderBy.png</legacy:originalPath>
+    <legacy:logicalName>OrderBy</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,64,32x32</legacy:cell>
+    <legacy:sourceSha256>57c74d058bc5eb62292fbcf235a0e529f34096b867e32ecddf1b8a3cee6adcf7</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:11:12+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/OrderBy#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.3429,0.2674,0.0519,28.1631;0.3205,0.2063,0.1222,33.8068;0.1317,0.2586,0.2353,34.9859</legacy:colourMatrix>
+    <legacy:geometrySha256>cd1284bab1f319bc62ffad39234b7dc00afea3ec97ff33e697a3bd5a88479a81</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8633</legacy:fidelityIoU>
+    <legacy:fidelityMAE>52.95</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

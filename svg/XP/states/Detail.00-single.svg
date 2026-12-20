@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#fff" d="M0 207H1024V817H0Z"/>
+  </g>
+  <g id="horizontal-stripe">
+    <path fill="#e5e5d5" d="M0 507H1024V512H0Z"/>
+    <path fill="#f0efd5" d="M0 512H1024V517H0Z"/>
+    <path fill="#d6d5c4" d="M0 517H1024V517H0Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Detail</dc:title>
+    <dc:description>Separator rule used by detail forms.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Detail.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Detail.png</legacy:originalFile>
+    <legacy:originalPath>XP/Detail.png</legacy:originalPath>
+    <legacy:logicalName>Detail</legacy:logicalName>
+    <legacy:kind>chrome</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,640x4</legacy:cell>
+    <legacy:sourceSha256>a1a57edb3bace7b131bce1c59b375ef1dc5bc2d3b6ca182bd0f27b1c429b9f1e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T11:56:47+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.013</legacy:fidelityIoU>
+    <legacy:fidelityMAE>0.62</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

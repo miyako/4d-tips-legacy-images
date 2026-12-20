@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="top-light" x1="192" y1="320" x2="800" y2="576" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#576785"/>
+      <stop offset="1" stop-color="#4e5980"/>
+    </linearGradient>
+    <linearGradient id="side-shade" x1="96" y1="544" x2="928" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#515d80"/>
+      <stop offset=".48" stop-color="#485471"/>
+      <stop offset="1" stop-color="#363f53"/>
+    </linearGradient>
+    <linearGradient id="inset-light" x1="256" y1="608" x2="512" y2="864" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3f495e"/>
+      <stop offset="1" stop-color="#4a576f"/>
+    </linearGradient>
+  </defs>
+  <g id="recessed-side">
+    <path d="M96 426 486 685 992 410V960L96 922Z" fill="url(#side-shade)" stroke="#1d2222" stroke-linejoin="round" stroke-width="38"/>
+    <path d="M128 506 486 736 928 512V902L128 877Z" fill="none" stroke="#505e79" opacity=".65" stroke-width="22"/>
+  </g>
+  <g id="inset-rim">
+    <path d="M128 464 486 704V896L128 842Z" fill="url(#inset-light)" stroke="#2b323e" stroke-linejoin="round" stroke-width="26"/>
+    <path d="M160 528 464 723V858L160 813Z" fill="none" stroke="#3f485e" opacity=".65" stroke-width="22"/>
+  </g>
+  <g id="upper-diamond">
+    <path d="M80 422 582 38 995 406 486 720Z" fill="url(#top-light)" stroke="#1c2121" stroke-linejoin="round" stroke-width="38"/>
+    <path d="M128 426 582 90 928 403 486 685Z" fill="none" stroke="#4e5c73" stroke-linejoin="round" stroke-width="22"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia Label [down state 3/4]</dc:title>
+    <dc:description>Print labels for the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/Label.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>Label.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/Label.png</legacy:originalPath>
+    <legacy:logicalName>Label</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>2</legacy:stateIndex>
+    <legacy:stateRole>down</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,64,32x32</legacy:cell>
+    <legacy:sourceSha256>f78d33417ecb550a22dc951407662e7dcae69f355046f505f66d951f62ea758f</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:09:25+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/Label#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>-0.2608,0.3217,0.0625,21.8313;-0.3773,0.6525,-0.1439,26.4167;-0.2154,-0.4228,0.8922,17.5642</legacy:colourMatrix>
+    <legacy:geometrySha256>0a10992d0de49ffb7ddc3ef6ce93aa624ab654fefff4660c0b1c1e29280e40c4</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8812</legacy:fidelityIoU>
+    <legacy:fidelityMAE>30.55</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

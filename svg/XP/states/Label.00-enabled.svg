@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".58" stop-color="#f7f8fa"/>
+      <stop offset="1" stop-color="#dce4ef"/>
+    </linearGradient>
+    <linearGradient id="fold-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8fcff"/>
+      <stop offset=".55" stop-color="#dceaf7"/>
+      <stop offset="1" stop-color="#91b4d8"/>
+    </linearGradient>
+    <linearGradient id="cell-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f7f8fa"/>
+      <stop offset="1" stop-color="#e4e8ed"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-20%" y="-15%" width="140%" height="135%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <g id="table-cell">
+      <rect width="215" height="119" rx="23" fill="url(#cell-fill)" stroke="#526d9b" stroke-width="23"/>
+      <path d="M38 34H177V92H38Z" fill="none" stroke="#ffffff" stroke-width="14"/>
+    </g>
+  </defs>
+  <g id="document-shadow">
+    <path d="M164 68H703L870 225V952H164Z" fill="#555b65" opacity=".32" filter="url(#soft-shadow)"/>
+  </g>
+  <g id="document">
+    <path d="M176 56H698L853 213V939H176Z" fill="url(#paper-fill)" stroke="#7d8c9f" stroke-width="23" stroke-linejoin="round"/>
+    <path d="M198 82V916H831V230" fill="none" stroke="#ffffff" stroke-width="17"/>
+  </g>
+  <g id="fold-shadow">
+    <path d="M686 75 843 225V256H686Z" fill="#6d88a9" opacity=".23"/>
+  </g>
+  <g id="folded-corner">
+    <path d="M698 61V220H848Z" fill="url(#fold-fill)" stroke="#8297af" stroke-width="20" stroke-linejoin="round"/>
+    <path d="M720 116V198H802Z" fill="#ffffff" opacity=".55"/>
+  </g>
+  <g id="table">
+    <use href="#table-cell" x="237" y="294"/>
+    <use href="#table-cell" x="555" y="294"/>
+    <use href="#table-cell" x="237" y="498"/>
+    <use href="#table-cell" x="555" y="498"/>
+    <use href="#table-cell" x="237" y="703"/>
+    <use href="#table-cell" x="555" y="703"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Label [enabled state 1/4]</dc:title>
+    <dc:description>Print labels for the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Label.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Label.png</legacy:originalFile>
+    <legacy:originalPath>XP/Label.png</legacy:originalPath>
+    <legacy:logicalName>Label</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>f9f299bbb83461fcc73ce073a3964591b43a72367a20867367b353242c869216</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:17:59+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8543</legacy:fidelityIoU>
+    <legacy:fidelityMAE>20.93</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="post-shading" x1="250" y1="0" x2="378" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#747678"/>
+      <stop offset=".38" stop-color="#908f8c"/>
+      <stop offset=".72" stop-color="#a2a19d"/>
+      <stop offset="1" stop-color="#7c7c7b"/>
+    </linearGradient>
+    <linearGradient id="letter-shading" x1="0" y1="49" x2="0" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#81817f"/>
+      <stop offset=".36" stop-color="#93928f"/>
+      <stop offset=".66" stop-color="#a5a4a1"/>
+      <stop offset="1" stop-color="#7c7c7b"/>
+    </linearGradient>
+    <linearGradient id="frame-shading" x1="0" y1="573" x2="0" y2="963" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bebdb9"/>
+      <stop offset="1" stop-color="#aaaaa7"/>
+    </linearGradient>
+    <linearGradient id="top-shading" x1="0" y1="512" x2="0" y2="741" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ababa8"/>
+      <stop offset="1" stop-color="#bebdb9"/>
+    </linearGradient>
+  </defs>
+  <g id="platform-frame" stroke="#989895" stroke-linejoin="round" stroke-width="24">
+    <path fill="url(#frame-shading)" d="M41 573 512 414 983 573 512 756Z"/>
+    <path fill="#c2c1bd" d="M41 573 512 756V963L41 766Z"/>
+    <path fill="#b2b2ae" d="M512 756 983 573V766L512 963Z"/>
+  </g>
+  <g id="recessed-platform">
+    <path fill="url(#top-shading)" stroke="#9e9e9a" stroke-linejoin="round" d="M123 571 512 435 901 571 512 721Z" stroke-width="18"/>
+    <path fill="#a5a5a2" d="M205 570 512 457 819 570 512 684Z"/>
+    <path fill="#bab9b6" stroke="#a0a09c" stroke-linejoin="round" d="M250 569 512 475 774 569 512 664Z" stroke-width="14"/>
+    <path fill="#c1c0bc" d="M121 573 512 715 905 571 905 588 512 735 121 590Z"/>
+    <path fill="#c8c7c3" opacity=".65" d="M55 604 434 748V776L55 634Z"/>
+  </g>
+  <g id="platform-side-detail">
+    <path fill="#797a7b" stroke="#8d8e8d" d="M578 776 908 648V715L578 848Z" stroke-width="16"/>
+    <path fill="#92918d" d="M602 780 883 670V686L602 799Z"/>
+    <path fill="#bab9b6" d="M537 877 944 715V743L537 905Z"/>
+  </g>
+  <g id="upright-post">
+    <path fill="url(#post-shading)" stroke="#82817b" stroke-linejoin="round" d="M268 78C268 51 285 33 311 33S356 51 356 78V485C356 514 339 532 311 532S268 514 268 485Z" stroke-width="23"/>
+    <path fill="#b1afa8" opacity=".6" d="M293 78C293 66 300 59 307 59V485C307 500 300 510 293 510Z"/>
+  </g>
+  <g id="bent-emblem">
+    <path fill="url(#letter-shading)" stroke="#81817d" stroke-linejoin="round" d="M700 76C727 53 758 55 780 78 805 102 805 137 780 160L578 311 778 418C805 434 819 463 805 492 791 522 760 532 731 516L475 377C446 361 432 334 446 305 453 287 469 276 485 264Z" stroke-width="25"/>
+    <path fill="#b4b2ad" opacity=".65" d="M705 88C725 72 745 72 762 88 739 80 727 90 711 102L500 274C483 287 471 297 463 311 463 295 473 283 487 272Z"/>
+    <path fill="#b9b7b2" opacity=".65" d="M575 322 768 432C780 439 788 449 788 461 780 453 772 446 762 441L563 330Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP FirstRecord [disabled state 4/4]</dc:title>
+    <dc:description>Navigate to the first record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/FirstRecord.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>FirstRecord.png</legacy:originalFile>
+    <legacy:originalPath>XP/FirstRecord.png</legacy:originalPath>
+    <legacy:logicalName>FirstRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>0ee377a9b9ba11679f1474448df5463801c11e32eb6a02f87247c26c68936c17</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:17:30+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/FirstRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.5642,-0.1841,-0.0358,111.791;0.3545,-0.142,0.1352,110.1079;-0.0191,-0.0376,0.4194,102.2831</legacy:colourMatrix>
+    <legacy:geometrySha256>97d337dde9e7758e34874fa1bca6e013b22f0504376d4ccd3aff92c4a8827fae</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8045</legacy:fidelityIoU>
+    <legacy:fidelityMAE>17.0</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

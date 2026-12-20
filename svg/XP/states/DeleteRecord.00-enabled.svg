@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="glass-shading" x1="91" y1="494" x2="887" y2="622" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d4b75d"/>
+      <stop offset=".2" stop-color="#f6e6a5"/>
+      <stop offset=".63" stop-color="#fff6cd"/>
+      <stop offset="1" stop-color="#e8d28a"/>
+    </linearGradient>
+    <linearGradient id="drink-shading" x1="165" y1="731" x2="795" y2="795" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#cbb052"/>
+      <stop offset=".35" stop-color="#e5cb75"/>
+      <stop offset="1" stop-color="#f5e5a8"/>
+    </linearGradient>
+    <linearGradient id="upper-light" x1="512" y1="91" x2="512" y2="503" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff9dd" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fffbe9" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  <g id="vessel-back">
+    <path d="M67 265C59 151 266 59 512 57 759 54 958 120 958 230L866 816C855 912 697 976 507 976 318 976 154 924 133 829Z" fill="url(#glass-shading)" stroke="#b9a46a" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M100 343C281 495 693 464 922 302L885 527C654 584 344 584 126 709Z" fill="url(#upper-light)"/>
+  </g>
+  <g id="drink">
+    <path d="M133 750C214 650 362 584 514 573 657 561 777 582 881 612L854 814C840 898 689 954 506 954 337 954 177 909 153 823Z" fill="url(#drink-shading)"/>
+    <path d="M142 750C223 659 361 597 516 586 654 575 779 593 876 620 773 622 678 638 577 659 408 663 262 694 142 750Z" fill="#f4e3a4" opacity=".8"/>
+  </g>
+  <g id="leaf-emblem" fill="#2b9c2b">
+    <path d="M491 647C502 561 562 483 645 470 697 461 745 479 777 508L817 439 807 638C763 647 717 643 671 645 681 588 701 552 734 534 650 512 562 563 491 647Z"/>
+    <path d="M507 708C577 711 652 700 723 677 700 709 678 734 643 750 671 779 708 793 741 779 779 764 807 731 827 697 826 779 784 843 708 865 652 881 599 873 558 849L507 914Z"/>
+  </g>
+  <g id="glass-front">
+    <path d="M72 297C116 396 298 441 503 441 704 441 880 384 950 286L866 816C855 912 697 976 506 976 318 976 154 924 133 829Z" fill="url(#glass-shading)" opacity=".25"/>
+    <path d="M83 345 146 825C165 909 323 961 506 961 687 961 829 904 854 823L939 345" fill="none" stroke="#b7a46d" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M121 432 161 759" fill="none" stroke="#fff6cf" stroke-linecap="round" opacity=".65" stroke-width="21"/>
+    <path d="M910 402 860 761" fill="none" stroke="#fffbea" stroke-linecap="round" opacity=".8" stroke-width="21"/>
+  </g>
+  <g id="top-rim">
+    <path d="M71 261C71 148 265 57 512 57 759 57 957 123 957 230 957 341 761 436 512 436 267 436 71 364 71 261Z" fill="#f8f0d0" fill-opacity=".75" stroke="#c7a444" stroke-width="22"/>
+    <path d="M110 261C110 164 289 86 512 86 734 86 910 144 910 228 910 321 734 400 512 400 289 400 110 343 110 261Z" fill="url(#upper-light)"/>
+    <path d="M91 227C142 131 316 72 512 72 710 72 874 119 929 198" fill="none" stroke="#fffbea" stroke-linecap="round" stroke-width="16"/>
+    <path d="M112 338C187 400 335 429 512 429 693 429 842 386 917 320" fill="none" stroke="#e9ca6b" stroke-linecap="round" stroke-width="14"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP DeleteRecord [enabled state 1/4]</dc:title>
+    <dc:description>Delete the current record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/DeleteRecord.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>DeleteRecord.png</legacy:originalFile>
+    <legacy:originalPath>XP/DeleteRecord.png</legacy:originalPath>
+    <legacy:logicalName>DeleteRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,48x48</legacy:cell>
+    <legacy:sourceSha256>85a9ae1ca42a2cb402336ca2bb35065bda326ba3f2c64788494aec388ebab27c</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:15:30+00:00</legacy:convertedAt>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8863</legacy:fidelityIoU>
+    <legacy:fidelityMAE>19.8</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

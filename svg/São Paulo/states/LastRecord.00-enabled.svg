@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cover-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#438e77"/>
+      <stop offset="1" stop-color="#17654e"/>
+    </linearGradient>
+    <linearGradient id="page-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5e9"/>
+      <stop offset="1" stop-color="#bdcec4"/>
+    </linearGradient>
+  </defs>
+  <g id="lower-page">
+    <path d="M544 598 803 515 832 547 803 826 547 841Z" fill="#397d72" stroke="#245b55" stroke-linejoin="round" stroke-width="16"/>
+    <path d="M598 621 797 566 771 803 595 810Z" fill="url(#page-shading)"/>
+    <path d="M618 675 765 630 747 768 611 774Z" fill="#eef1e7"/>
+    <path d="M550 614 592 627 579 813 550 826Z" fill="#83afa0"/>
+  </g>
+  <g id="upper-page">
+    <path d="M16 410 419 93 758 77 784 109 598 605 477 714 13 464Z" fill="#1f6253" stroke="#173f38" stroke-linejoin="round" stroke-width="19"/>
+    <path d="M61 410 445 118 726 106 560 560 445 662 61 442Z" fill="url(#cover-shading)"/>
+    <path d="M45 413 438 96 755 80 739 102 451 118 70 429Z" fill="#b5d8c1"/>
+    <path d="M26 454 442 688 474 704 582 589 602 595 477 725 19 470Z" fill="#c4dcc9"/>
+    <path d="M58 442 445 659 554 557 461 685Z" fill="#0c4b3d"/>
+  </g>
+  <g id="page-illustration" fill="#a4c7b1">
+    <path d="M134 410 438 179 646 166 438 483Z"/>
+    <path d="M182 410 448 205 576 195 413 448Z" fill="#d5e4d2"/>
+    <path d="M224 394 445 230 528 224 394 426Z" fill="#7fae96"/>
+    <path d="M458 160 547 154 531 166 445 173Z" fill="#e0e9d9"/>
+  </g>
+  <g id="turned-lower-page">
+    <path d="M506 813C598 749 666 685 742 598 723 691 701 774 653 822 611 822 563 816 506 813Z" fill="#c5ded5" stroke="#28665d" stroke-linejoin="round" stroke-width="16"/>
+    <path d="M547 794C621 739 678 682 714 640 691 707 653 762 608 790Z" fill="#eef2e8"/>
+    <path d="M509 813C589 790 646 784 701 746L653 822Z" fill="#4d9587"/>
+  </g>
+  <g id="ribbon">
+    <path d="M656 992 886 758 957 790 758 1024H662L816 851Z" fill="#8dbec1" stroke="#376b70" stroke-linejoin="round" stroke-width="16"/>
+    <path d="M698 982 893 790 922 797 742 1005Z" fill="#d6e8e6"/>
+    <path d="M768 1011 928 826 957 790 758 1024H739Z" fill="#4c9399"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo LastRecord [enabled state 1/4]</dc:title>
+    <dc:description>Navigate to the last record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/LastRecord.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>LastRecord.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/LastRecord.png</legacy:originalPath>
+    <legacy:logicalName>LastRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>be45cd7d81d99d0af0896f022638ba0fa355f8bf1c1cd7589ea0b390f4217686</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:42+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7101</legacy:fidelityIoU>
+    <legacy:fidelityMAE>48.23</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

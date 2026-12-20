@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dadbe9"/>
+      <stop offset=".55" stop-color="#d5d8e8"/>
+      <stop offset="1" stop-color="#c2cce5"/>
+    </linearGradient>
+    <linearGradient id="bottom-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dadbe9" stop-opacity="0"/>
+      <stop offset="1" stop-color="#99addb" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="axis-fill" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#dadbe9"/>
+      <stop offset=".5" stop-color="#b1c5e8"/>
+      <stop offset="1" stop-color="#5187db"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0.046875)">
+    <g id="document-shadow">
+      <path fill="#6889ce" opacity=".13" d="M154 68H707L879 239V973H154Z"/>
+      <path fill="#829bd3" opacity=".16" d="M171 85H700L853 239V956H171Z"/>
+    </g>
+    <g id="document">
+      <path fill="url(#paper-fill)" stroke="#849ed5" d="M183 60H696L836 201V939H183Z" stroke-width="17"/>
+      <path fill="url(#bottom-shading)" d="M196 828H826V930H196Z"/>
+      <path fill="#dadbe9" opacity=".9" d="M196 77H683V94H213V922H196Z"/>
+      <path fill="#a7b8df" d="M815 222H828V930H196V918H815Z"/>
+    </g>
+    <g id="chart-axes">
+      <path fill="url(#axis-fill)" stroke="#5f8cd8" stroke-linejoin="round" d="M290 164H307V751H751V768H307V853H290V768H205V751H290Z" stroke-width="10"/>
+      <path fill="#dadbe9" opacity=".9" d="M294 177H299V754H742V759H299V843H294V759H213V754H294Z"/>
+    </g>
+    <g id="chart-line">
+      <path fill="#e9c0c1" d="M239 529 324 623 416 567 512 606 608 352 638 338 751 649 734 655 623 375 521 627 418 587 324 649 226 542Z"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Graph [over state 2/4]</dc:title>
+    <dc:description>Display a graph of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Graph.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Graph.png</legacy:originalFile>
+    <legacy:originalPath>XP/Graph.png</legacy:originalPath>
+    <legacy:logicalName>Graph</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>17d6e2e0bab92a1367ec0a2bed4def1326da6e114fe4c31883f632b2e12680b1</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:17:42+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/Graph#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.7298,-0.0656,-0.0127,51.4317;0.3701,-0.0026,0.1411,89.6021;-0.0029,-0.0057,0.2076,182.1841</legacy:colourMatrix>
+    <legacy:geometrySha256>a71671d3c315ac343044ffbac4e188022e07ae6f703838498c84b68307abeaec</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8397</legacy:fidelityIoU>
+    <legacy:fidelityMAE>27.21</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

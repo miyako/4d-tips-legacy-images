@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a3acc4"/>
+      <stop offset="1" stop-color="#9ca7c1"/>
+    </linearGradient>
+    <linearGradient id="tower-face" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9da8c3"/>
+      <stop offset="1" stop-color="#919fb9"/>
+    </linearGradient>
+    <linearGradient id="housing" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a3acc0"/>
+      <stop offset="1" stop-color="#9aa4b2"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8f9b9e"/>
+      <stop offset="1" stop-color="#839189"/>
+    </linearGradient>
+    <linearGradient id="display" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a3adbf"/>
+      <stop offset="1" stop-color="#99a59e"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0.046875)">
+    <g id="ground-shadow">
+      <path fill="#919d9d" opacity=".35" d="M27 727 512 969 997 745 997 791 512 1006 27 768Z"/>
+      <path fill="#8e9a97" opacity=".3" d="M41 741 512 965 983 741 983 782 512 992 41 768Z"/>
+    </g>
+    <g id="register-housing" stroke="#818f86" stroke-linejoin="round">
+      <path fill="url(#side)" d="M41 553 512 741V965L41 741Z" stroke-width="23"/>
+      <path fill="url(#housing)" d="M512 741 983 553V741L512 965Z" stroke-width="23"/>
+      <path fill="#9fa9b9" d="M41 553 311 471 983 553 512 741Z" stroke-width="18"/>
+    </g>
+    <g id="housing-top">
+      <path fill="#a2abbc" stroke="#909c9e" d="M98 553 316 494 915 559 507 709Z" stroke-width="14"/>
+      <path fill="#96a1a8" d="M160 553 324 512 823 567 503 677Z"/>
+      <path fill="#a1abbb" d="M201 553 324 526 768 571 503 659Z"/>
+      <path fill="#8f9b9c" d="M256 553 329 535 695 573 503 640Z"/>
+      <path fill="#9da7b2" d="M290 553 337 546 649 578 503 625Z"/>
+      <path fill="#a3adbf" d="M119 567 503 713 922 567 922 585 507 730 119 585Z"/>
+    </g>
+    <g id="front-panel" stroke-linejoin="round">
+      <path fill="#a3acc1" stroke="#8b989d" d="M64 594 420 730V887L64 715Z" stroke-width="14"/>
+      <path fill="#9ea8bd" d="M82 621 398 745V850L82 700Z"/>
+      <path fill="#a2acc1" d="M98 638 382 753V823L98 696Z"/>
+      <path fill="#919da7" d="M430 730 485 750V923L430 896Z"/>
+      <path fill="#a3acbf" d="M440 745 471 754V905L440 887Z"/>
+      <path fill="#879590" d="M503 745 517 739V951L503 956Z"/>
+    </g>
+    <g id="side-controls">
+      <path fill="#909c9a" d="M539 754 956 587V713L539 887Z"/>
+      <path fill="#7d8c75" d="M560 768 942 614V700L560 864Z"/>
+      <path fill="#8a9875" d="M573 779 928 638V686L573 838Z"/>
+      <path fill="url(#display)" d="M587 782 915 652V680L587 815Z"/>
+      <path fill="#a2abb1" d="M594 782 915 655V664L594 794Z"/>
+      <path fill="#96a196" d="M642 768 655 763V802L642 809ZM700 745 713 741V779L700 786ZM759 722 773 717V756L759 763ZM819 699 832 694V733L819 739ZM877 676 891 672V709L877 715Z"/>
+      <path fill="#788875" d="M560 864 942 700V715L560 878Z"/>
+    </g>
+    <g id="tower-foundation" stroke-linejoin="round">
+      <path fill="#909daf" stroke="#84929b" d="M205 420 410 352 823 430 823 478 567 580 205 457Z" stroke-width="18"/>
+      <path fill="#9ca7bf" stroke="#8896a3" d="M232 416 410 369 795 437 567 539Z" stroke-width="10"/>
+      <path fill="#a1abc2" d="M270 420 410 382 750 440 567 517Z"/>
+    </g>
+    <g id="tall-cabinet" stroke-linejoin="round">
+      <path fill="#8f9db2" stroke="#84929d" d="M212 57 440 41 512 98V526L328 567 212 440Z" stroke-width="23"/>
+      <path fill="url(#tower-face)" stroke="#8896a7" d="M239 80 454 68 489 98 273 109V437L239 420Z" stroke-width="14"/>
+      <path fill="#9ca7c0" stroke="#8896a7" d="M273 116 489 105 512 130 300 143V471L273 450Z" stroke-width="14"/>
+      <path fill="#99a5bf" stroke="#8896a7" d="M307 154 512 143V526L328 553 307 532Z" stroke-width="14"/>
+      <path fill="#8f9cb3" d="M328 174 505 162V512L341 535Z"/>
+      <path fill="url(#tower-face)" d="M348 187 498 177V498L358 519Z"/>
+      <path fill="#9faac3" d="M218 61 232 68V430L218 420Z"/>
+      <path fill="#81909a" d="M495 96 512 109V526L495 532Z"/>
+    </g>
+    <g id="tower-ventilation" fill="#8695a9">
+      <path d="M403 297 469 294V307L403 311Z"/>
+      <path d="M403 348 469 345V358L403 362Z"/>
+      <path d="M403 399 469 396V410L403 413Z"/>
+      <path d="M403 451 469 447V461L403 464Z"/>
+      <path fill="#a2acc4" d="M410 307 464 304V307L410 311ZM410 358 464 355V358L410 362ZM410 410 464 406V410L410 413Z"/>
+    </g>
+    <g id="front-cabinet" stroke-linejoin="round">
+      <path fill="#97a2ac" stroke="#839089" d="M509 727 983 553V580L526 754V942L509 956Z" stroke-width="18"/>
+      <path fill="#9ba5b1" stroke="#879490" d="M539 754 956 597V730L539 915Z" stroke-width="14"/>
+      <path fill="#849288" d="M567 777 928 638V707L567 853Z"/>
+      <path fill="#8e9b81" d="M580 782 918 652V700L580 836Z"/>
+      <path fill="url(#display)" d="M594 786 905 666V692L594 819Z"/>
+      <path fill="#a3acba" d="M601 788 898 672V680L601 799Z"/>
+      <path fill="#a1abbb" d="M543 744 956 594V608L543 761Z"/>
+      <path fill="#8d9a97" d="M543 877 942 715V730L543 896Z"/>
+      <path fill="#a1abba" d="M526 768 539 763V922L526 928Z"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP ShowSubset [over state 2/4]</dc:title>
+    <dc:description>Restrict the list to the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/ShowSubset.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>ShowSubset.png</legacy:originalFile>
+    <legacy:originalPath>XP/ShowSubset.png</legacy:originalPath>
+    <legacy:logicalName>ShowSubset</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>5af42c8179f67172df31123518dd198f5e7906c1692a8241159de25558759120</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:23:06+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>XP/ShowSubset#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.1643,0.0907,0.0176,96.0185;0.076,0.1346,0.029,113.4803;-0.0521,-0.1023,0.6211,80.3831</legacy:colourMatrix>
+    <legacy:geometrySha256>5e41c50f22b0fc8f52624dfe823e55607359a5707a19becaa127bd797b303de8</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.7703</legacy:fidelityIoU>
+    <legacy:fidelityMAE>26.01</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

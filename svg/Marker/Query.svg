@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shade" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e7edf0"/>
+    </linearGradient>
+    <linearGradient id="pencil-shade" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d9f5ff"/>
+      <stop offset=".5" stop-color="#70b9e5"/>
+      <stop offset="1" stop-color="#3483c2"/>
+    </linearGradient>
+  </defs>
+
+  <g id="paper">
+    <path d="M256 128H864V768L768 864H256Z" fill="#c1c5c8" stroke="#222" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M320 192H800V768L736 832H320Z" fill="url(#paper-shade)" stroke="#555" stroke-width="21"/>
+    <path d="M352 224H768V736H352Z" fill="#fff" stroke="#b9c2c7" stroke-width="16"/>
+    <path d="M768 192V768L736 832H320V800H704L736 768V192Z" fill="#d9e1e5"/>
+  </g>
+
+  <g id="document-print" fill="#4c5358">
+    <path d="M400 288H736V320H400Z"/>
+    <path d="M400 352H704V384H400Z"/>
+    <path d="M400 416H672V448H400Z"/>
+    <path d="M400 480H704V512H400Z"/>
+    <path d="M400 544H672V576H400Z"/>
+    <path d="M400 608H704V640H400Z"/>
+    <path d="M400 672H640V704H400Z"/>
+  </g>
+
+  <g id="pencil-shadow">
+    <path d="M80 864 256 704 448 544 544 528 480 640 288 800Z" fill="#343b43" opacity=".24"/>
+  </g>
+
+  <g id="pencil">
+    <path d="M80 832 128 704 416 384 480 448 192 768Z" fill="url(#pencil-shade)" stroke="#233c50" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M128 704 416 384 448 416 160 736Z" fill="#e7f8ff"/>
+    <path d="M160 736 448 416 480 448 192 768Z" fill="#4b96c8"/>
+    <path d="M80 832 128 704 192 768Z" fill="#f4e7cc"/>
+    <path d="M69 864 80 832 112 848Z" fill="#202a31"/>
+    <path d="M400 416 448 480 512 448 480 384 448 384Z" fill="#f5dfbd" stroke="#30404b" stroke-width="21"/>
+    <path d="M448 480 512 448 544 400 512 384 480 416Z" fill="#e8edf0" stroke="#263b4a" stroke-linejoin="round" stroke-width="24"/>
+  </g>
+
+  <g id="foreground-highlights">
+    <path d="M288 800H640V832H288Z" fill="#e4e9eb" stroke="#50585e" stroke-width="21"/>
+    <path d="M272 800H320V832H272Z" fill="#fff" stroke="#50585e" stroke-width="21"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Marker Query</dc:title>
+    <dc:description>Search the table through a query.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Marker/Query.png</dc:source>
+    <legacy:theme>Marker</legacy:theme>
+    <legacy:originalFile>Query.png</legacy:originalFile>
+    <legacy:originalPath>Marker/Query.png</legacy:originalPath>
+    <legacy:logicalName>Query</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>0a4b4a4e4066c8b1dab478db0b882abf38414fe5ba6f1d432d5bb53115e7a5f3</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:14:31+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.715</legacy:fidelityIoU>
+    <legacy:fidelityMAE>61.72</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

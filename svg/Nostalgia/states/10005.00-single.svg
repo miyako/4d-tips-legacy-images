@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="metal" x1="205" y1="205" x2="410" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".48" stop-color="#e5e5e3"/>
+      <stop offset="1" stop-color="#999a97"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="563" y1="410" x2="819" y2="819" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd65d"/>
+      <stop offset=".5" stop-color="#f8b52b"/>
+      <stop offset="1" stop-color="#d98712"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-tool">
+    <path d="M358 102 410 51 563 205 512 256Z" fill="#d4d4ce" stroke="#171714" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M410 77 546 205 522 225 384 97Z" fill="#fff"/>
+    <path d="M461 154 563 256 845 563 896 614 819 691 768 640 486 307 410 205Z" fill="url(#gold)" stroke="#191610" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M512 205 589 282 563 307 486 230Z" fill="#ffe28b"/>
+    <path d="M819 614 870 563 922 614 870 666Z" fill="#f2f0df" stroke="#24221b" stroke-width="13"/>
+    <path d="M870 614 905 589 922 614 896 640Z" fill="#282720"/>
+    <path d="M614 410 666 374 870 589 819 640Z" fill="#f6bc3e" stroke="#24211a" stroke-linejoin="round" stroke-width="17"/>
+  </g>
+  <g id="open-wrench">
+    <path d="M220 205C287 179 358 205 410 256L589 451 640 410 691 461 614 538 768 691 819 640 870 691 794 768 896 870 845 922 742 819 691 870 640 819 691 768 538 614 486 666 435 614 486 563 205 307C169 276 174 230 220 205ZM256 256 333 333 307 358 230 282ZM563 589 640 666 614 691 538 614Z" fill="url(#metal)" fill-rule="evenodd" stroke="#171715" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M220 230C276 210 333 236 374 276L563 481 538 507 241 256Z" fill="#fff"/>
+    <path d="M589 512 768 701 742 727 563 538Z" fill="#fff"/>
+    <path d="M205 307 486 563 461 589 179 333Z" fill="#b6b6b0"/>
+    <path d="M640 819 691 768 753 829 742 870Z" fill="#efeee4" stroke="#25231c" stroke-linejoin="round" stroke-width="15"/>
+    <path d="M691 819 717 794 753 829 727 855Z" fill="#33312a"/>
+  </g>
+  <g id="foreground-wrench">
+    <path d="M118 410 189 374 410 563 461 517 512 568 435 645 522 732 471 783 374 686 323 737 271 686 323 635 123 486C92 461 92 430 118 410Z" fill="#f0f0eb" stroke="#171715" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M128 430 164 410 410 609 384 635Z" fill="#fff"/>
+    <path d="M128 486 353 666 333 691 102 512Z" fill="#a7a8a3"/>
+    <path d="M394 650 461 717 435 742 369 676Z" fill="#fff"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia 10005</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 10005); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/10005.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>10005.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/10005.png</legacy:originalPath>
+    <legacy:resourceId>10005</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,19x18</legacy:cell>
+    <legacy:sourceSha256>c6cdf8bfacf670c3a3e1a345c9ded17427fb2eaba4ee9a5ae6e9aa9fc0c64489</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:24:04+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.6176</legacy:fidelityIoU>
+    <legacy:fidelityMAE>56.55</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

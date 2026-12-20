@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4b9d89"/>
+      <stop offset=".55" stop-color="#287b69"/>
+      <stop offset="1" stop-color="#155747"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#164f43"/>
+      <stop offset=".5" stop-color="#388e77"/>
+      <stop offset="1" stop-color="#123f36"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e3e8dc"/>
+      <stop offset="1" stop-color="#b6c8b7"/>
+    </linearGradient>
+    <linearGradient id="cross" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f17d4a"/>
+      <stop offset=".5" stop-color="#d64f2c"/>
+      <stop offset="1" stop-color="#a62f20"/>
+    </linearGradient>
+  </defs>
+  <g id="book-silhouette" stroke="#23382f" stroke-linejoin="round">
+    <path d="M329 82 998 307 986 969 896 1004 141 589 141 348 269 387 269 143 323 164Z" fill="url(#cover)" stroke-width="26"/>
+  </g>
+  <g id="cover-spine">
+    <path d="M282 154 375 189 369 922 154 579 154 364 282 410Z" fill="url(#spine)" stroke="#1a4c40" stroke-width="13"/>
+    <path d="M294 205 333 220 333 860 294 819Z" fill="#66ae95" opacity=".55"/>
+  </g>
+  <g id="page-block">
+    <path d="M333 143 960 358 947 947 896 973 333 640Z" fill="#a7c8b5" stroke="#254d40" stroke-width="18"/>
+    <path d="M358 179 922 384 909 922 358 614Z" fill="url(#paper)" stroke="#467c67" stroke-width="12"/>
+    <path d="M384 207 896 399 896 420 384 228Z" fill="#f1f3e9" opacity=".8"/>
+    <path d="M384 282 881 471 881 486 384 297Z" fill="#8fa994" opacity=".55"/>
+    <path d="M384 358 870 563 870 576 384 371Z" fill="#a4b5a2" opacity=".7"/>
+    <path d="M896 415 922 422 916 916 896 927Z" fill="#e2e8d8" opacity=".8"/>
+  </g>
+  <g id="upper-cover">
+    <path d="M335 84 975 307 947 358 333 143Z" fill="#4b9d87" stroke="#244d3e" stroke-linejoin="round" stroke-width="15"/>
+    <path d="M364 108 945 310 940 323 364 123Z" fill="#9dceba" opacity=".7"/>
+    <path d="M384 901 896 973 947 947 896 998 143 584 154 556Z" fill="#1c5b49" stroke="#234438" stroke-width="13"/>
+  </g>
+  <g id="cross-shadow">
+    <path d="M154 538 246 599 343 512 471 594 374 691 476 783 343 911 246 819 154 906 67 819 164 722 72 630Z" fill="#1b342c" opacity=".65"/>
+  </g>
+  <g id="leather-cross">
+    <path d="M154 512 241 573 343 476 451 558 348 655 451 758 343 870 241 768 143 865 67 788 164 691 67 589Z" fill="url(#cross)" stroke="#4b2d23" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M154 532 236 594 343 497 420 558 333 645 425 758 343 840 241 737 143 835 92 788 189 691 92 589Z" fill="none" stroke="#f5a16d" opacity=".8" stroke-width="12"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>São Paulo Cancel [enabled state 1/4]</dc:title>
+    <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/São Paulo/Cancel.png</dc:source>
+    <legacy:theme>São Paulo</legacy:theme>
+    <legacy:originalFile>Cancel.png</legacy:originalFile>
+    <legacy:originalPath>São Paulo/Cancel.png</legacy:originalPath>
+    <legacy:logicalName>Cancel</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>499b5d6b84b59e4618997d36284d053d64bec30f2c34df1f646bdd17009790ef</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T11:57:29+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8515</legacy:fidelityIoU>
+    <legacy:fidelityMAE>57.11</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

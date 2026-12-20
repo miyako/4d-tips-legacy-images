@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 1024 1024">
+  <g id="book-cover">
+    <path d="M297 41 809 297 809 681 507 932 46 671 46 369Z" fill="#111"/>
+  </g>
+  <g id="page-edges" fill="#fff">
+    <path d="M297 87 768 312 768 645 507 891 87 660 87 374Z"/>
+    <path d="M97 666 507 901 768 655 768 681 507 937Z" fill="#d8d8d8"/>
+    <path d="M128 660 507 876 737 671 507 901Z" fill="#e6e6e6"/>
+  </g>
+  <g id="open-pages">
+    <path d="M307 159 686 343 502 594 169 410Z" fill="#111"/>
+    <path d="M297 210 635 358 486 553 215 399Z" fill="#fff"/>
+    <path d="M148 456 481 635 476 671 128 492Z" fill="#fff"/>
+    <path d="M548 620 727 394 727 451 548 681 507 650Z" fill="#111"/>
+  </g>
+  <g id="binding" fill="#111">
+    <path d="M97 466 133 486 133 512 97 492Z"/>
+    <path d="M476 620 507 635 507 666 476 650Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia 10006</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 10006); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/10006.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>10006.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/10006.png</legacy:originalPath>
+    <legacy:resourceId>10006</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,19x18</legacy:cell>
+    <legacy:sourceSha256>1fc3a5b4b5086561d13f785374c7bc3e9b78a9a75aa8be813650697125163e27</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:35+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8459</legacy:fidelityIoU>
+    <legacy:fidelityMAE>51.65</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b8b8b8"/>
+      <stop offset=".45" stop-color="#929292"/>
+      <stop offset="1" stop-color="#bcbcbc"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#c6c6c6"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".65" stop-color="#f2f2f2"/>
+      <stop offset="1" stop-color="#d7d7d7"/>
+    </linearGradient>
+    <linearGradient id="bin" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#b0b0b0"/>
+      <stop offset=".3" stop-color="#f6f6f6"/>
+      <stop offset=".8" stop-color="#e4e4e4"/>
+      <stop offset="1" stop-color="#999"/>
+    </linearGradient>
+    <path id="vent" d="M0 160H32V192H0Z"/>
+  </defs>
+  <g id="housing">
+    <path d="M80 160H944C992 160 1024 192 1024 240V784C1024 832 992 864 944 864H80C32 864 0 832 0 784V240C0 192 32 160 80 160Z" fill="#333"/>
+    <path d="M80 192H944C976 192 992 208 992 240V784C992 816 976 832 944 832H80C48 832 32 816 32 784V240C32 208 48 192 80 192Z" fill="url(#panel)"/>
+    <path d="M80 192H944V224H80Z" fill="#d3d3d3"/>
+    <path d="M32 240H64V784H32Z" fill="#bdbdbd"/>
+    <path d="M960 240H992V784H960Z" fill="#777"/>
+    <path d="M64 800H960V832H64Z" fill="#6d6d6d"/>
+  </g>
+  <g id="panel-details" fill="#656565" opacity=".5">
+    <use href="#vent" x="96" y="96"/>
+    <use href="#vent" x="160" y="96"/>
+    <use href="#vent" x="224" y="96"/>
+    <use href="#vent" x="288" y="96"/>
+    <use href="#vent" x="832" y="96"/>
+    <use href="#vent" x="896" y="96"/>
+    <path d="M96 800H128V832H96ZM160 800H192V832H160ZM224 800H256V832H224ZM288 800H320V832H288ZM800 800H832V832H800ZM864 800H896V832H864ZM928 800H960V832H928Z"/>
+  </g>
+  <g id="bin-shadow">
+    <path d="M320 352H768V784H320Z" fill="#5d5d5d" opacity=".65"/>
+  </g>
+  <g id="bin-handle">
+    <path d="M416 256H640V352H576V304H480V352H416Z" fill="#151515"/>
+    <path d="M448 272H608V304H448Z" fill="#e9e9e9"/>
+    <path d="M480 320H576V352H480Z" fill="#777"/>
+  </g>
+  <g id="bin-body">
+    <path d="M288 368H752L704 768H336Z" fill="#101010"/>
+    <path d="M320 400H720L688 736H352Z" fill="url(#bin)"/>
+    <path d="M352 432H688L656 704H384Z" fill="#fafafa"/>
+    <path d="M336 416H368L400 720H368Z" fill="#a2a2a2"/>
+    <path d="M672 432H704L672 720H640Z" fill="#b4b4b4"/>
+    <path d="M352 704H688V736H352Z" fill="#c0c0c0"/>
+  </g>
+  <g id="front-label">
+    <path d="M432 464 624 496 624 640 432 672Z" fill="#b8b8b8"/>
+    <path d="M448 480 608 512V624L448 656Z" fill="#fafafa"/>
+    <path d="M480 512 576 528V608L480 624Z" fill="#8a8a8a"/>
+    <path d="M496 528 560 544V592L496 608Z" fill="#d6d6d6"/>
+    <path d="M512 544 544 552V576L512 592Z" fill="#414141"/>
+  </g>
+  <g id="bin-lid">
+    <path d="M288 320H752L800 368V416H272V352Z" fill="#111"/>
+    <path d="M304 336H736L768 368H288Z" fill="#f5f5f5"/>
+    <path d="M288 384H768V400H288Z" fill="#8b8b8b"/>
+    <path d="M352 368H704V384H352Z" fill="#d5d5d5"/>
+  </g>
+  <g id="cabinet-edge-highlights">
+    <path d="M304 432H320L352 720H336Z" fill="#fff" opacity=".8"/>
+    <path d="M720 432H736L704 720H688Z" fill="#7d7d7d"/>
+    <path d="M352 752H688V768H352Z" fill="#dedede"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Hi Tech 23</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 23); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Hi Tech/23.png</dc:source>
+    <legacy:theme>Hi Tech</legacy:theme>
+    <legacy:originalFile>23.png</legacy:originalFile>
+    <legacy:originalPath>Hi Tech/23.png</legacy:originalPath>
+    <legacy:resourceId>23</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,32x22</legacy:cell>
+    <legacy:sourceSha256>f302a73bc23083390a0e807b0d98a7f273bb53043e601411a6c4b6c63f36698e</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T11:51:54+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9934</legacy:fidelityIoU>
+    <legacy:fidelityMAE>38.48</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

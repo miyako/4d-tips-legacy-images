@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="arrow-fill" x1="0" y1="307" x2="0" y2="768" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#65d7f4"/>
+      <stop offset=".48" stop-color="#29bce7"/>
+      <stop offset="1" stop-color="#0088c0"/>
+    </linearGradient>
+  </defs>
+  <g id="arrow-outline">
+    <path d="M32 339 707 326V150L992 544 707 858V685L32 672Z" fill="#c3e4ec" stroke="#172c35" stroke-linejoin="miter" stroke-width="32"/>
+  </g>
+  <g id="arrow-body">
+    <path d="M96 403 768 397V282L928 544 768 752V637L96 630Z" fill="url(#arrow-fill)" stroke="#087c9f" stroke-linejoin="miter" stroke-width="19"/>
+  </g>
+  <g id="edge-highlight">
+    <path d="M112 416H762L784 397V438L752 432H112Z" fill="#a3edff" opacity=".7"/>
+    <path d="M112 608 752 614 784 630V666L765 634 112 624Z" fill="#006b9c" opacity=".55"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia NextRecord [enabled state 1/4]</dc:title>
+    <dc:description>Navigate to the next record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/NextRecord.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>NextRecord.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/NextRecord.png</legacy:originalPath>
+    <legacy:logicalName>NextRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>0525e7b449d053ab8c5dbabedc36ff088ea66baab37f803cd6a55957b52286e8</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:59:28+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.8032</legacy:fidelityIoU>
+    <legacy:fidelityMAE>34.99</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d5d6d5"/>
+    </linearGradient>
+    <linearGradient id="paper-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#a5a7a5"/>
+    </linearGradient>
+  </defs>
+  <g id="paper-stack" stroke="#777975" stroke-linejoin="round" stroke-width="14">
+    <path fill="#b7b9b5" d="M282 538 430 410 819 649 620 881 282 671Z"/>
+    <path fill="url(#paper-shading)" d="M282 538 430 410 819 649 620 860 282 660Z"/>
+    <path fill="#fff" d="M282 538 430 410 819 649 620 829Z"/>
+    <path fill="url(#paper-shading)" d="M154 425 410 205 737 410 481 635Z"/>
+    <path fill="#f8f9f6" d="M154 425 410 205 737 410 481 599Z"/>
+    <path fill="#c5c7c3" d="M154 425 481 599 481 635 154 461Z"/>
+    <path fill="#fff" d="M410 205 614 51 870 225 666 410Z"/>
+    <path fill="#dedfda" d="M410 205 614 51 870 225 666 410Z"/>
+    <path fill="url(#paper-rim)" d="M410 205 614 51 870 225 666 410 660 353 819 225 614 102 461 220Z"/>
+  </g>
+  <g id="exposed-paper" stroke="#5d5d56" stroke-linejoin="round" stroke-width="14">
+    <path fill="#fff" d="M451 164 538 102 640 174 563 236Z"/>
+    <path fill="#e2e1d5" d="M563 236 640 174 691 205 614 266Z"/>
+    <path fill="#fff" d="M282 236 369 164 481 236 394 307Z"/>
+    <path fill="#e6e7df" d="M394 307 481 236 532 266 445 338Z"/>
+  </g>
+  <g id="torn-upper-paper" stroke="#696b65" stroke-linejoin="round" stroke-width="14">
+    <path fill="url(#paper-shading)" d="M297 410 410 307 517 374 563 317 655 369 527 492Z"/>
+    <path fill="#fff" d="M307 410 410 317 517 374 553 343 614 374 527 471Z"/>
+    <path fill="#d1d2cc" d="M410 307 517 374 553 343 532 410 461 410Z"/>
+  </g>
+  <g id="paper-folds" fill="#fff" stroke="#858780" stroke-linejoin="round" stroke-width="12">
+    <path d="M154 425 420 573 481 635 481 599 236 471Z"/>
+    <path d="M481 599 819 649 620 860 481 758 620 829 758 666 604 620 461 696Z"/>
+    <path d="M358 522 435 563 522 497 476 579 440 604Z"/>
+  </g>
+  <g id="lower-sheet-edges" fill="#f4f5f1" stroke="#777975" stroke-linejoin="round" stroke-width="12">
+    <path d="M307 666 471 768 620 881 451 870 282 737Z"/>
+    <path d="M282 737 451 870 620 881 522 937 364 881 261 804Z"/>
+    <path fill="#c4c6c0" d="M369 881 522 937 492 963 338 901Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia 10007</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 10007); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/10007.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>10007.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/10007.png</legacy:originalPath>
+    <legacy:resourceId>10007</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,19x18</legacy:cell>
+    <legacy:sourceSha256>54136758472a0972e2ba47b8a3d427748a4d0de5db41cc15b62760afacdb223c</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:55:40+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7235</legacy:fidelityIoU>
+    <legacy:fidelityMAE>44.64</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

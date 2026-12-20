@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d8d9da"/>
+      <stop offset=".35" stop-color="#dadcde"/>
+      <stop offset=".72" stop-color="#d7d8d9"/>
+      <stop offset="1" stop-color="#d9dadc"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#d4d5d4"/>
+      <stop offset=".45" stop-color="#d9dadc"/>
+      <stop offset="1" stop-color="#d5d6d5"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#c8dcee"/>
+      <stop offset=".48" stop-color="#c9deee"/>
+      <stop offset="1" stop-color="#cfdee9"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dbdce0"/>
+      <stop offset="1" stop-color="#d9dbdd"/>
+    </linearGradient>
+  </defs>
+  <g id="ground-shadow">
+    <path fill="#dadbdd" opacity=".55" d="M279 873 745 745 910 791 896 823 384 969 302 937Z"/>
+    <path fill="#d9dbdc" opacity=".45" d="M329 896 878 777 905 809 384 951Z"/>
+  </g>
+  <g id="case">
+    <path fill="#d4d5d3" d="M55 320 183 256 183 210 521 73 585 73 622 110 704 91 745 146 759 256 841 384 832 457 905 594 905 759 759 814 649 832 384 951 311 905 256 795 146 576 55 384Z"/>
+    <path fill="url(#case)" d="M69 320 201 265 201 219 530 91 594 91 622 128 704 110 727 165 745 274 823 393 805 457 878 599 878 741 649 805 375 917 320 878 265 768 165 567 73 375Z"/>
+    <path fill="#dadcde" d="M73 320 201 265 201 219 530 91 585 91 585 119 219 247 219 288 91 347 91 384 73 375Z"/>
+    <path fill="#d5d6d5" d="M201 219 530 91 585 91 585 119 219 247Z"/>
+    <path fill="#dadbdd" d="M622 128 704 110 727 165 745 274 704 279 695 165 631 183Z"/>
+    <path fill="#dadcde" d="M805 457 878 599 878 741 832 722 832 610 777 503Z"/>
+    <path fill="#d6d7d6" d="M878 599 905 594 905 759 759 814 649 832 649 805 878 741Z"/>
+    <path fill="#d9dbdb" d="M320 878 375 917 649 805 649 832 384 951 311 905 265 811Z"/>
+  </g>
+  <g id="paper-panels">
+    <path fill="#d8d9d9" d="M137 320 329 229 457 265 649 165 713 256 759 375 695 471 823 631 759 759 567 759 384 878 279 768 174 521Z"/>
+    <path fill="url(#paper)" d="M146 320 329 247 457 293 649 192 704 274 731 375 677 457 777 631 741 731 558 731 384 841 293 741 192 512Z"/>
+    <path fill="#dbdce0" d="M146 320 320 256 393 375 311 512 192 512Z"/>
+    <path fill="#dadbdd" d="M192 512 311 512 384 832 293 741Z"/>
+    <path fill="#dbdcdf" d="M329 247 457 293 649 192 649 265 457 357 384 375Z"/>
+    <path fill="#d7d9d9" d="M649 192 704 274 731 375 677 457 649 439 695 366Z"/>
+    <path fill="#dadcde" d="M677 457 777 631 741 731 567 731 384 841 384 777 567 640Z"/>
+    <path fill="#d8dada" d="M768 631 741 731 567 731 384 841 384 878 567 768 759 759 805 640Z"/>
+  </g>
+  <g id="upper-print">
+    <path fill="#d4d5d2" d="M311 192 512 128 576 137 585 201 375 265 329 247Z"/>
+    <path fill="#d9dadb" d="M329 192 347 186 366 238 347 242ZM370 179 393 174 411 224 389 233ZM416 165 439 160 457 210 434 219ZM462 151 485 146 503 197 480 206ZM512 141 535 141 549 187 526 192Z"/>
+    <path fill="#dadcdd" d="M357 183 366 183 384 233 375 238ZM402 169 411 169 430 219 421 224ZM448 155 457 155 475 206 466 210ZM494 146 503 146 521 192 512 201Z"/>
+    <path fill="#d6d8d5" d="M366 256 585 183 640 192 649 224 439 302Z"/>
+    <path fill="#dadcdd" d="M393 256 585 201 631 201 631 219 439 283Z"/>
+    <path fill="#d6d7d5" d="M457 288 640 229 677 265 512 329Z"/>
+    <path fill="#dadbdc" d="M480 288 640 242 654 256 512 311Z"/>
+    <path fill="#d5d6d4" d="M503 320 654 265 658 288 521 343Z"/>
+  </g>
+  <g id="blue-cross">
+    <path fill="#cadbea" d="M293 366 421 274 512 357 677 274 795 393 649 494 759 576 832 677 695 759 576 649 384 777 265 649 384 512Z"/>
+    <path fill="url(#blue)" d="M311 366 421 293 512 384 677 293 777 393 622 494 759 585 805 677 695 731 576 622 384 750 288 649 411 512Z"/>
+    <path fill="#cedeea" d="M311 366 421 293 512 384 512 439 421 357 347 411Z"/>
+    <path fill="#cadfed" d="M512 384 677 293 777 393 640 480 512 457Z"/>
+    <path fill="#d1dee7" opacity=".65" d="M288 649 411 512 439 544 329 658 384 713 384 750Z"/>
+    <path fill="#c9dced" opacity=".65" d="M576 622 695 731 805 677 759 631 695 658 640 585Z"/>
+    <path fill="#d3dee5" opacity=".55" d="M521 384 677 293 695 311 526 402Z"/>
+  </g>
+  <g id="case-markings">
+    <path fill="#d5d6d3" d="M110 366 137 357 151 393 123 402ZM137 421 165 411 174 439 146 448ZM160 471 183 462 192 489 169 498Z"/>
+    <path fill="#dbdcde" d="M119 366 128 366 137 389 128 389ZM146 421 155 421 160 439 151 439Z"/>
+    <path fill="#d6d7d5" d="M201 576 219 567 238 603 219 613ZM233 640 256 631 274 667 251 677ZM279 722 293 713 311 750 293 759Z"/>
+    <path fill="#dadcde" d="M219 585 229 585 238 599 229 603ZM247 649 256 649 265 663 256 667Z"/>
+    <path fill="#d4d5d2" d="M347 878 375 864 393 887 375 905ZM421 855 448 841 457 859 430 873ZM485 823 512 809 521 827 494 841ZM649 786 677 777 681 795 654 805ZM704 768 727 759 731 777 709 786Z"/>
+    <path fill="#dadcdd" d="M393 905 411 896 421 914 402 923ZM457 878 471 869 480 887 466 896ZM558 832 576 823 585 841 567 850Z"/>
+    <path fill="#d4d5d2" d="M832 585 850 599 855 649 841 640ZM841 695 855 695 855 722 841 727Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X Cancel [disabled state 4/4]</dc:title>
+    <dc:description>Abandon the current data entry and restore the previous values.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/Cancel.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>Cancel.png</legacy:originalFile>
+    <legacy:originalPath>OS X/Cancel.png</legacy:originalPath>
+    <legacy:logicalName>Cancel</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>26e92e082cc09f23ccd64e4868407a5f6e9058c20a79a9618871cbb775c22344</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:26:15+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/Cancel#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.111,-0.0612,-0.0119,209.1254;-0.0657,0.1354,-0.0251,208.6546;-0.0641,-0.1258,0.2592,206.0859</legacy:colourMatrix>
+    <legacy:geometrySha256>8da3d9222723c78f35f09a60a5f04c7945b5fd728afe798ed6c468349516a8f7</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.9009</legacy:fidelityIoU>
+    <legacy:fidelityMAE>9.31</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

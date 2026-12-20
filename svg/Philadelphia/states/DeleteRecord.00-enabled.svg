@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f4f7f7"/>
+      <stop offset=".48" stop-color="#aebcc0"/>
+      <stop offset="1" stop-color="#e6f1f3"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#78898d"/>
+      <stop offset=".17" stop-color="#e4edef"/>
+      <stop offset=".48" stop-color="#b5c3c7"/>
+      <stop offset=".78" stop-color="#f0f5f5"/>
+      <stop offset="1" stop-color="#7e9298"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#07576e"/>
+      <stop offset=".12" stop-color="#148db0"/>
+      <stop offset=".4" stop-color="#41b6d8"/>
+      <stop offset=".7" stop-color="#269bc1"/>
+      <stop offset=".9" stop-color="#08718e"/>
+      <stop offset="1" stop-color="#003e55"/>
+    </linearGradient>
+    <linearGradient id="body-depth" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#002c40" stop-opacity=".65"/>
+      <stop offset=".18" stop-color="#006080" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#005b80" stop-opacity="0"/>
+      <stop offset="1" stop-color="#003b55" stop-opacity=".65"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".44" cy=".36" r=".65">
+      <stop stop-color="#c4f0ff" stop-opacity=".64"/>
+      <stop offset=".45" stop-color="#7edaff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#4ac4f4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="background">
+    <path fill="#fff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="bucket-rim">
+    <path fill="#101b20" d="M17 217C17 117 239 46 512 46S1007 117 1007 217L956 324C882 398 720 444 512 444S142 398 68 324Z"/>
+    <path fill="url(#rim)" d="M43 219C43 136 250 77 512 77S981 136 981 219C981 299 774 361 512 361S43 299 43 219Z"/>
+    <path fill="#6b7c81" d="M68 222C68 154 273 102 512 102S956 154 956 222C956 290 751 341 512 341S68 290 68 222Z"/>
+    <path fill="#d8e4e7" d="M94 222C94 171 290 128 512 128S930 171 930 222C930 279 734 324 512 324S94 279 94 222Z"/>
+  </g>
+  <g id="bucket-body">
+    <path fill="#051a23" d="M40 236C94 307 290 353 512 353S930 307 984 236L905 967C788 996 666 1007 512 1007S236 996 119 967Z"/>
+    <path fill="url(#body)" d="M68 270C165 333 333 367 512 367S859 333 956 270L882 939C774 961 649 973 512 973S250 961 142 939Z"/>
+    <path fill="url(#body-depth)" d="M68 270C165 333 333 367 512 367S859 333 956 270L882 939C774 961 649 973 512 973S250 961 142 939Z"/>
+    <path fill="#002e43" d="M68 270 80 302 154 930C262 956 393 964 512 964 657 964 785 956 873 930L939 290 956 270 882 950C777 973 649 984 512 984 375 984 247 973 142 950Z"/>
+    <path fill="#76d5ed" opacity=".55" d="M94 333 165 905C179 913 196 916 213 919L137 358Z"/>
+    <path fill="#c0f2ff" opacity=".35" d="M199 367 273 930 307 933 245 375Z"/>
+    <path fill="url(#glow)" d="M154 341C367 393 666 393 870 341L808 913C631 950 393 950 216 913Z"/>
+  </g>
+  <g id="metal-lid">
+    <path fill="#1b282d" d="M188 60C188 23 341 0 512 0S836 23 836 60L794 307C700 341 341 341 239 307Z"/>
+    <path fill="url(#metal)" d="M222 68C222 43 353 26 512 26S802 43 802 68L759 290C657 316 367 316 265 290Z"/>
+    <path fill="#f5f8f8" d="M222 68C222 43 353 26 512 26S802 43 802 68 671 111 512 111 222 94 222 68Z"/>
+    <path fill="#6b7c80" d="M247 68C247 51 367 40 512 40S777 51 777 68 657 94 512 94 247 83 247 68Z"/>
+    <path fill="#dce5e6" d="M265 68C341 57 427 54 512 54S683 57 759 68C700 80 614 85 512 85S324 80 265 68Z"/>
+    <path fill="#fff" opacity=".7" d="M239 85C384 119 640 119 785 85L777 111C631 137 393 137 247 111Z"/>
+    <path fill="#64787f" d="M247 290C393 324 631 324 777 290L774 307C631 341 393 341 253 307Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia DeleteRecord [enabled state 1/4]</dc:title>
+    <dc:description>Delete the current record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/DeleteRecord.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>DeleteRecord.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/DeleteRecord.png</legacy:originalPath>
+    <legacy:logicalName>DeleteRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>enabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,0,32x32</legacy:cell>
+    <legacy:sourceSha256>b096dffa1a236f6f273fb2c45efa1b2f26fd2b46f8612650d1985cde2eac22fc</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:06:54+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9027</legacy:fidelityIoU>
+    <legacy:fidelityMAE>51.04</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

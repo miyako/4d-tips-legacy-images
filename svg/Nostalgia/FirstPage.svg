@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="edge-shading" x1="212" y1="228" x2="569" y2="853" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd58a"/>
+      <stop offset="1" stop-color="#e9ac52"/>
+    </linearGradient>
+    <linearGradient id="face-shading" x1="382" y1="228" x2="796" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#555653"/>
+      <stop offset="1" stop-color="#292b29"/>
+    </linearGradient>
+  </defs>
+  <g id="arrow-depth">
+    <path d="M569 256 967 484 569 868Z" fill="url(#face-shading)"/>
+  </g>
+  <g id="arrow-edge">
+    <path d="M231 238 455 355V779L231 662Z" fill="url(#edge-shading)"/>
+  </g>
+  <g id="inset-line">
+    <path d="M275 313 413 382V699L275 630Z" fill="#fffaf0"/>
+  </g>
+  <g id="main-face">
+    <path d="M368 203 853 432V690L568 853 368 754Z" fill="url(#face-shading)"/>
+  </g>
+  <g id="inset-stripes" fill="#fff5dc">
+    <path d="M375 247 400 260V744L375 730Z"/>
+    <path d="M424 274 449 286V769L424 757Z"/>
+    <path d="M472 300 497 312V794L472 782Z"/>
+    <path d="M520 326 545 338V821L520 809Z"/>
+  </g>
+  <g id="lower-face-details" fill="#bca47e">
+    <path d="M571 393 593 404V806L571 819Z"/>
+    <path d="M620 419 642 430V769L620 782Z"/>
+    <path d="M669 445 691 456V735L669 748Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia FirstPage</dc:title>
+    <dc:description>Navigate to the first page of the list.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/FirstPage.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>FirstPage.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/FirstPage.png</legacy:originalPath>
+    <legacy:logicalName>FirstPage</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,27x27</legacy:cell>
+    <legacy:sourceSha256>732a77416cb1c61a90a5fcba48d58ed47648fdc40ecacc96e64d6d8e8da71911</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:31+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.6961</legacy:fidelityIoU>
+    <legacy:fidelityMAE>42.7</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

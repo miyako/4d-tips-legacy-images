@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="arrow-fill" x1="0" y1="320" x2="0" y2="832" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#096d97"/>
+      <stop offset=".48" stop-color="#0a86ba"/>
+      <stop offset="1" stop-color="#118bc2"/>
+    </linearGradient>
+  </defs>
+  <g id="arrow-outline">
+    <path d="M32 512 320 160V320H992V704H320V864Z" fill="#222126" stroke="#45463c" stroke-linejoin="round" stroke-width="32"/>
+  </g>
+  <g id="arrow-body">
+    <path d="M96 512 288 256V384H928V640H288V768Z" fill="url(#arrow-fill)"/>
+  </g>
+  <g id="edge-highlight">
+    <path d="M96 512 288 256V384H928V416H256V336L128 512Z" fill="#0d4f60" opacity=".65"/>
+    <path d="M96 512 288 768V640H928V608H256V736Z" fill="#1787bc" opacity=".55"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Philadelphia PreviousRecord [over state 2/4]</dc:title>
+    <dc:description>Navigate to the previous record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Philadelphia/PreviousRecord.png</dc:source>
+    <legacy:theme>Philadelphia</legacy:theme>
+    <legacy:originalFile>PreviousRecord.png</legacy:originalFile>
+    <legacy:originalPath>Philadelphia/PreviousRecord.png</legacy:originalPath>
+    <legacy:logicalName>PreviousRecord</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>over</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,32,32x32</legacy:cell>
+    <legacy:sourceSha256>4c6ffb573133bc06148ad11663466d1dd4712236a16764859a0fb8901a7757e9</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:48+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>Philadelphia/PreviousRecord#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>0.2464,-0.3608,-0.0701,71.6938;-0.9322,1.0716,-0.3554,73.6737;-0.6271,-1.2312,1.7161,62.0761</legacy:colourMatrix>
+    <legacy:geometrySha256>f70736d1e7b8da3979ceba205bcdb40a890dd3977a70340377c16148af0659f5</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8411</legacy:fidelityIoU>
+    <legacy:fidelityMAE>24.89</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

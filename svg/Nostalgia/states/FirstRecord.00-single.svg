@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="facade" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#faf8df"/>
+      <stop offset="1" stop-color="#c9c8ae"/>
+    </linearGradient>
+    <linearGradient id="warm-windows" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e9b64b"/>
+      <stop offset="1" stop-color="#b67d24"/>
+    </linearGradient>
+    <linearGradient id="cooling" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e7f3fa"/>
+      <stop offset="1" stop-color="#a4c4d2"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-tower" stroke="#343735" stroke-linejoin="round">
+    <path d="M622 252 806 353V636L622 537Z" fill="#f1f0df" stroke-width="31"/>
+    <path d="M806 353 863 321V614L806 636Z" fill="#9faaa5" stroke-width="24"/>
+    <path d="M622 252 679 221 863 321 806 353Z" fill="#ffffed" stroke-width="28"/>
+    <path d="M663 317 740 360V474L663 431Z" fill="url(#cooling)" stroke-width="18"/>
+    <path d="M760 371 781 383V498L760 486Z" fill="#fffce1" stroke-width="14"/>
+  </g>
+  <g id="middle-tower" stroke="#343735" stroke-linejoin="round">
+    <path d="M475 317 631 404V696L475 610Z" fill="url(#facade)" stroke-width="31"/>
+    <path d="M631 404 688 371V663L631 696Z" fill="#8e9b97" stroke-width="24"/>
+    <path d="M475 317 532 286 688 371 631 404Z" fill="#fcfbe9" stroke-width="28"/>
+    <path d="M504 360 551 387V474L504 447Z" fill="#b7c8c9" stroke-width="14"/>
+    <path d="M580 415 610 431V518L580 502Z" fill="#e3e7d8" stroke-width="14"/>
+    <path d="M496 518 614 584V649L496 584Z" fill="#aebbb3" stroke-width="14"/>
+  </g>
+  <g id="upper-orange-building" stroke="#4b4631" stroke-linejoin="round">
+    <path d="M367 232 492 302V518L367 447Z" fill="#d7a342" stroke-width="24"/>
+    <path d="M492 302 559 268V486L492 518Z" fill="#f0c65c" stroke-width="24"/>
+    <path d="M367 232 434 197 559 268 492 302Z" fill="#f5d77c" stroke-width="26"/>
+    <path d="M390 290 462 329V367L390 328Z" fill="#f7dda0" stroke-width="14"/>
+    <path d="M390 383 462 422V459L390 420Z" fill="#f5dda0" stroke-width="14"/>
+    <path d="M512 340 535 328V367L512 379Z" fill="#8d793e" stroke-width="10"/>
+  </g>
+  <g id="left-building" stroke="#343735" stroke-linejoin="round">
+    <path d="M221 386 351 459V800L221 727Z" fill="url(#facade)" stroke-width="31"/>
+    <path d="M351 459 438 415V757L351 800Z" fill="#929b94" stroke-width="26"/>
+    <path d="M221 386 308 341 438 415 351 459Z" fill="#f6f5e5" stroke-width="28"/>
+    <path d="M260 442 321 474V551L260 519Z" fill="#a5c3d0" stroke-width="18"/>
+    <path d="M260 596 321 627V704L260 673Z" fill="#b4cbd2" stroke-width="18"/>
+    <path d="M369 498 403 481V558L369 575Z" fill="#d9e3df" stroke-width="14"/>
+    <path d="M369 620 403 603V681L369 698Z" fill="#d9e3df" stroke-width="14"/>
+  </g>
+  <g id="central-front-building" stroke="#343735" stroke-linejoin="round">
+    <path d="M321 540 466 621V873L321 792Z" fill="#eee9c9" stroke-width="28"/>
+    <path d="M466 621 559 572V824L466 873Z" fill="#b0b4a1" stroke-width="26"/>
+    <path d="M321 540 414 491 559 572 466 621Z" fill="#fff9df" stroke-width="28"/>
+    <path d="M355 602 424 641V716L355 677Z" fill="#a9bdc0" stroke-width="18"/>
+    <path d="M355 728 424 767V832L355 793Z" fill="#b2c1bd" stroke-width="18"/>
+    <path d="M490 662 520 647V720L490 735Z" fill="#7b8b83" stroke-width="10"/>
+    <path d="M490 779 520 764V827L490 842Z" fill="#7b8b83" stroke-width="10"/>
+  </g>
+  <g id="right-building" stroke="#343735" stroke-linejoin="round">
+    <path d="M568 694 723 610V821L568 905Z" fill="#d4d8c8" stroke-width="28"/>
+    <path d="M723 610 815 561V772L723 821Z" fill="#9ca8a2" stroke-width="26"/>
+    <path d="M568 694 660 643 815 561 723 610Z" fill="#f0f1df" stroke-width="24"/>
+    <path d="M597 737 656 708V779L597 808Z" fill="#8fa3a4" stroke-width="14"/>
+    <path d="M752 658 785 641V712L752 729Z" fill="#d4ddd1" stroke-width="10"/>
+    <path d="M752 760 785 742V793L752 811Z" fill="#6f8582" stroke-width="10"/>
+  </g>
+  <g id="entrance-and-foundation" stroke="#343735" stroke-linejoin="round">
+    <path d="M275 779 385 842 475 796 568 850 719 768 815 717V775L719 827 568 909 475 854 385 901 275 838Z" fill="#f1f0df" stroke-width="26"/>
+    <path d="M385 842V901M475 796V854M568 850V909M719 768V827" fill="none" stroke-width="20"/>
+    <path d="M296 794 363 832V859L296 821Z" fill="#a2aaa0" stroke-width="10"/>
+    <path d="M504 827 547 852V877L504 852Z" fill="#a2aaa0" stroke-width="10"/>
+    <path d="M648 848 701 821V847L648 874Z" fill="#a2aaa0" stroke-width="10"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia FirstRecord</dc:title>
+    <dc:description>Navigate to the first record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/FirstRecord.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>FirstRecord.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/FirstRecord.png</legacy:originalPath>
+    <legacy:logicalName>FirstRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,27x27</legacy:cell>
+    <legacy:sourceSha256>b7c1c569151bcd964ec9ee3d344e24b05c794886b610c186740cc0ebaf606ed2</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:24:53+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7565</legacy:fidelityIoU>
+    <legacy:fidelityMAE>46.03</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

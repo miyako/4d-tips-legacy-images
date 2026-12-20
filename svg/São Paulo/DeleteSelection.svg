@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="128" viewBox="0 0 32 128" data-legacy-theme="São Paulo" data-legacy-file="DeleteSelection.png">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+      <rdf:Description rdf:about="">
+        <dc:title>São Paulo DeleteSelection</dc:title>
+        <dc:description>Delete the selected record(s).</dc:description>
+        <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/S%C3%A3o%20Paulo/DeleteSelection.png</dc:source>
+        <legacy:theme>São Paulo</legacy:theme>
+        <legacy:originalFile>DeleteSelection.png</legacy:originalFile>
+        <legacy:originalPath>São Paulo/DeleteSelection.png</legacy:originalPath>
+        <legacy:logicalName>DeleteSelection</legacy:logicalName>
+        <legacy:kind>sprite</legacy:kind>
+        <legacy:spriteStates>4</legacy:spriteStates>
+        <legacy:spriteLayout>enabled@0,0,32x32,over@0,32,32x32,down@0,64,32x32,disabled@0,96,32x32</legacy:spriteLayout>
+        <legacy:sourceSha256>035138187b1908b799a747da4e549c751404be9a3adf3f1975d33b050bbcc639</legacy:sourceSha256>
+        <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+        <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+        <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+        <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+        <legacy:convertedAt>2026-12-20T14:00:48+00:00</legacy:convertedAt>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
+        <legacy:sharedArtwork>true</legacy:sharedArtwork>
+        <legacy:artworkSha256>826c44597119c18c3c28b1116083c197424bf85ab701bd3d2b65b57eec11f86b</legacy:artworkSha256>
+        <legacy:artworkMaster>São Paulo/DeleteSelection#0</legacy:artworkMaster>
+        <legacy:stateModifiers>colour-only; states share one geometry, differ by a measured RGB affine transform</legacy:stateModifiers>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="state-00-enabled" transform="translate(0 0) scale(0.03125 0.03125)"><g xmlns="http://www.w3.org/2000/svg" id="s0-carton-back">
+    <path d="M82 341 418 12 856 226 835 683 542 1006 198 841Z" fill="#8fae96" stroke="#304f43" stroke-linejoin="round" stroke-width="29"/>
+    <path d="M418 15 847 226 539 509 88 341Z" fill="#c1d2b4" stroke="#496653" stroke-linejoin="round" stroke-width="23"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-carton-interior">
+    <path d="M143 344 418 76 792 235 530 482Z" fill="#9ab99b" stroke="#486c55" stroke-width="17"/>
+    <path d="M418 79 418 329 143 344Z" fill="#e0e3c5"/>
+    <path d="M418 329 786 238 530 478Z" fill="#7f9e80"/>
+    <path d="M418 79 418 329 786 238Z" fill="none" stroke="#476951" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-lid-fold">
+    <path d="M414 64 433 76 430 329 414 344 399 335Z" fill="#d8e0bd" stroke="#4b6d53" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M436 219 573 271 582 294 436 253Z" fill="#d7dfbb" stroke="#57745a" stroke-linejoin="round" stroke-width="15"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-carton-front">
+    <path d="M88 341 539 509 542 1006 198 841Z" fill="#a9c3a0" stroke="#3a5b48" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M128 405 509 530 509 926 235 802Z" fill="#d4dfb9"/>
+    <path d="M140 430 201 448 222 542 168 527ZM244 469 311 491 326 582 259 561ZM354 506 421 527 427 625 366 597Z" fill="#edf0d0"/>
+    <path d="M180 573 244 594 265 674 207 652ZM286 613 354 640 369 728 305 698ZM402 658 466 683 466 771 418 750Z" fill="#e9edc9"/>
+    <path d="M226 704 290 738 311 808 250 777ZM335 756 399 786 414 859 357 832ZM442 802 485 823 485 899 457 881Z" fill="#e8edc9"/>
+    <path d="M131 399 219 805 509 945 506 530Z" fill="none" stroke="#6e926e" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M119 393 530 518 530 555 131 430Z" fill="#e3e8c6" stroke="#4e7053" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M530 512 835 241 835 686 542 1006Z" fill="#b5cbaa" stroke="#3a5b48" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M570 555 798 338 798 677 573 911Z" fill="#d5dfbc"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-carton-side-fold">
+    <path d="M823 277 841 253 832 677 573 963 564 926 805 674Z" fill="#6b987b" stroke="#355947" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s0-carton-edge-details">
+    <path d="M207 829 539 975 539 1006 201 844Z" fill="#8faf8b" stroke="#355443" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M573 923 808 680 832 683 582 960Z" fill="#c6d5b0" stroke="#3b5b47" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M558 546 570 546 576 920 561 936Z" fill="#edf0ce" opacity=".7"/>
+  </g>
+</g>
+  <g id="state-01-over" transform="translate(0 32) scale(0.03125 0.03125)"><g xmlns="http://www.w3.org/2000/svg" id="s1-carton-back">
+    <path d="M82 341 418 12 856 226 835 683 542 1006 198 841Z" fill="#6c7d71" stroke="#234953" stroke-linejoin="round" stroke-width="29"/>
+    <path d="M418 15 847 226 539 509 88 341Z" fill="#678076" stroke="#2e5554" stroke-linejoin="round" stroke-width="23"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-carton-interior">
+    <path d="M143 344 418 76 792 235 530 482Z" fill="#72856e" stroke="#416254" stroke-width="17"/>
+    <path d="M418 79 418 329 143 344Z" fill="#55777a"/>
+    <path d="M418 329 786 238 530 478Z" fill="#5c7861"/>
+    <path d="M418 79 418 329 786 238Z" fill="none" stroke="#3a5f51" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-lid-fold">
+    <path d="M414 64 433 76 430 329 414 344 399 335Z" fill="#5b7e73" stroke="#3c6250" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M436 219 573 271 582 294 436 253Z" fill="#5a7e72" stroke="#365f52" stroke-linejoin="round" stroke-width="15"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-carton-front">
+    <path d="M88 341 539 509 542 1006 198 841Z" fill="#6d866b" stroke="#2e5450" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M128 405 509 530 509 926 235 802Z" fill="#608370"/>
+    <path d="M140 430 201 448 222 542 168 527ZM244 469 311 491 326 582 259 561ZM354 506 421 527 427 625 366 597Z" fill="#5e7e7e"/>
+    <path d="M180 573 244 594 265 674 207 652ZM286 613 354 640 369 728 305 698ZM402 658 466 683 466 771 418 750Z" fill="#5c8077"/>
+    <path d="M226 704 290 738 311 808 250 777ZM335 756 399 786 414 859 357 832ZM442 802 485 823 485 899 457 881Z" fill="#5e8177"/>
+    <path d="M131 399 219 805 509 945 506 530Z" fill="none" stroke="#5a7b55" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M119 393 530 518 530 555 131 430Z" fill="#5b7e78" stroke="#3d644d" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M530 512 835 241 835 686 542 1006Z" fill="#6b8470" stroke="#2e5450" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M570 555 798 338 798 677 573 911Z" fill="#5f8074"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-carton-side-fold">
+    <path d="M823 277 841 253 832 677 573 963 564 926 805 674Z" fill="#788664" stroke="#345652" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s1-carton-edge-details">
+    <path d="M207 829 539 975 539 1006 201 844Z" fill="#698462" stroke="#254d4f" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M573 923 808 680 832 683 582 960Z" fill="#61826e" stroke="#2c534f" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M558 546 570 546 576 920 561 936Z" fill="#5d7f7b" opacity=".7"/>
+  </g>
+</g>
+  <g id="state-02-down" transform="translate(0 64) scale(0.03125 0.03125)"><g xmlns="http://www.w3.org/2000/svg" id="s2-carton-back">
+    <path d="M82 341 418 12 856 226 835 683 542 1006 198 841Z" fill="#879b3c" stroke="#256127" stroke-linejoin="round" stroke-width="29"/>
+    <path d="M418 15 847 226 539 509 88 341Z" fill="#859f43" stroke="#356f2b" stroke-linejoin="round" stroke-width="23"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-carton-interior">
+    <path d="M143 344 418 76 792 235 530 482Z" fill="#8fa43d" stroke="#4c7d2b" stroke-width="17"/>
+    <path d="M418 79 418 329 143 344Z" fill="#739647"/>
+    <path d="M418 329 786 238 530 478Z" fill="#719636"/>
+    <path d="M418 79 418 329 786 238Z" fill="none" stroke="#437a2a" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-lid-fold">
+    <path d="M414 64 433 76 430 329 414 344 399 335Z" fill="#7a9d45" stroke="#467d2b" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M436 219 573 271 582 294 436 253Z" fill="#789d45" stroke="#407a2c" stroke-linejoin="round" stroke-width="15"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-carton-front">
+    <path d="M88 341 539 509 542 1006 198 841Z" fill="#8aa63e" stroke="#346e28" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M128 405 509 530 509 926 235 802Z" fill="#7fa244"/>
+    <path d="M140 430 201 448 222 542 168 527ZM244 469 311 491 326 582 259 561ZM354 506 421 527 427 625 366 597Z" fill="#809e4a"/>
+    <path d="M180 573 244 594 265 674 207 652ZM286 613 354 640 369 728 305 698ZM402 658 466 683 466 771 418 750Z" fill="#7da048"/>
+    <path d="M226 704 290 738 311 808 250 777ZM335 756 399 786 414 859 357 832ZM442 802 485 823 485 899 457 881Z" fill="#7fa148"/>
+    <path d="M131 399 219 805 509 945 506 530Z" fill="none" stroke="#6e9931" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M119 393 530 518 530 555 131 430Z" fill="#7b9d47" stroke="#47802b" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M530 512 835 241 835 686 542 1006Z" fill="#89a441" stroke="#346e28" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M570 555 798 338 798 677 573 911Z" fill="#7ea045"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-carton-side-fold">
+    <path d="M823 277 841 253 832 677 573 963 564 926 805 674Z" fill="#91a535" stroke="#3a7028" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s2-carton-edge-details">
+    <path d="M207 829 539 975 539 1006 201 844Z" fill="#83a339" stroke="#286627" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M573 923 808 680 832 683 582 960Z" fill="#7fa242" stroke="#306d28" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M558 546 570 546 576 920 561 936Z" fill="#7f9f49" opacity=".7"/>
+  </g>
+</g>
+  <g id="state-03-disabled" transform="translate(0 96) scale(0.03125 0.03125)"><g xmlns="http://www.w3.org/2000/svg" id="s3-carton-back">
+    <path d="M82 341 418 12 856 226 835 683 542 1006 198 841Z" fill="#7f7261" stroke="#343743" stroke-linejoin="round" stroke-width="29"/>
+    <path d="M418 15 847 226 539 509 88 341Z" fill="#7d7772" stroke="#40454e" stroke-linejoin="round" stroke-width="23"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-carton-interior">
+    <path d="M143 344 418 76 792 235 530 482Z" fill="#857b68" stroke="#525350" stroke-width="17"/>
+    <path d="M418 79 418 329 143 344Z" fill="#6f707a"/>
+    <path d="M418 329 786 238 530 478Z" fill="#6e6c62"/>
+    <path d="M418 79 418 329 786 238Z" fill="none" stroke="#4b4f50" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-lid-fold">
+    <path d="M414 64 433 76 430 329 414 344 399 335Z" fill="#74777b" stroke="#4d5253" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M436 219 573 271 582 294 436 253Z" fill="#73767c" stroke="#495056" stroke-linejoin="round" stroke-width="15"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-carton-front">
+    <path d="M88 341 539 509 542 1006 198 841Z" fill="#817d6f" stroke="#3f434a" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M128 405 509 530 509 926 235 802Z" fill="#787b7c"/>
+    <path d="M140 430 201 448 222 542 168 527ZM244 469 311 491 326 582 259 561ZM354 506 421 527 427 625 366 597Z" fill="#79787e"/>
+    <path d="M180 573 244 594 265 674 207 652ZM286 613 354 640 369 728 305 698ZM402 658 466 683 466 771 418 750Z" fill="#767980"/>
+    <path d="M226 704 290 738 311 808 250 777ZM335 756 399 786 414 859 357 832ZM442 802 485 823 485 899 457 881Z" fill="#787b80"/>
+    <path d="M131 399 219 805 509 945 506 530Z" fill="none" stroke="#6c6e61" stroke-linejoin="round" stroke-width="20"/>
+    <path d="M119 393 530 518 530 555 131 430Z" fill="#75777d" stroke="#4e5555" stroke-linejoin="round" stroke-width="17"/>
+    <path d="M530 512 835 241 835 686 542 1006Z" fill="#807b71" stroke="#3f434a" stroke-linejoin="round" stroke-width="27"/>
+    <path d="M570 555 798 338 798 677 573 911Z" fill="#77787a"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-carton-side-fold">
+    <path d="M823 277 841 253 832 677 573 963 564 926 805 674Z" fill="#87795b" stroke="#444648" stroke-linejoin="round" stroke-width="21"/>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="s3-carton-edge-details">
+    <path d="M207 829 539 975 539 1006 201 844Z" fill="#7c7969" stroke="#363c48" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M573 923 808 680 832 683 582 960Z" fill="#787a78" stroke="#3d434b" stroke-linejoin="round" stroke-width="18"/>
+    <path d="M558 546 570 546 576 920 561 936Z" fill="#787980" opacity=".7"/>
+  </g>
+</g>
+</svg>

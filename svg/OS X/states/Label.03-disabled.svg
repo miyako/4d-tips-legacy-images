@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f1f1f2"/>
+      <stop offset=".3" stop-color="#f6f6f5"/>
+      <stop offset="1" stop-color="#f8f8f9"/>
+    </linearGradient>
+    <linearGradient id="edge-shading" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ececed"/>
+      <stop offset="1" stop-color="#f3f3f3"/>
+    </linearGradient>
+  </defs>
+  <g id="press-offset" transform="translate(0.046875 0)">
+    <g id="paper-edge">
+      <path fill="url(#edge-shading)" d="M222 424 469 273 800 745 402 962 341 933Z"/>
+      <path fill="#ededee" d="M222 424 250 414 379 928 341 933Z"/>
+      <path fill="#f4f4f4" d="M250 414 469 273 800 745 427 928Z"/>
+    </g>
+    <g id="paper-face">
+      <path fill="url(#paper-shading)" d="M280 400 469 273 800 745 448 928Z"/>
+      <path fill="#f8f8f9" opacity=".55" d="M469 273 800 745 779 757 457 290Z"/>
+      <path fill="#efefef" opacity=".65" d="M280 400 299 389 469 907 448 928Z"/>
+    </g>
+    <g id="paper-creases">
+      <path fill="#ececec" d="M357 363 375 352 597 809 578 818Z"/>
+      <path fill="#f8f8f9" opacity=".65" d="M375 352 384 348 607 804 597 809Z"/>
+      <path fill="#eeeeee" d="M384 517 407 505 439 571 416 583ZM512 640 535 629 567 695 544 706Z"/>
+    </g>
+    <g id="binding">
+      <path fill="#eaeaea" d="M229 105 249 93 389 384 369 395Z"/>
+      <path fill="#f1f1f0" d="M249 93 256 100 397 379 389 384Z"/>
+      <path fill="#e8e8e9" d="M363 386 386 373 419 442 395 455Z"/>
+      <path fill="#f3f3f3" d="M395 455 419 442 422 452 399 465Z"/>
+    </g>
+  </g>
+  <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X Label [disabled state 4/4]</dc:title>
+    <dc:description>Print labels for the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/Label.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>Label.png</legacy:originalFile>
+    <legacy:originalPath>OS X/Label.png</legacy:originalPath>
+    <legacy:logicalName>Label</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>3</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,144,48x48</legacy:cell>
+    <legacy:sourceSha256>4863d04ea97c6aa3d32e526674742bc316e280dfe27b4fe19375ae06c95f964b</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.75</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:55:32+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/Label#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine+press-offset</legacy:derivationMethod>
+    <legacy:colourMatrix>0.6298,-0.3936,-0.0764,207.0364;0.4228,-0.4302,0.1612,208.8933;-0.2188,-0.4295,0.787,213.7763</legacy:colourMatrix>
+    <legacy:geometrySha256>5343dcafcd2c7d6f66c186739391bfdeea444dc2bdee4eea1bbfd891b66b9688</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:postprocess1>removed top-level element #1 (opaque backdrop behind a transparent icon)</legacy:postprocess1>
+    <legacy:fidelityIoU>0.8018</legacy:fidelityIoU>
+    <legacy:fidelityMAE>2.21</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

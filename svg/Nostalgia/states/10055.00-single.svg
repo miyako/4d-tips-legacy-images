@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="eraser-shading" x1="256" y1="333" x2="614" y2="691" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a6baff"/>
+      <stop offset="1" stop-color="#6486ed"/>
+    </linearGradient>
+  </defs>
+  <g id="eraser">
+    <path d="M169 476 445 200Q481 164 517 200L742 425Q773 456 742 486L466 763Q435 794 399 763L169 538Q138 507 169 476Z" fill="url(#eraser-shading)" stroke="#171717" stroke-linejoin="round" stroke-width="46"/>
+    <path d="M189 481 456 215Q476 195 497 215L676 394 471 599Z" fill="#d9e3ff"/>
+    <path d="M471 599 676 394 727 445 471 722 420 671Z" fill="#3e6ce9"/>
+    <path d="M189 481 420 671 471 722 435 763 169 517Z" fill="#a6baff"/>
+  </g>
+  <g id="ground-line">
+    <path d="M92 773H138V814H92Z" fill="#171717"/>
+    <path d="M195 814H860V860H195Z" fill="#171717"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia 10055</dc:title>
+    <dc:description>Unnamed legacy resource (REZ id 10055); role not recorded in the archive.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/10055.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>10055.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/10055.png</legacy:originalPath>
+    <legacy:resourceId>10055</legacy:resourceId>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,19x18</legacy:cell>
+    <legacy:sourceSha256>b9128478e6e85ae4d17a6130ba64772d7b6aa12da5cf973cab1055fb5dc7ac36</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:18+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.5456</legacy:fidelityIoU>
+    <legacy:fidelityMAE>48.36</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

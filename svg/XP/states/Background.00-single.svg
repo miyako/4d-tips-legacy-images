@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4" height="4" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eae8dc"/>
+      <stop offset="0.7" stop-color="#eae8dc"/>
+      <stop offset="0.8" stop-color="#e9e6d8"/>
+      <stop offset="1" stop-color="#d1d0bf"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <path fill="url(#paper)" d="M406 0H618V1024H406Z"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>XP Background</dc:title>
+    <dc:description>Form window background strip, tiled across the form window.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/XP/Background.png</dc:source>
+    <legacy:theme>XP</legacy:theme>
+    <legacy:originalFile>Background.png</legacy:originalFile>
+    <legacy:originalPath>XP/Background.png</legacy:originalPath>
+    <legacy:logicalName>Background</legacy:logicalName>
+    <legacy:kind>chrome</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,4x20</legacy:cell>
+    <legacy:sourceSha256>e0ad26693af033b0db3824f5383f25263425ea3a59ff76e3dd73a2b294073ee6</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.45</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T13:58:08+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.9444</legacy:fidelityIoU>
+    <legacy:fidelityMAE>1.06</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

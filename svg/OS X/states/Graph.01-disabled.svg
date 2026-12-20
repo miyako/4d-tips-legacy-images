@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frame-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5e5c5b"/>
+      <stop offset=".42" stop-color="#504f50"/>
+      <stop offset=".72" stop-color="#5a5858"/>
+      <stop offset="1" stop-color="#444446"/>
+    </linearGradient>
+    <linearGradient id="screen-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#131718"/>
+      <stop offset="1" stop-color="#171b1f"/>
+    </linearGradient>
+    <linearGradient id="chart-line" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#000c28"/>
+      <stop offset="1" stop-color="#363847"/>
+    </linearGradient>
+    <linearGradient id="bottom-trim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5d5b5a"/>
+      <stop offset="1" stop-color="#4b4a4c"/>
+    </linearGradient>
+  </defs>
+  <g id="outer-frame">
+    <path d="M105 137H940V901H105Z" fill="#504f50"/>
+    <path d="M119 152H922V884H119Z" fill="url(#frame-metal)"/>
+    <path d="M137 171H905V866H137Z" fill="#313336"/>
+    <path d="M145 182H896V853H145Z" fill="#141718"/>
+  </g>
+  <g id="screen">
+    <path d="M171 213H875V823H171Z" fill="url(#screen-shade)"/>
+    <path d="M171 213H875V256H171Z" fill="#131717"/>
+    <path d="M171 768H875V823H171Z" fill="#10161b"/>
+  </g>
+  <g id="rising-graph-shadow" fill="#0f1417">
+    <path d="M205 751 239 751 239 341 273 341 273 751 307 751 307 375 341 375 341 751 375 751 375 708 410 708 410 751 444 751 444 614 478 614 478 751 512 751 512 478 546 478 546 751 580 751 580 649 614 649 614 751 649 751 649 649 683 649 683 751 717 751 717 691 751 691 751 751 785 751 785 717 819 717 819 751H853V785H205Z"/>
+  </g>
+  <g id="rising-graph-bars" fill="url(#chart-line)">
+    <path d="M222 751V375H256V751Z"/>
+    <path d="M324 759V410H358V759Z"/>
+    <path d="M461 759V649H495V759Z"/>
+    <path d="M597 759V678H631V759Z"/>
+    <path d="M734 759V734H768V759Z"/>
+    <path d="M478 751V503H512V751Z"/>
+    <path d="M649 751V649H683V751Z"/>
+  </g>
+  <g id="graph-highlights" fill="#40404f" opacity=".6">
+    <path d="M239 393H247V734H239Z"/>
+    <path d="M341 427H350V734H341Z"/>
+    <path d="M478 521H486V734H478Z"/>
+    <path d="M614 695H623V734H614Z"/>
+  </g>
+  <g id="graph-baseline">
+    <path d="M205 759H853V785H205Z" fill="#262b3e"/>
+    <path d="M205 759H853V768H205Z" fill="#474650"/>
+  </g>
+  <g id="bezel-highlights">
+    <path d="M137 171H905V188H137Z" fill="#5c5a5a"/>
+    <path d="M137 188H154V836H137Z" fill="#404043"/>
+    <path d="M887 188H905V836H887Z" fill="#515051"/>
+    <path d="M137 836H896V853H137Z" fill="#555355"/>
+    <path d="M119 862H922V887H119Z" fill="url(#bottom-trim)"/>
+    <path d="M137 887H887V896H137Z" fill="#464649"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>OS X Graph [disabled state 2/4]</dc:title>
+    <dc:description>Display a graph of the current selection.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/OS X/Graph.png</dc:source>
+    <legacy:theme>OS X</legacy:theme>
+    <legacy:originalFile>Graph.png</legacy:originalFile>
+    <legacy:originalPath>OS X/Graph.png</legacy:originalPath>
+    <legacy:logicalName>Graph</legacy:logicalName>
+    <legacy:kind>sprite</legacy:kind>
+    <legacy:stateIndex>1</legacy:stateIndex>
+    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:spriteStates>4</legacy:spriteStates>
+    <legacy:cell>0,48,48x48</legacy:cell>
+    <legacy:sourceSha256>750b0a2367a76e26f75ccccfb386e641732257bd659229c34e38865a034347e7</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:29:30+00:00</legacy:convertedAt>
+    <legacy:derivedFrom>OS X/Graph#0</legacy:derivedFrom>
+    <legacy:derivationMethod>rgb-affine</legacy:derivationMethod>
+    <legacy:colourMatrix>1.2608,-0.8049,-0.1563,18.9446;1.3614,-1.6027,0.5191,22.3218;0.2536,0.4979,-0.4761,22.2144</legacy:colourMatrix>
+    <legacy:geometrySha256>17624e35b609052d0159dc7c8cf45654d56ad7f1c9c804d3014080e6b56e2f71</legacy:geometrySha256>
+    <legacy:sharedArtwork>true</legacy:sharedArtwork>
+    <legacy:artworkMasterState>enabled</legacy:artworkMasterState>
+    <legacy:fidelityIoU>0.8011</legacy:fidelityIoU>
+    <legacy:fidelityMAE>19.31</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>

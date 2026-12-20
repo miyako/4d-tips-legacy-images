@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5f5f5"/>
+      <stop offset=".45" stop-color="#c6c6c6"/>
+      <stop offset="1" stop-color="#858585"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#b8b8b8"/>
+    </linearGradient>
+  </defs>
+  <g id="rear-handle" stroke="#242424" stroke-linejoin="round" stroke-width="37">
+    <path d="M775 341H837V556H775Z" fill="#bdbdbd"/>
+    <path d="M830 417H922V556H830Z" fill="#d0d0d0"/>
+  </g>
+  <g id="lower-tool" stroke="#202020" stroke-linejoin="round" stroke-width="37">
+    <path d="M556 669H669V885H556Z" fill="url(#metal)"/>
+    <path d="M669 669H753V805L669 885Z" fill="#999"/>
+    <path d="M556 885H669L753 805V885L669 944H556Z" fill="#b8b8b8"/>
+  </g>
+  <g id="tool-head" stroke="#222" stroke-linejoin="round" stroke-width="37">
+    <path d="M391 241 611 143 830 241 830 315 611 417 391 315Z" fill="url(#rim)"/>
+    <path d="M391 241 611 329 830 241 611 143Z" fill="#f5f5f5"/>
+    <path d="M611 329V417" fill="none"/>
+    <path d="M516 241 611 197 705 241 611 285Z" fill="#9b9b9b" stroke-width="24"/>
+    <path d="M560 241 611 219 662 241 611 263Z" fill="#e6e6e6" stroke-width="20"/>
+  </g>
+  <g id="left-stack" stroke="#252525" stroke-linejoin="round" stroke-width="33">
+    <path d="M205 315 512 443 512 859 205 731Z" fill="#bcbcbc"/>
+    <path d="M205 315 512 443 512 516 205 388Z" fill="#ececec"/>
+    <path d="M205 443 512 571 512 644 205 516Z" fill="#e2e2e2"/>
+    <path d="M205 571 512 699 512 772 205 644Z" fill="#d5d5d5"/>
+    <path d="M205 699 512 827 512 859 205 731Z" fill="#dedede"/>
+  </g>
+  <g id="front-stack" stroke="#252525" stroke-linejoin="round" stroke-width="33">
+    <path d="M512 443 790 329 790 702 512 859Z" fill="url(#metal)"/>
+    <path d="M512 516 790 402V475L512 589Z" fill="#e8e8e8"/>
+    <path d="M512 644 790 530V603L512 717Z" fill="#dedede"/>
+    <path d="M512 772 790 658V702L512 859Z" fill="#b4b4b4"/>
+    <path d="M592 402 669 369V775L592 819Z" fill="#fafafa"/>
+    <path d="M691 358 753 329V735L691 772Z" fill="#b1b1b1"/>
+  </g>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:legacy="https://github.com/miyako/4d-tips-legacy-images/ns#">
+  <rdf:Description rdf:about="">
+    <dc:title>Nostalgia DeleteRecord</dc:title>
+    <dc:description>Delete the current record.</dc:description>
+    <dc:source>https://github.com/miyako/4d-tips-legacy-images/blob/main/Nostalgia/DeleteRecord.png</dc:source>
+    <legacy:theme>Nostalgia</legacy:theme>
+    <legacy:originalFile>DeleteRecord.png</legacy:originalFile>
+    <legacy:originalPath>Nostalgia/DeleteRecord.png</legacy:originalPath>
+    <legacy:logicalName>DeleteRecord</legacy:logicalName>
+    <legacy:kind>icon</legacy:kind>
+    <legacy:stateIndex>0</legacy:stateIndex>
+    <legacy:stateRole>single</legacy:stateRole>
+    <legacy:spriteStates>1</legacy:spriteStates>
+    <legacy:cell>0,0,27x27</legacy:cell>
+    <legacy:sourceSha256>5af5f2bab9fcc410d051795a759d0f1e6137f023e9f09751fe7b494b1e6c4199</legacy:sourceSha256>
+    <legacy:generator>Unlimited-SVG (llama-mtmd-cli)</legacy:generator>
+    <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
+    <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
+    <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
+    <legacy:projector>mmproj-Unlimited-SVG-F16.gguf</legacy:projector>
+    <legacy:prompt>SVG:</legacy:prompt>
+    <legacy:temperature>0.6</legacy:temperature>
+    <legacy:maxTokens>30000</legacy:maxTokens>
+    <legacy:contextSize>32768</legacy:contextSize>
+    <legacy:convertedAt>2026-12-20T12:24:37+00:00</legacy:convertedAt>
+    <legacy:fidelityIoU>0.7841</legacy:fidelityIoU>
+    <legacy:fidelityMAE>50.86</legacy:fidelityMAE>
+  </rdf:Description>
+</rdf:RDF></metadata></svg>
