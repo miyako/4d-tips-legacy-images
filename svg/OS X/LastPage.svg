@@ -11,14 +11,14 @@
         <legacy:logicalName>LastPage</legacy:logicalName>
         <legacy:kind>sprite</legacy:kind>
         <legacy:spriteStates>4</legacy:spriteStates>
-        <legacy:spriteLayout>enabled@0,0,48x48,disabled@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
         <legacy:sourceSha256>03efd7a7ba5255eb7b66acedc93056a3e12cf428a902e1d5e221f8ebb56fa886</legacy:sourceSha256>
         <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
         <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
         <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
         <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
         <legacy:convertedAt>2026-12-20T12:30:17+00:00</legacy:convertedAt>
-        <legacy:states>0:enabled 1:disabled 2:down 3:disabled</legacy:states>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
         <legacy:sharedArtwork>true</legacy:sharedArtwork>
         <legacy:artworkSha256>f761c1d3ee9e3067185b324bcd3e58940c478ea2bb76cbce625c0ba460b69eae</legacy:artworkSha256>
         <legacy:artworkMaster>OS X/LastPage#0</legacy:artworkMaster>
@@ -117,7 +117,7 @@
     <path fill="#8f9388" d="M461 840 492 845V860L461 855Z"/>
   </g>
 </g>
-  <g id="state-01-disabled" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-cover-shading" x1="0" y1="0" x2="1" y2="0">
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-cover-shading" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#6e7288"/>
       <stop offset="1" stop-color="#2e399e"/>
     </linearGradient>

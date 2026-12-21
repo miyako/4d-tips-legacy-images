@@ -74,7 +74,7 @@
     <legacy:logicalName>OrderBy</legacy:logicalName>
     <legacy:kind>sprite</legacy:kind>
     <legacy:stateIndex>2</legacy:stateIndex>
-    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:stateRole>down</legacy:stateRole>
     <legacy:spriteStates>4</legacy:spriteStates>
     <legacy:cell>0,96,48x48</legacy:cell>
     <legacy:sourceSha256>93d74570e4dd55d4a2978c522811204b12ead287f724dd58b34759711ae4f405</legacy:sourceSha256>

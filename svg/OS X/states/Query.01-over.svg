@@ -154,7 +154,7 @@
     <legacy:logicalName>Query</legacy:logicalName>
     <legacy:kind>sprite</legacy:kind>
     <legacy:stateIndex>1</legacy:stateIndex>
-    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:stateRole>over</legacy:stateRole>
     <legacy:spriteStates>4</legacy:spriteStates>
     <legacy:cell>0,48,48x48</legacy:cell>
     <legacy:sourceSha256>5128e69746f5ff07f28f0cc086491853e4e50b90129225fc4119f9a03a16c9c2</legacy:sourceSha256>

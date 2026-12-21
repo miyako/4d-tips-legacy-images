@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4D legacy icons — every PNG beside its SVG</title>
+<meta name="description" content="All 140 icons of the 4D tips legacy archive, each shown next to the SVG that Unlimited-SVG generated from it. 431 button states, downloadable as one zip.">
+<meta property="og:title" content="4D legacy icons — every PNG beside its SVG">
+<meta property="og:description" content="140 legacy 4D icons, shown beside their SVG conversions. 431 button states, all downloadable.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b63d6'/%3E%3Cpath d='M8 22V10l8 6 8-6v12' fill='none' stroke='white' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body class="mode-side bg-checker">
+
+<header class="top">
+  <div class="wrap">
+    <h1>4D legacy icons <em>— every PNG beside its SVG</em></h1>
+    <p class="lead">
+      The 140 icons of the 4D tips legacy archive, each shown next to the vector file that
+      <a href="https://github.com/miyako/Unlimited-SVG">Unlimited-SVG</a> produced from it.
+      Each icon is drawn once — the <code>enabled</code> state — and <code>over</code>,
+      <code>down</code> and <code>disabled</code> are that same artwork recoloured by a transform
+      measured on the original cells, so a button can never flicker between differently drawn states.
+    </p>
+    <div class="actions">
+      <a class="btn primary" id="download" href="https://github.com/miyako/4d-tips-legacy-images/releases/latest/download/4d-legacy-icons-svg.zip">
+        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13h10"/></svg>
+        Download all images (.zip)
+      </a>
+      <a class="btn" href="https://github.com/miyako/4d-tips-legacy-images">Repository</a>
+      <a class="btn" href="https://github.com/miyako/4d-tips-legacy-images/blob/main/DOCS/SVG-CONVERSION.md">How it was made</a>
+      <a class="btn" href="https://github.com/miyako/4d-tips-legacy-images/releases">Releases</a>
+    </div>
+    <div class="stats" id="stats">
+      <span>Loading the catalog…</span>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="controls">
+      <label class="search">
+        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.2"/><path d="m10.2 10.2 3 3" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Filter by name, theme, description…" autocomplete="off" spellcheck="false" aria-label="Filter icons">
+      </label>
+
+      <fieldset class="chips" id="themes">
+        <legend>Theme</legend>
+      </fieldset>
+
+      <div class="field" id="state-field">
+        <label for="state">State</label>
+        <select id="state">
+          <option value="auto" selected>auto (enabled / only state)</option>
+          <option value="enabled">enabled</option>
+          <option value="over">over</option>
+          <option value="down">down</option>
+          <option value="disabled">disabled</option>
+          <option value="single">single</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="mode">View</label>
+        <select id="mode">
+          <option value="side" selected>side by side</option>
+          <option value="wipe">wipe (PNG ⇄ SVG)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="bg">Background</label>
+        <select id="bg">
+          <option value="checker" selected>transparent</option>
+          <option value="plain">white</option>
+          <option value="dark">dark</option>
+        </select>
+      </div>
+
+      <label class="wipe-control">
+        <span>PNG</span>
+        <input id="wipe" type="range" min="0" max="100" value="50" step="1" aria-label="Wipe position between PNG and SVG">
+        <span>SVG</span>
+      </label>
+    </div>
+    <p class="result-line" id="result-line"></p>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No icon matches that filter.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>
+      Source PNGs come from the 4D tips legacy image archive; SVGs were generated with
+      Baidu's Unlimited-SVG model, run locally through <code>llama-mtmd-cli</code>.
+      Fidelity is measured per cell as silhouette IoU minus a colour penalty — the number on each
+      card is that score (1.0 = indistinguishable). Full provenance lives in
+      <a href="https://github.com/miyako/4d-tips-legacy-images/blob/main/svg/manifest.json">manifest.json</a>,
+      including the model, prompt and hash of every cell.
+    </p>
+    <p>
+      Everything on this page is in the
+      <a href="https://github.com/miyako/4d-tips-legacy-images">repository</a> — the site is the
+      archive, so the paths above are the files themselves.
+    </p>
+  </div>
+</footer>
+
+<dialog class="detail" id="detail">
+  <div class="detail-head">
+    <h2 id="detail-title">Icon</h2>
+    <button class="btn close" id="detail-close" aria-label="Close">Close</button>
+  </div>
+  <div class="detail-body" id="detail-body"></div>
+  <div class="detail-meta" id="detail-meta"></div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

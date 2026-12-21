@@ -11,14 +11,14 @@
         <legacy:logicalName>ShowAll</legacy:logicalName>
         <legacy:kind>sprite</legacy:kind>
         <legacy:spriteStates>4</legacy:spriteStates>
-        <legacy:spriteLayout>enabled@0,0,48x48,disabled@0,48,48x48,disabled@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
         <legacy:sourceSha256>37e89fc922e1e7aca8a808d2d73effb6672883d247d7ddfaa8070bdc854482e5</legacy:sourceSha256>
         <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
         <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
         <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
         <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
         <legacy:convertedAt>2026-12-20T12:37:27+00:00</legacy:convertedAt>
-        <legacy:states>0:enabled 1:disabled 2:disabled 3:disabled</legacy:states>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
         <legacy:sharedArtwork>true</legacy:sharedArtwork>
         <legacy:artworkSha256>cc42ea1d7bb24382627251fc20e3adc0b98657702f789a7376f68e2c83e9194e</legacy:artworkSha256>
         <legacy:artworkMaster>OS X/ShowAll#0</legacy:artworkMaster>
@@ -130,7 +130,7 @@
     <path fill="#d2d4c9" d="M173 454 190 444 199 457 182 467ZM201 510 218 500 226 512 209 522ZM230 573 247 563 254 576 238 586ZM258 638 275 629 282 642 265 651Z"/>
   </g>
 </g>
-  <g id="state-01-disabled" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper" x1="0" y1="0" x2="1" y2="1">
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#494c4b"/>
       <stop offset=".6" stop-color="#4b4c4c"/>
       <stop offset="1" stop-color="#4d4d4f"/>
@@ -234,7 +234,7 @@
     <path fill="#4c494e" d="M173 454 190 444 199 457 182 467ZM201 510 218 500 226 512 209 522ZM230 573 247 563 254 576 238 586ZM258 638 275 629 282 642 265 651Z"/>
   </g>
 </g>
-  <g id="state-02-disabled" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper" x1="0" y1="0" x2="1" y2="1">
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#969791"/>
       <stop offset=".6" stop-color="#999899"/>
       <stop offset="1" stop-color="#9c9c9f"/>

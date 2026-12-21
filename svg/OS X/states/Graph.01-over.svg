@@ -71,7 +71,7 @@
     <legacy:logicalName>Graph</legacy:logicalName>
     <legacy:kind>sprite</legacy:kind>
     <legacy:stateIndex>1</legacy:stateIndex>
-    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:stateRole>over</legacy:stateRole>
     <legacy:spriteStates>4</legacy:spriteStates>
     <legacy:cell>0,48,48x48</legacy:cell>
     <legacy:sourceSha256>750b0a2367a76e26f75ccccfb386e641732257bd659229c34e38865a034347e7</legacy:sourceSha256>

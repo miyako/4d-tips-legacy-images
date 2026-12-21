@@ -1,6 +1,12 @@
 # 4d-tips-legacy-images
 archive of 4D 2004 resources converted to PNG
 
+**[Browse every icon beside its SVG →](https://miyako.github.io/4d-tips-legacy-images/)** ·
+**[Download all images (.zip)](https://github.com/miyako/4d-tips-legacy-images/releases/latest/download/4d-legacy-icons-svg.zip)**
+
+The site is this repository served as-is: the comparisons it shows *are* the
+files, so any path you see on a card is the path you get in the zip.
+
 * "Graph" icon is missing for São Paulo.
 * "ShowSubset" and "Report" icons are missing for São Paulo and Philadelphia.
 * "NextPage" and "PreviousPage" only exists for Nostalgia and OS X.

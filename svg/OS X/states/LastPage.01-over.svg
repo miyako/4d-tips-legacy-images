@@ -102,7 +102,7 @@
     <legacy:logicalName>LastPage</legacy:logicalName>
     <legacy:kind>sprite</legacy:kind>
     <legacy:stateIndex>1</legacy:stateIndex>
-    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:stateRole>over</legacy:stateRole>
     <legacy:spriteStates>4</legacy:spriteStates>
     <legacy:cell>0,48,48x48</legacy:cell>
     <legacy:sourceSha256>03efd7a7ba5255eb7b66acedc93056a3e12cf428a902e1d5e221f8ebb56fa886</legacy:sourceSha256>

@@ -11,14 +11,14 @@
         <legacy:logicalName>Query</legacy:logicalName>
         <legacy:kind>sprite</legacy:kind>
         <legacy:spriteStates>4</legacy:spriteStates>
-        <legacy:spriteLayout>enabled@0,0,48x48,disabled@0,48,48x48,disabled@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
         <legacy:sourceSha256>5128e69746f5ff07f28f0cc086491853e4e50b90129225fc4119f9a03a16c9c2</legacy:sourceSha256>
         <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
         <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
         <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
         <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
         <legacy:convertedAt>2026-12-20T12:55:48+00:00</legacy:convertedAt>
-        <legacy:states>0:enabled 1:disabled 2:disabled 3:disabled</legacy:states>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
         <legacy:sharedArtwork>true</legacy:sharedArtwork>
         <legacy:artworkSha256>3a44fa969b783ad9a2f7358493d9acb4ea392f8d589e01140cb2d705061507c2</legacy:artworkSha256>
         <legacy:artworkMaster>OS X/Query#0</legacy:artworkMaster>
@@ -168,7 +168,7 @@
     <path d="M770 518 778 542" stroke="#eef0e8" stroke-width="10"/>
   </g>
 </g>
-  <g id="state-01-disabled" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper" x1="0" y1="0" x2="1" y2="1">
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#535458"/>
       <stop offset=".45" stop-color="#4c4e51"/>
       <stop offset="1" stop-color="#434447"/>
@@ -310,7 +310,7 @@
     <path d="M770 518 778 542" stroke="#50504f" stroke-width="10"/>
   </g>
 </g>
-  <g id="state-02-disabled" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper" x1="0" y1="0" x2="1" y2="1">
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#a7a8ab"/>
       <stop offset=".45" stop-color="#999a9d"/>
       <stop offset="1" stop-color="#838386"/>

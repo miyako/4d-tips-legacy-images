@@ -11,14 +11,14 @@
         <legacy:logicalName>Graph</legacy:logicalName>
         <legacy:kind>sprite</legacy:kind>
         <legacy:spriteStates>4</legacy:spriteStates>
-        <legacy:spriteLayout>enabled@0,0,48x48,disabled@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
         <legacy:sourceSha256>750b0a2367a76e26f75ccccfb386e641732257bd659229c34e38865a034347e7</legacy:sourceSha256>
         <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
         <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
         <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
         <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
         <legacy:convertedAt>2026-12-20T12:29:24+00:00</legacy:convertedAt>
-        <legacy:states>0:enabled 1:disabled 2:down 3:disabled</legacy:states>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
         <legacy:sharedArtwork>true</legacy:sharedArtwork>
         <legacy:artworkSha256>17624e35b609052d0159dc7c8cf45654d56ad7f1c9c804d3014080e6b56e2f71</legacy:artworkSha256>
         <legacy:artworkMaster>OS X/Graph#0</legacy:artworkMaster>
@@ -86,7 +86,7 @@
     <path d="M137 887H887V896H137Z" fill="#b9bdbe"/>
   </g>
 </g>
-  <g id="state-01-disabled" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-frame-metal" x1="0" y1="0" x2="1" y2="1">
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-frame-metal" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#5e5c5b"/>
       <stop offset=".42" stop-color="#504f50"/>
       <stop offset=".72" stop-color="#5a5858"/>

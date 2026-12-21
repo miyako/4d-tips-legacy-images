@@ -11,14 +11,14 @@
         <legacy:logicalName>OrderBy</legacy:logicalName>
         <legacy:kind>sprite</legacy:kind>
         <legacy:spriteStates>4</legacy:spriteStates>
-        <legacy:spriteLayout>enabled@0,0,48x48,disabled@0,48,48x48,disabled@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
         <legacy:sourceSha256>93d74570e4dd55d4a2978c522811204b12ead287f724dd58b34759711ae4f405</legacy:sourceSha256>
         <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
         <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
         <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
         <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
         <legacy:convertedAt>2026-12-20T12:33:25+00:00</legacy:convertedAt>
-        <legacy:states>0:enabled 1:disabled 2:disabled 3:disabled</legacy:states>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
         <legacy:sharedArtwork>true</legacy:sharedArtwork>
         <legacy:artworkSha256>4d6b6f08cc1c19613b286be008020420f2d787ad88debdf61535ef899688bba3</legacy:artworkSha256>
         <legacy:artworkMaster>OS X/OrderBy#0</legacy:artworkMaster>
@@ -89,7 +89,7 @@
     <path fill="#e5e5e0" d="M297 348 312 353 399 737 389 717Z" opacity=".65"/>
   </g>
 </g>
-  <g id="state-01-disabled" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-leftArc" x1="82" y1="512" x2="430" y2="512" gradientUnits="userSpaceOnUse">
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-leftArc" x1="82" y1="512" x2="430" y2="512" gradientUnits="userSpaceOnUse">
       <stop stop-color="#444446"/>
       <stop offset=".48" stop-color="#4e4e4f"/>
       <stop offset="1" stop-color="#5c5b5a"/>
@@ -152,7 +152,7 @@
     <path fill="#5d5d5c" d="M297 348 312 353 399 737 389 717Z" opacity=".65"/>
   </g>
 </g>
-  <g id="state-02-disabled" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-leftArc" x1="82" y1="512" x2="430" y2="512" gradientUnits="userSpaceOnUse">
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-leftArc" x1="82" y1="512" x2="430" y2="512" gradientUnits="userSpaceOnUse">
       <stop stop-color="#7c7b7f"/>
       <stop offset=".48" stop-color="#908f92"/>
       <stop offset="1" stop-color="#a9a9a9"/>

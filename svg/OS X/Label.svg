@@ -11,14 +11,14 @@
         <legacy:logicalName>Label</legacy:logicalName>
         <legacy:kind>sprite</legacy:kind>
         <legacy:spriteStates>4</legacy:spriteStates>
-        <legacy:spriteLayout>enabled@0,0,48x48,disabled@0,48,48x48,disabled@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
+        <legacy:spriteLayout>enabled@0,0,48x48,over@0,48,48x48,down@0,96,48x48,disabled@0,144,48x48</legacy:spriteLayout>
         <legacy:sourceSha256>4863d04ea97c6aa3d32e526674742bc316e280dfe27b4fe19375ae06c95f964b</legacy:sourceSha256>
         <legacy:generator>Unlimited-SVG (llama-mtmd-cli) + deterministic recolour</legacy:generator>
         <legacy:generatorVersion>1.2.0-dev (build 1, commit 7b923e6)</legacy:generatorVersion>
         <legacy:model>Unlimited-SVG-Q8_0.gguf</legacy:model>
         <legacy:modelSha256>e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1</legacy:modelSha256>
         <legacy:convertedAt>2026-12-20T12:55:35+00:00</legacy:convertedAt>
-        <legacy:states>0:enabled 1:disabled 2:disabled 3:disabled</legacy:states>
+        <legacy:states>0:enabled 1:over 2:down 3:disabled</legacy:states>
         <legacy:sharedArtwork>true</legacy:sharedArtwork>
         <legacy:artworkSha256>5343dcafcd2c7d6f66c186739391bfdeea444dc2bdee4eea1bbfd891b66b9688</legacy:artworkSha256>
         <legacy:artworkMaster>OS X/Label#0</legacy:artworkMaster>
@@ -57,7 +57,7 @@
     <path fill="#e2e2df" d="M395 455 419 442 422 452 399 465Z"/>
   </g>
 </g>
-  <g id="state-01-disabled" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper-shading" x1="0" y1="0" x2="1" y2="0">
+  <g id="state-01-over" transform="translate(0 48) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s1-paper-shading" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#6b6c6f"/>
       <stop offset=".3" stop-color="#72706d"/>
       <stop offset="1" stop-color="#72757a"/>
@@ -88,7 +88,7 @@
     <path fill="#6e6e6c" d="M395 455 419 442 422 452 399 465Z"/>
   </g>
 </g>
-  <g id="state-02-disabled" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper-shading" x1="0" y1="0" x2="1" y2="0">
+  <g id="state-02-down" transform="translate(0 96) scale(0.046875 0.046875)"><linearGradient xmlns="http://www.w3.org/2000/svg" id="s2-paper-shading" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#d2d3d4"/>
       <stop offset=".3" stop-color="#e0dfde"/>
       <stop offset="1" stop-color="#e5e6e8"/>

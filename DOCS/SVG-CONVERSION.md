@@ -442,3 +442,40 @@ cells the numbers above come from.
   the score.
 * Everything else is dense, multi-colour chrome (Glass, XP, OS X) where the
   model has enough pixels to work with.
+
+---
+
+## 8. Publishing — the site and the zip
+
+The review site is published from the repository root, not from a build
+directory:
+
+```
+index.html            the comparison page (static, no build step)
+assets/app.css        presentation
+assets/app.js         reads svg/index.json and renders the grid
+.nojekyll             serve the files verbatim (no Jekyll pass)
+```
+
+Because Pages serves `main` / (root), the page's `<img>` sources are the same
+relative paths a consumer would use — `Glass/Cancel.png` for the source,
+`svg/Glass/states/Cancel.01-over.svg` for a state. Nothing is copied, so the
+site can never drift from the archive: if a file is missing from the page it is
+missing from the repository.
+
+The page reads the catalog at runtime, so it needs no regeneration when icons
+change — re-run `tools/compose.py` and reload. Deep links work:
+`#theme=XP&role=over`, `#mode=wipe&wipe=60`, `#q=query`, `#icon=Glass/Cancel`
+(opens the detail dialog).
+
+The download button points at the **latest release** asset:
+
+```sh
+python3 tools/pack.py     # -> dist/4d-legacy-icons-svg.zip (2.4 MB)
+gh release create svg-v1 dist/4d-legacy-icons-svg.zip \
+  --title "SVG renditions — 140 icons, 431 states" --notes-file <(...)
+```
+
+The zip holds `originals/` (the untouched PNGs), `svg/` (all 571 documents plus
+`index.json`, `manifest.json`, `catalog.json`) and a `README.txt` describing the
+layout, so the download is self-explanatory without the repository.

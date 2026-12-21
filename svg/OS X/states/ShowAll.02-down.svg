@@ -115,7 +115,7 @@
     <legacy:logicalName>ShowAll</legacy:logicalName>
     <legacy:kind>sprite</legacy:kind>
     <legacy:stateIndex>2</legacy:stateIndex>
-    <legacy:stateRole>disabled</legacy:stateRole>
+    <legacy:stateRole>down</legacy:stateRole>
     <legacy:spriteStates>4</legacy:spriteStates>
     <legacy:cell>0,96,48x48</legacy:cell>
     <legacy:sourceSha256>37e89fc922e1e7aca8a808d2d73effb6672883d247d7ddfaa8070bdc854482e5</legacy:sourceSha256>

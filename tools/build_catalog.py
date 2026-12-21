@@ -105,35 +105,27 @@ def infer_roles(tiles: list[np.ndarray], stats: list[dict]) -> list[dict]:
     """Name the four states of a classic 4D icon strip.
 
     The 4D 2004 resource format stores button icons as four stacked cells in
-    the order normal / rollover / pressed / disabled.  The catalogue does not
-    take that on faith: each cell is measured and the evidence is recorded, so
-    the assignment can be audited.  The cell index stays authoritative; the
-    role name is an inference.
+    the order normal / rollover / pressed / disabled, and that position is the
+    authoritative evidence: it is what the renderer uses when it picks a cell
+    for the current button state.  Colour measurements are recorded alongside
+    as *evidence*, never as an override — a monochrome glyph whose rollover
+    cell is simply black-on-white measures as "desaturated" too, and letting
+    that measurement rename the cell used to give a strip two cells called
+    `disabled` and lose one of them from the index.
     """
     roles = []
     for index, (tile, stat) in enumerate(zip(tiles, stats)):
-        evidence = []
-        # A disabled cell is desaturated: all three channels collapse together.
         rgba = tile[..., :3][tile[..., 3] > 128].astype(np.float64)
-        if len(rgba):
-            spread = float(np.abs(rgba.mean(axis=0) - rgba.mean()).mean())
-        else:
-            spread = 0.0
+        spread = float(np.abs(rgba.mean(axis=0) - rgba.mean()).mean()) if len(rgba) else 0.0
         role = STATE_ROLES[min(index, len(STATE_ROLES) - 1)]
-        if index > 0 and spread < 2.0:
-            role = "disabled"
-            evidence.append(f"desaturated (channel spread {spread:.2f})")
-        if index == 0:
-            evidence.append("first cell of the strip")
-        if role == "down":
-            evidence.append("inferred pressed cell (also matches inset/offset artwork)")
-        if role == "over":
-            evidence.append("inferred rollover cell")
+        evidence = [f"cell {index} of {len(tiles)} (position in strip)"]
+        if spread < 2.0:
+            evidence.append(f"looks desaturated (channel spread {spread:.2f})")
         roles.append(
             {
                 "role": role,
                 "roleInferred": True,
-                "evidence": evidence or ["position in strip"],
+                "evidence": evidence,
                 "stats": stat,
             }
         )

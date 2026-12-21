@@ -4847,6 +4847,28 @@
             },
             "sha256": "7e2171f753e8838831af9be433cb2d26bb5ed450d18fc11145cef55d41ed84b3"
           },
+          "over": {
+            "path": "svg/XP/states/LastPage.01-over.svg",
+            "role": "over",
+            "index": 1,
+            "qc": {
+              "iou": 0.8365,
+              "mae": 22.58,
+              "score": 0.8055
+            },
+            "sha256": "a1821cb08a4b9319c0055b56e4e58285ea46fb0df2d07559ea1aae3b80d74cbf"
+          },
+          "down": {
+            "path": "svg/XP/states/LastPage.02-down.svg",
+            "role": "down",
+            "index": 2,
+            "qc": {
+              "iou": 0.8526,
+              "mae": 19.65,
+              "score": 0.8256
+            },
+            "sha256": "e6f7f184af799c67a4e420cb78130e450ca191205e228afddeaa325eae83179d"
+          },
           "disabled": {
             "path": "svg/XP/states/LastPage.03-disabled.svg",
             "role": "disabled",
@@ -7251,16 +7273,16 @@
             },
             "sha256": "9cb8a6170b83b79e65c11ac4981cf1e65ae84347c3ed8f62ce9a48637be0223d"
           },
-          "disabled": {
-            "path": "svg/OS X/states/Graph.03-disabled.svg",
-            "role": "disabled",
-            "index": 3,
+          "over": {
+            "path": "svg/OS X/states/Graph.01-over.svg",
+            "role": "over",
+            "index": 1,
             "qc": {
-              "iou": 0.8714,
-              "mae": 11.62,
-              "score": 0.8555
+              "iou": 0.8011,
+              "mae": 19.31,
+              "score": 0.7746
             },
-            "sha256": "8ba78ae34e3a73de5131353802b3bd48ab2dc5f280aaca4687cb88f13ae6af5d"
+            "sha256": "74bd5d25c28c696c9e54be84da96113c0ab020003a2f05a170b7ab1a52f07e2e"
           },
           "down": {
             "path": "svg/OS X/states/Graph.02-down.svg",
@@ -7272,6 +7294,17 @@
               "score": 0.7911
             },
             "sha256": "076c476b84c78d286770a47393f80154e24087a8b4df59a5ada7cc9241b088b1"
+          },
+          "disabled": {
+            "path": "svg/OS X/states/Graph.03-disabled.svg",
+            "role": "disabled",
+            "index": 3,
+            "qc": {
+              "iou": 0.8714,
+              "mae": 11.62,
+              "score": 0.8555
+            },
+            "sha256": "8ba78ae34e3a73de5131353802b3bd48ab2dc5f280aaca4687cb88f13ae6af5d"
           }
         },
         "source": {
@@ -7326,6 +7359,28 @@
               "score": 0.7006
             },
             "sha256": "23626e4e5342f3d5498134673103cc5ac90c690a406155f2f568328962d12c1b"
+          },
+          "over": {
+            "path": "svg/OS X/states/Label.01-over.svg",
+            "role": "over",
+            "index": 1,
+            "qc": {
+              "iou": 0.6673,
+              "mae": 8.14,
+              "score": 0.6561
+            },
+            "sha256": "6882b513966e44514dbf79a6796801a6ef7f9c93afccccc489e2e9673489d9b8"
+          },
+          "down": {
+            "path": "svg/OS X/states/Label.02-down.svg",
+            "role": "down",
+            "index": 2,
+            "qc": {
+              "iou": 0.7091,
+              "mae": 5.43,
+              "score": 0.7016
+            },
+            "sha256": "f9e5e1bd0e6aa976902cb2b8f4099ed3ab4b794bf0c85b1155bbdad9de3f22d2"
           },
           "disabled": {
             "path": "svg/OS X/states/Label.03-disabled.svg",
@@ -7392,16 +7447,16 @@
             },
             "sha256": "b66f35664e9c0f7a00f2148f5ee08701846ae9e6127de6ea636f65d4179dc017"
           },
-          "disabled": {
-            "path": "svg/OS X/states/LastPage.03-disabled.svg",
-            "role": "disabled",
-            "index": 3,
+          "over": {
+            "path": "svg/OS X/states/LastPage.01-over.svg",
+            "role": "over",
+            "index": 1,
             "qc": {
-              "iou": 0.9067,
-              "mae": 8.67,
-              "score": 0.8948
+              "iou": 0.8412,
+              "mae": 16.62,
+              "score": 0.8184
             },
-            "sha256": "3ff3b1f436502c5da03ce4e02bf290149cc850238ce1ab6ea1b04d9752d7170e"
+            "sha256": "4602f85ea9245e098069dec4660eb33e60f4108e4411039908c4841c4c9b5a27"
           },
           "down": {
             "path": "svg/OS X/states/LastPage.02-down.svg",
@@ -7413,6 +7468,17 @@
               "score": 0.8371
             },
             "sha256": "48d6a484485c8f74495b0a6efddd9929155098f8c6abc84ceefd52e5ef6d2cc7"
+          },
+          "disabled": {
+            "path": "svg/OS X/states/LastPage.03-disabled.svg",
+            "role": "disabled",
+            "index": 3,
+            "qc": {
+              "iou": 0.9067,
+              "mae": 8.67,
+              "score": 0.8948
+            },
+            "sha256": "3ff3b1f436502c5da03ce4e02bf290149cc850238ce1ab6ea1b04d9752d7170e"
           }
         },
         "source": {
@@ -7816,6 +7882,28 @@
             },
             "sha256": "eb4e37f9fcc2af0919f4c8af75b154397031208448c97290d704844d774703d6"
           },
+          "over": {
+            "path": "svg/OS X/states/OrderBy.01-over.svg",
+            "role": "over",
+            "index": 1,
+            "qc": {
+              "iou": 0.6082,
+              "mae": 20.34,
+              "score": 0.5803
+            },
+            "sha256": "89af9e6e5609c2958f765ae5b76da8bb22c7733c28adc3247b9c1887ce80a1d2"
+          },
+          "down": {
+            "path": "svg/OS X/states/OrderBy.02-down.svg",
+            "role": "down",
+            "index": 2,
+            "qc": {
+              "iou": 0.6372,
+              "mae": 20.43,
+              "score": 0.6092
+            },
+            "sha256": "87eb9bbef46dbbfdce2bd32fa577ddf682615bed28acfba196a7f846f8288404"
+          },
           "disabled": {
             "path": "svg/OS X/states/OrderBy.03-disabled.svg",
             "role": "disabled",
@@ -8055,6 +8143,28 @@
             },
             "sha256": "9bf829717e50d7cf633f654cc3a685b42179308666be63418653b7d24e9881b0"
           },
+          "over": {
+            "path": "svg/OS X/states/Print.01-over.svg",
+            "role": "over",
+            "index": 1,
+            "qc": {
+              "iou": 0.7951,
+              "mae": 12.37,
+              "score": 0.7781
+            },
+            "sha256": "365a97410b8b29692cf3974b4ffff86d56add6c988459476cdf633d62aa92a7e"
+          },
+          "down": {
+            "path": "svg/OS X/states/Print.02-down.svg",
+            "role": "down",
+            "index": 2,
+            "qc": {
+              "iou": 0.8251,
+              "mae": 14.32,
+              "score": 0.8054
+            },
+            "sha256": "af83061caab41ce1734d05f85f98079d6b9ba1d2696b2d42bfa62892ddf74d36"
+          },
           "disabled": {
             "path": "svg/OS X/states/Print.03-disabled.svg",
             "role": "disabled",
@@ -8119,6 +8229,28 @@
               "score": 0.7682
             },
             "sha256": "72fa682343388e1941e012460724323d867f23f9809fc159afeb168019735832"
+          },
+          "over": {
+            "path": "svg/OS X/states/Query.01-over.svg",
+            "role": "over",
+            "index": 1,
+            "qc": {
+              "iou": 0.7894,
+              "mae": 15.4,
+              "score": 0.7683
+            },
+            "sha256": "858634e0ea24782e8db73a6c8412fe18a4f2d49ee13d2ccfca429992615ac493"
+          },
+          "down": {
+            "path": "svg/OS X/states/Query.02-down.svg",
+            "role": "down",
+            "index": 2,
+            "qc": {
+              "iou": 0.7992,
+              "mae": 17.61,
+              "score": 0.775
+            },
+            "sha256": "cb07f213bf056598de406cc6e37eebee34c44a76b8b16041cd401446afa81477"
           },
           "disabled": {
             "path": "svg/OS X/states/Query.03-disabled.svg",
@@ -8271,6 +8403,28 @@
               "score": 0.7267
             },
             "sha256": "f65d147a2e4690a9287cb3093d48e66f09a5237855f8a0a34c4d673c3f837089"
+          },
+          "over": {
+            "path": "svg/OS X/states/ShowAll.01-over.svg",
+            "role": "over",
+            "index": 1,
+            "qc": {
+              "iou": 0.762,
+              "mae": 19.84,
+              "score": 0.7348
+            },
+            "sha256": "d9b90e2899371873443b774c25019e99855be92296f879d42a73d2916d195a0a"
+          },
+          "down": {
+            "path": "svg/OS X/states/ShowAll.02-down.svg",
+            "role": "down",
+            "index": 2,
+            "qc": {
+              "iou": 0.7737,
+              "mae": 23.27,
+              "score": 0.7418
+            },
+            "sha256": "b2609b2bd0d8abca69ebb896538f5e31cda0ac54244a79406d453d67c71b44a7"
           },
           "disabled": {
             "path": "svg/OS X/states/ShowAll.03-disabled.svg",
@@ -11094,6 +11248,8 @@
       "svg": "svg/XP/LastPage.svg",
       "states": {
         "enabled": "svg/XP/states/LastPage.00-enabled.svg",
+        "over": "svg/XP/states/LastPage.01-over.svg",
+        "down": "svg/XP/states/LastPage.02-down.svg",
         "disabled": "svg/XP/states/LastPage.03-disabled.svg"
       },
       "artworkSha256": "081de9c247b39eb40b472d2f4d3dad4829ed57271f17fdc9ac46ec4a5a758eed"
@@ -11470,8 +11626,9 @@
       "svg": "svg/OS X/Graph.svg",
       "states": {
         "enabled": "svg/OS X/states/Graph.00-enabled.svg",
-        "disabled": "svg/OS X/states/Graph.03-disabled.svg",
-        "down": "svg/OS X/states/Graph.02-down.svg"
+        "over": "svg/OS X/states/Graph.01-over.svg",
+        "down": "svg/OS X/states/Graph.02-down.svg",
+        "disabled": "svg/OS X/states/Graph.03-disabled.svg"
       },
       "artworkSha256": "17624e35b609052d0159dc7c8cf45654d56ad7f1c9c804d3014080e6b56e2f71"
     },
@@ -11481,6 +11638,8 @@
       "svg": "svg/OS X/Label.svg",
       "states": {
         "enabled": "svg/OS X/states/Label.00-enabled.svg",
+        "over": "svg/OS X/states/Label.01-over.svg",
+        "down": "svg/OS X/states/Label.02-down.svg",
         "disabled": "svg/OS X/states/Label.03-disabled.svg"
       },
       "artworkSha256": "5343dcafcd2c7d6f66c186739391bfdeea444dc2bdee4eea1bbfd891b66b9688"
@@ -11491,8 +11650,9 @@
       "svg": "svg/OS X/LastPage.svg",
       "states": {
         "enabled": "svg/OS X/states/LastPage.00-enabled.svg",
-        "disabled": "svg/OS X/states/LastPage.03-disabled.svg",
-        "down": "svg/OS X/states/LastPage.02-down.svg"
+        "over": "svg/OS X/states/LastPage.01-over.svg",
+        "down": "svg/OS X/states/LastPage.02-down.svg",
+        "disabled": "svg/OS X/states/LastPage.03-disabled.svg"
       },
       "artworkSha256": "f761c1d3ee9e3067185b324bcd3e58940c478ea2bb76cbce625c0ba460b69eae"
     },
@@ -11550,6 +11710,8 @@
       "svg": "svg/OS X/OrderBy.svg",
       "states": {
         "enabled": "svg/OS X/states/OrderBy.00-enabled.svg",
+        "over": "svg/OS X/states/OrderBy.01-over.svg",
+        "down": "svg/OS X/states/OrderBy.02-down.svg",
         "disabled": "svg/OS X/states/OrderBy.03-disabled.svg"
       },
       "artworkSha256": "4d6b6f08cc1c19613b286be008020420f2d787ad88debdf61535ef899688bba3"
@@ -11584,6 +11746,8 @@
       "svg": "svg/OS X/Print.svg",
       "states": {
         "enabled": "svg/OS X/states/Print.00-enabled.svg",
+        "over": "svg/OS X/states/Print.01-over.svg",
+        "down": "svg/OS X/states/Print.02-down.svg",
         "disabled": "svg/OS X/states/Print.03-disabled.svg"
       },
       "artworkSha256": "db02efd378cdb561e03c9f9e336f622b8e03927a2536184bc245e36fdc29c065"
@@ -11594,6 +11758,8 @@
       "svg": "svg/OS X/Query.svg",
       "states": {
         "enabled": "svg/OS X/states/Query.00-enabled.svg",
+        "over": "svg/OS X/states/Query.01-over.svg",
+        "down": "svg/OS X/states/Query.02-down.svg",
         "disabled": "svg/OS X/states/Query.03-disabled.svg"
       },
       "artworkSha256": "3a44fa969b783ad9a2f7358493d9acb4ea392f8d589e01140cb2d705061507c2"
@@ -11616,6 +11782,8 @@
       "svg": "svg/OS X/ShowAll.svg",
       "states": {
         "enabled": "svg/OS X/states/ShowAll.00-enabled.svg",
+        "over": "svg/OS X/states/ShowAll.01-over.svg",
+        "down": "svg/OS X/states/ShowAll.02-down.svg",
         "disabled": "svg/OS X/states/ShowAll.03-disabled.svg"
       },
       "artworkSha256": "cc42ea1d7bb24382627251fc20e3adc0b98657702f789a7376f68e2c83e9194e"
