@@ -56,6 +56,7 @@ state, both in the folder layout and inside the document's metadata.
 | `svg/catalog.json` | inventory of the 140 source PNGs (hashes, sprite layout, per-state evidence) |
 | `svg/contact-sheet.html` | side-by-side review of every PNG against its SVG |
 | `svg/state-proof.png` | the same artwork in all four states, legacy cell beside its SVG (`tools/proof.py`) |
+| `index.html`, `assets/` | the [review site](https://miyako.github.io/4d-tips-legacy-images/) — served from this root, so it shows the files themselves |
 | `svg/previews/` | per-cell source-vs-render images used for scoring |
 
 The 48×192 and 32×128 files are four-state button strips (enabled / over /
